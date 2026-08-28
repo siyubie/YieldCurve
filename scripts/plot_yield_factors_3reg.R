@@ -1,6 +1,9 @@
 # yield latent factor plot
-result_file <- "/home/siyu/YieldCurve/Code_202608/outputs/main_results/YieldsMacro_3reg_seed1_cp13_23_min60_rho095/experiment_result.rds"
-output_file <- "/home/siyu/YieldCurve/Code_202608/outputs/main_results/YieldsMacro_3reg_seed1_cp13_23_min60_rho095/Onetree_paraMCMCsample/RegimeOutputs/yield_factors_3reg_197108_202512.pdf"
+# result_file <- "/home/siyu/YieldCurve/Code_202608/outputs/main_results/YieldsMacro_3reg_seed1_cp13_23_min60_rho095/experiment_result.rds"
+# output_file <- "/home/siyu/YieldCurve/Code_202608/outputs/main_results/YieldsMacro_3reg_seed1_cp13_23_min60_rho095/Onetree_paraMCMCsample/RegimeOutputs/yield_factors_3reg_197108_202512.pdf"
+
+result_file <- "/home/siyu/YieldCurve/Code_202608/outputs/Revised2025/YieldsMacro_3reg_revised2025_seed1_cp13_23_min60_rho095/experiment_result.rds"
+output_file <- "/home/siyu/YieldCurve/Code_202608/outputs/Revised2025/YieldsMacro_3reg_revised2025_seed1_cp13_23_min60_rho095/Onetree_paraMCMCsample/RegimeOutputs/yield_factors_3reg_197108_202512.pdf"
 
 result <- readRDS(result_file)
 paralist <- result$parameter_result$para_list

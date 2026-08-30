@@ -302,8 +302,8 @@ NormalizeExperimentConfig <- function(config_row) {
         experiment$init_source <- "json_dir"
     }
 
-    if (!(experiment$target_regimes %in% c(2L, 3L))) {
-        stop("target_regimes must be 2 or 3")
+    if (!(experiment$target_regimes %in% c(1L, 2L, 3L))) {
+        stop("target_regimes must be 1, 2, or 3")
     }
     if (!(experiment$init_source %in% c("template", "default", "json_dir", "json_file", "rds"))) {
         stop("init_source must be one of template, default, json_dir, json_file, or rds")

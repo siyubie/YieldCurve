@@ -159,8 +159,13 @@ cat("available_cores:", parallel::detectCores(), "\n")
 cat("load_average:", paste(
     sprintf("%.2f", split_q_load_average()), collapse = "/"
 ), "\n")
-cat("algorithm: full MCMC -> own-seed theta_star -> verified Chib, inside each candidate\n")
-cat("tree: all legal candidates at split 1, then all legal candidates at split 2\n\n")
+if (identical(as.integer(experiment$target_regimes), 1L)) {
+    cat("algorithm: full MCMC -> own-seed theta_star -> verified Chib, for the root model\n")
+    cat("tree: disabled; all observations fixed to the root regime\n\n")
+} else {
+    cat("algorithm: full MCMC -> own-seed theta_star -> verified Chib, inside each candidate\n")
+    cat("tree: all legal candidates at split 1, then all legal candidates at split 2\n\n")
+}
 flush(log_con)
 
 SaveExperimentConfigUsed(experiment, output_paths)

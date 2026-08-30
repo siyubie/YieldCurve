@@ -737,8 +737,261 @@ run_revision_candidate <- function(candidate_row, data, current_leaf_nodes,
     result
 }
 
+run_revision_single_regime_experiment <- function(experiment, config_row,
+                                                  output_paths) {
+    model_spec <- BuildModelSpec(experiment)
+    init_values <- LoadInitialValues(experiment, model_spec)
+    prior_spec <- BuildPriorSpec(experiment, model_spec, init_values)
+    global_items <- AssignExperimentGlobals(
+        experiment, model_spec, prior_spec, init_values, output_paths
+    )
+    data_obj <- LoadExperimentData(
+        experiment, model_spec, output_paths$inputpath
+    )
+    data <- data_obj$yields_char
+    controls <- read_revision_controls(config_row, experiment)
+    run_signature <- build_revision_run_signature(experiment, controls)
+    sampler_context <- BuildSamplerContext(
+        F0 = init_values$F0,
+        P0 = init_values$P0,
+        init_A = init_values$init_A
+    )
+    list2env(list(
+        M = experiment$M,
+        burnin = experiment$burnin,
+        mcmc_step = experiment$step,
+        lambda_proposal_variance = experiment$lambda_proposal_variance,
+        min_num_regime = experiment$min_num_regime,
+        split_seed_base = experiment$seed
+    ), envir = .GlobalEnv)
+    list2env(global_items, envir = .GlobalEnv)
+
+    overall_started <- Sys.time()
+    current_leaf_nodes <- rep(1L, nrow(data))
+    final_regime <- build_revision_regime(current_leaf_nodes)
+    y <- as.matrix(data[, model_spec$name_yields, drop = FALSE])
+    storage.mode(y) <- "double"
+    revision_log(
+        "overall", "start single-regime run_id=", experiment$run_id,
+        "; observations=", nrow(data),
+        "; total_cores=", controls$total_cores,
+        "; chib_workers=", controls$chib_workers
+    )
+
+    root_dir <- file.path(output_paths$run_root, "root_model")
+    dir.create(root_dir, recursive = TRUE, showWarnings = FALSE)
+    root_signature <- list(
+        version = 1L,
+        model = "single_regime_root",
+        run = run_signature,
+        leaf_nodes = current_leaf_nodes,
+        regime = final_regime
+    )
+    register_revision_candidate_signature(root_dir, root_signature)
+    model_result_path <- file.path(root_dir, "model_result.rds")
+
+    if (file.exists(model_result_path)) {
+        model_result <- readRDS(model_result_path)
+        if (!isTRUE(model_result$complete) ||
+            !identical(model_result$input_signature, root_signature)) {
+            stop("Completed root-model result has an incompatible input signature")
+        }
+        final_full <- readRDS(model_result$full_result_path)
+        revision_log(
+            "root", "loading completed single-regime result from ",
+            model_result_path
+        )
+    } else {
+        root_started <- Sys.time()
+        initial_state <- make_initial_sampler_state(
+            init_values$init_A, init_values$init_H, init_values$init_mu,
+            init_values$init_Q, init_values$lambda0, final_regime
+        )
+        q_spec <- macro_q_specification(model_spec$name_yields)
+        full_dir <- file.path(root_dir, "full_mcmc")
+        dir.create(full_dir, recursive = TRUE, showWarnings = FALSE)
+        full_path <- file.path(full_dir, "sampler_result.rds")
+        if (file.exists(full_path)) {
+            final_full <- readRDS(full_path)
+        } else {
+            final_full <- RunCollapsedMacroQChain(
+                initial_state = initial_state,
+                sampler_context = sampler_context,
+                M = experiment$M,
+                burnin = experiment$burnin,
+                mcmc_step = experiment$step,
+                regime = final_regime,
+                T = nrow(y),
+                y = y,
+                lambda_proposal_variance =
+                    experiment$lambda_proposal_variance,
+                q_spec = q_spec,
+                macro_q_proposal_scale = controls$macro_q_global_scale,
+                macro_q_proposal_factor =
+                    diag(unname(controls$macro_q_relative_scale)),
+                rng_seed = experiment$seed,
+                checkpoint_path = file.path(
+                    full_dir, "chain_checkpoint.rds"
+                ),
+                checkpoint_every = controls$checkpoint_every,
+                progress_every = controls$progress_every,
+                log_connection = getOption("revision_log_connection"),
+                chain_label = "root_model_full"
+            )
+            revision_atomic_save_rds(
+                final_full, full_path, compress = "gzip"
+            )
+        }
+
+        theta_path <- file.path(root_dir, "theta_star.rds")
+        if (file.exists(theta_path)) {
+            theta_selection <- readRDS(theta_path)
+        } else {
+            theta_selection <- select_revision_theta(
+                final_full, final_regime, nrow(y), y, sampler_context,
+                experiment$seed
+            )
+            revision_atomic_save_rds(
+                theta_selection, theta_path, compress = "gzip"
+            )
+        }
+
+        chib_dir <- file.path(root_dir, "chib")
+        dir.create(chib_dir, recursive = TRUE, showWarnings = FALSE)
+        chib <- run_revision_chib(
+            final_full, theta_selection, final_regime, nrow(y), y,
+            sampler_context, experiment$seed, controls, chib_dir,
+            experiment$lambda_proposal_variance
+        )
+        root_elapsed <- as.numeric(difftime(
+            Sys.time(), root_started, units = "secs"
+        ))
+        model_result <- list(
+            complete = TRUE,
+            input_signature = root_signature,
+            leaf_nodes = current_leaf_nodes,
+            regime = final_regime,
+            full_result_path = full_path,
+            theta_path = theta_path,
+            chib_result_path = file.path(chib_dir, "marglik_result.rds"),
+            log_marginal_likelihood =
+                chib$components$log_marginal_likelihood[[1L]],
+            elapsed_seconds = root_elapsed
+        )
+        revision_atomic_save_rds(
+            model_result, model_result_path, compress = "gzip"
+        )
+        writeLines(
+            c(
+                paste("completed", revision_timestamp()),
+                paste("elapsed_seconds", sprintf("%.3f", root_elapsed))
+            ),
+            file.path(root_dir, "STATUS_COMPLETE")
+        )
+        revision_log(
+            "root", "single-regime model complete; logml=",
+            sprintf("%.6f", model_result$log_marginal_likelihood),
+            "; elapsed=", revision_elapsed(root_elapsed)
+        )
+    }
+
+    selected <- data.frame(
+        candidate_id = character(0),
+        candidate_index = integer(0),
+        parent_node = integer(0),
+        var = character(0),
+        cut = numeric(0),
+        left_count = integer(0),
+        right_count = integer(0),
+        leaf_counts = character(0),
+        split_order = integer(0),
+        splitvar_order = integer(0),
+        log_marginal_likelihood = numeric(0),
+        stringsAsFactors = FALSE
+    )
+    write.csv(
+        selected,
+        file.path(output_paths$run_root, "selected_splits.csv"),
+        row.names = FALSE
+    )
+    final_data <- data
+    final_data$leafnode <- current_leaf_nodes
+    final_data$regime <- final_regime
+    tree <- build_revision_tree(selected, current_leaf_nodes)
+    hat.paras <- final_full
+    dir.create(output_paths$RData_path, recursive = TRUE, showWarnings = FALSE)
+    save(
+        hat.paras,
+        file = file.path(output_paths$RData_path, "paras_MCMCsample.RData")
+    )
+    saveRDS(
+        list(
+            tree = tree,
+            selected_splits = selected,
+            final_leaf_nodes = current_leaf_nodes,
+            final_regime = final_regime,
+            layer_summaries = list()
+        ),
+        file.path(output_paths$RData_path, "tree_search_result.rds"),
+        compress = "gzip"
+    )
+    parameter_result <- IdentiParameter(
+        final_data, final_full, y, 1L, 1L
+    )
+    saveRDS(
+        parameter_result,
+        file.path(output_paths$RData_path, "parameter_result.rds"),
+        compress = "gzip"
+    )
+    regime_output <- SaveRegimeOutputs(
+        data = final_data,
+        treelist = tree,
+        para_list = parameter_result$para_list,
+        output_dir = output_paths$RegimeOutput_path,
+        file_prefix = "regime_outputs",
+        digits = 4
+    )
+    overall_elapsed <- as.numeric(difftime(
+        Sys.time(), overall_started, units = "secs"
+    ))
+    timing <- data.frame(
+        run_id = experiment$run_id,
+        start_time = revision_timestamp(overall_started),
+        end_time = revision_timestamp(),
+        elapsed_seconds = overall_elapsed,
+        stringsAsFactors = FALSE
+    )
+    write.csv(
+        timing, file.path(output_paths$run_root, "run_timing.csv"),
+        row.names = FALSE
+    )
+    revision_log(
+        "overall", "single-regime experiment complete run_id=",
+        experiment$run_id,
+        "; logml=", sprintf("%.6f", model_result$log_marginal_likelihood),
+        "; elapsed=", revision_elapsed(overall_elapsed)
+    )
+    list(
+        experiment = experiment,
+        selected_splits = selected,
+        tree = tree,
+        parameter_result = parameter_result,
+        regime_output = regime_output,
+        log_marginal_likelihood = model_result$log_marginal_likelihood,
+        elapsed_seconds = overall_elapsed
+    )
+}
+
 run_revision_tree_experiment <- function(experiment, config_row,
                                          output_paths) {
+    if (identical(as.integer(experiment$target_regimes), 1L)) {
+        return(run_revision_single_regime_experiment(
+            experiment = experiment,
+            config_row = config_row,
+            output_paths = output_paths
+        ))
+    }
+
     model_spec <- BuildModelSpec(experiment)
     init_values <- LoadInitialValues(experiment, model_spec)
     prior_spec <- BuildPriorSpec(experiment, model_spec, init_values)

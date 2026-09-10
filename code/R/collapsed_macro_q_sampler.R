@@ -1,13 +1,22 @@
 macro_q_specification <- function(observed_names) {
-    macro_names <- c("CUMFNS", "FEDFUNDS", "PCEPI_PC1")
-    macro_indices <- match(macro_names, observed_names)
-    if (anyNA(macro_indices)) {
-        stop("Unable to locate all three macro Q components")
-    }
-    yield_indices <- setdiff(seq_along(observed_names), macro_indices)
-    if (length(observed_names) != 16L || length(yield_indices) != 13L) {
+    # Original hard-coded macro specification retained for reference:
+    # macro_names <- c("CUMFNS", "FEDFUNDS", "PCEPI_PC1")
+    # macro_indices <- match(macro_names, observed_names)
+    # if (anyNA(macro_indices)) {
+    #     stop("Unable to locate all three macro Q components")
+    # }
+    # yield_indices <- setdiff(seq_along(observed_names), macro_indices)
+    # if (length(observed_names) != 16L || length(yield_indices) != 13L) {
+    #     stop("This experiment requires 13 yield and 3 macro Q components")
+    # }
+
+    if (length(observed_names) != 16L) {
         stop("This experiment requires 13 yield and 3 macro Q components")
     }
+    yield_indices <- 1:13
+    macro_indices <- 14:16
+    macro_names <- as.character(observed_names[macro_indices])
+
     list(
         macro_names = macro_names,
         macro_indices = as.integer(macro_indices),

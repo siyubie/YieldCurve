@@ -1,0 +1,2 @@
+"candidate_id","candidate_index","parent_node","var","cut","left_count","right_count","leaf_counts","split_order","splitvar_order","log_marginal_likelihood"
+"candidate_01",1,1,"CUMFNS_split",0.333333333333333,129,250,"129;250",1,1,5543.65172435292

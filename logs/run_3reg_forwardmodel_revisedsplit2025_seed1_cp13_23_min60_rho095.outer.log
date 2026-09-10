@@ -1,0 +1,7 @@
+[outer] start 2026-09-03 11:39:17 HKT
+[outer] run_id=YieldsMacro_3reg_forwardmodel_revisedsplit2025_seed1_cp13_23_min60_rho095
+[outer] project_root=/home/siyu/YieldCurve/Code_202608
+[outer] config=/home/siyu/YieldCurve/Code_202608/configs/experiments_forwardmodel_revisedsplit2025.csv
+[outer] status=0
+[outer] end 2026-09-03 14:43:09 HKT
+[outer] elapsed_seconds=11032

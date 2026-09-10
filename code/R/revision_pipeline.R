@@ -530,9 +530,13 @@ run_revision_chib <- function(full_result, theta_selection, regime, T, y,
         log_prior_star = log_prior_star,
         log_kernel_star = log_lik_star + log_prior_star,
         Q_yields_log_ordinate = q_yields$summary$log_mean,
-        q_CUMFNS_log_ordinate = macro_log[["CUMFNS"]],
-        q_FEDFUNDS_log_ordinate = macro_log[["FEDFUNDS"]],
-        q_PCEPI_PC1_log_ordinate = macro_log[["PCEPI_PC1"]],
+        # Original hard-coded output columns retained for reference:
+        # q_CUMFNS_log_ordinate = macro_log[["CUMFNS"]],
+        # q_FEDFUNDS_log_ordinate = macro_log[["FEDFUNDS"]],
+        # q_PCEPI_PC1_log_ordinate = macro_log[["PCEPI_PC1"]],
+        q_macro_1_log_ordinate = unname(macro_log[[1L]]),
+        q_macro_2_log_ordinate = unname(macro_log[[2L]]),
+        q_macro_3_log_ordinate = unname(macro_log[[3L]]),
         split_Q_log_ordinate = split_Q,
         H_log_ordinate = H_result$summary$log_mean,
         mu_log_ordinate = mu_result$summary$log_mean,
@@ -551,6 +555,15 @@ run_revision_chib <- function(full_result, theta_selection, regime, T, y,
         macro_q_proposal_sd = paste(proposal_sd, collapse = ";"),
         stringsAsFactors = FALSE
     )
+    macro_component_columns <- c(
+        "q_macro_1_log_ordinate",
+        "q_macro_2_log_ordinate",
+        "q_macro_3_log_ordinate"
+    )
+    names(components)[
+        match(macro_component_columns, names(components))
+    ] <- paste0("q_", names(macro_log), "_log_ordinate")
+
     write.csv(
         components, file.path(run_dir, "marglik_components.csv"),
         row.names = FALSE

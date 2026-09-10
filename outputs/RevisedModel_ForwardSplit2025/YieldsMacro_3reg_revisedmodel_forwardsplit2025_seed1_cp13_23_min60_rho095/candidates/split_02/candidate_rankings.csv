@@ -1,0 +1,6 @@
+"candidate_id","candidate_index","parent_node","var","cut","left_count","right_count","leaf_counts","log_marginal_likelihood","rank","elapsed_seconds"
+"candidate_01",1,2,"FEDFUNDS_split",0.333333333333333,62,71,"246;62;71",5386.73256874173,1,7438.22180843353
+"candidate_02",2,2,"FEDFUNDS_split",0.666666666666667,72,61,"246;72;61",5381.27480417318,2,7446.77090883255
+"candidate_04",4,3,"FEDFUNDS_split",0.333333333333333,110,136,"133;110;136",5289.74079334944,3,7331.82957863808
+"candidate_05",5,3,"Inflation_split",0.333333333333333,127,119,"133;127;119",5276.53691602868,4,7429.75491333008
+"candidate_03",3,3,"Output_split",0.666666666666667,132,114,"133;132;114",5269.10507321008,5,7379.59820985794

@@ -1,0 +1,776 @@
+===== Revision main-results run =====
+start_time: 2026-09-02 10:50:31 HKT 
+mode: new 
+run_id: YieldsMacro_1reg_forward2025_seed1_cp13_23_min60_rho095 
+code_dir: /home/siyu/YieldCurve/Code_202608/code 
+config: /home/siyu/YieldCurve/Code_202608/configs/experiments_forward2025.csv 
+output: /home/siyu/YieldCurve/Code_202608/outputs/Forward2025/YieldsMacro_1reg_forward2025_seed1_cp13_23_min60_rho095 
+log: /home/siyu/YieldCurve/Code_202608/outputs/Forward2025/YieldsMacro_1reg_forward2025_seed1_cp13_23_min60_rho095/log.txt 
+available_cores: 96 
+load_average: 9.35/13.08/27.21 
+algorithm: full MCMC -> own-seed theta_star -> verified Chib, for the root model
+tree: disabled; all observations fixed to the root regime
+
+[2026-09-02 10:50:31 HKT] [overall] start single-regime run_id=YieldsMacro_1reg_forward2025_seed1_cp13_23_min60_rho095; observations=379; total_cores=4; chib_workers=4
+[collapsed-macro-q] start root_model_full: total=5000, burnin=2000, retained=3000, macro_q_scale=0.5
+[collapsed-macro-q] root_model_full iter 250/5000 (5.0%) elapsed 1.4 min rate 3.085 iter/s ETA 25.7 min lambda_accept 0.472 macro_q_accept 0.320
+[collapsed-macro-q] root_model_full iter 500/5000 (10.0%) elapsed 3.4 min rate 2.459 iter/s ETA 30.5 min lambda_accept 0.458 macro_q_accept 0.292
+[collapsed-macro-q] root_model_full iter 750/5000 (15.0%) elapsed 4.6 min rate 2.715 iter/s ETA 26.1 min lambda_accept 0.459 macro_q_accept 0.297
+[collapsed-macro-q] root_model_full iter 1000/5000 (20.0%) elapsed 5.9 min rate 2.828 iter/s ETA 23.6 min lambda_accept 0.460 macro_q_accept 0.288
+[collapsed-macro-q] root_model_full iter 1250/5000 (25.0%) elapsed 7.5 min rate 2.768 iter/s ETA 22.6 min lambda_accept 0.476 macro_q_accept 0.301
+[collapsed-macro-q] root_model_full iter 1500/5000 (30.0%) elapsed 8.9 min rate 2.814 iter/s ETA 20.7 min lambda_accept 0.470 macro_q_accept 0.303
+[collapsed-macro-q] root_model_full iter 1750/5000 (35.0%) elapsed 10.0 min rate 2.920 iter/s ETA 18.6 min lambda_accept 0.472 macro_q_accept 0.294
+[collapsed-macro-q] root_model_full iter 2000/5000 (40.0%) elapsed 11.1 min rate 3.009 iter/s ETA 16.6 min lambda_accept 0.469 macro_q_accept 0.305
+[collapsed-macro-q] root_model_full iter 2250/5000 (45.0%) elapsed 12.2 min rate 3.085 iter/s ETA 14.9 min lambda_accept 0.468 macro_q_accept 0.303
+[collapsed-macro-q] root_model_full iter 2500/5000 (50.0%) elapsed 13.2 min rate 3.152 iter/s ETA 13.2 min lambda_accept 0.470 macro_q_accept 0.294
+[collapsed-macro-q] root_model_full iter 2750/5000 (55.0%) elapsed 14.3 min rate 3.214 iter/s ETA 11.7 min lambda_accept 0.471 macro_q_accept 0.293
+[collapsed-macro-q] root_model_full iter 3000/5000 (60.0%) elapsed 15.3 min rate 3.273 iter/s ETA 10.2 min lambda_accept 0.469 macro_q_accept 0.290
+[collapsed-macro-q] root_model_full iter 3250/5000 (65.0%) elapsed 16.3 min rate 3.326 iter/s ETA 8.8 min lambda_accept 0.467 macro_q_accept 0.287
+[collapsed-macro-q] root_model_full iter 3500/5000 (70.0%) elapsed 17.3 min rate 3.375 iter/s ETA 7.4 min lambda_accept 0.471 macro_q_accept 0.288
+[collapsed-macro-q] root_model_full iter 3750/5000 (75.0%) elapsed 18.3 min rate 3.419 iter/s ETA 6.1 min lambda_accept 0.471 macro_q_accept 0.283
+[collapsed-macro-q] root_model_full iter 4000/5000 (80.0%) elapsed 19.3 min rate 3.460 iter/s ETA 4.8 min lambda_accept 0.474 macro_q_accept 0.282
+[collapsed-macro-q] root_model_full iter 4250/5000 (85.0%) elapsed 20.3 min rate 3.498 iter/s ETA 3.6 min lambda_accept 0.471 macro_q_accept 0.283
+[collapsed-macro-q] root_model_full iter 4500/5000 (90.0%) elapsed 21.2 min rate 3.532 iter/s ETA 2.4 min lambda_accept 0.471 macro_q_accept 0.283
+[collapsed-macro-q] root_model_full iter 4750/5000 (95.0%) elapsed 22.2 min rate 3.564 iter/s ETA 1.2 min lambda_accept 0.468 macro_q_accept 0.283
+[collapsed-macro-q] root_model_full iter 5000/5000 (100.0%) elapsed 23.2 min rate 3.593 iter/s ETA 0.0 min lambda_accept 0.464 macro_q_accept 0.283
+[2026-09-02 11:16:44 HKT] [Q_yields] full-chain ordinate start: draws=3000, components=1,2,3,4,5,6,7,8,9,10,11,12,13
+[2026-09-02 11:16:45 HKT] [Q_yields] draws 250/3000 (8.3%); elapsed=00:00:00; rate=580.05 draws/s; ETA=00:00:04
+[2026-09-02 11:16:45 HKT] [Q_yields] draws 500/3000 (16.7%); elapsed=00:00:00; rate=590.32 draws/s; ETA=00:00:04
+[2026-09-02 11:16:45 HKT] [Q_yields] draws 750/3000 (25.0%); elapsed=00:00:01; rate=604.35 draws/s; ETA=00:00:03
+[2026-09-02 11:16:46 HKT] [Q_yields] draws 1000/3000 (33.3%); elapsed=00:00:01; rate=611.25 draws/s; ETA=00:00:03
+[2026-09-02 11:16:46 HKT] [Q_yields] draws 1250/3000 (41.7%); elapsed=00:00:02; rate=614.85 draws/s; ETA=00:00:02
+[2026-09-02 11:16:47 HKT] [Q_yields] draws 1500/3000 (50.0%); elapsed=00:00:02; rate=617.54 draws/s; ETA=00:00:02
+[2026-09-02 11:16:47 HKT] [Q_yields] draws 1750/3000 (58.3%); elapsed=00:00:02; rate=619.25 draws/s; ETA=00:00:02
+[2026-09-02 11:16:47 HKT] [Q_yields] draws 2000/3000 (66.7%); elapsed=00:00:03; rate=618.43 draws/s; ETA=00:00:01
+[2026-09-02 11:16:48 HKT] [Q_yields] draws 2250/3000 (75.0%); elapsed=00:00:03; rate=619.66 draws/s; ETA=00:00:01
+[2026-09-02 11:16:48 HKT] [Q_yields] draws 2500/3000 (83.3%); elapsed=00:00:04; rate=620.96 draws/s; ETA=00:00:00
+[2026-09-02 11:16:49 HKT] [Q_yields] draws 2750/3000 (91.7%); elapsed=00:00:04; rate=621.75 draws/s; ETA=00:00:00
+[2026-09-02 11:16:49 HKT] [Q_yields] draws 3000/3000 (100.0%); elapsed=00:00:04; rate=622.79 draws/s; ETA=00:00:00
+[2026-09-02 11:16:49 HKT] [Q_yields] ordinate complete; log_ordinate=95.262087; weight_ess=144.35; elapsed=00:00:04
+[2026-09-02 11:16:49 HKT] [q_Output] reduced chain start: total=5000, burnin=2000, retained=3000, fixed_indices=1,2,3,4,5,6,7,8,9,10,11,12,13, free_macro_indices=14,15,16, free_proposal_sd=0.5,0.4,0.25, rng_seed=1402
+[2026-09-02 11:16:49 HKT] [q_FEDFUNDS] reduced chain start: total=5000, burnin=2000, retained=3000, fixed_indices=1,2,3,4,5,6,7,8,9,10,11,12,13,14, free_macro_indices=15,16, free_proposal_sd=0.4,0.25, rng_seed=1502
+[2026-09-02 11:16:49 HKT] [q_Inflation] reduced chain start: total=5000, burnin=2000, retained=3000, fixed_indices=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15, free_macro_indices=16, free_proposal_sd=0.25, rng_seed=1602
+[2026-09-02 11:18:27 HKT] [q_FEDFUNDS] iteration 250/5000 (5.0%); elapsed=00:01:37; rate=2.553 iter/s; ETA=00:31:00; lambda_acceptance=0.4960; macro_q_acceptance=0.3360
+[2026-09-02 11:18:49 HKT] [q_Output] iteration 250/5000 (5.0%); elapsed=00:02:00; rate=2.076 iter/s; ETA=00:38:07; lambda_acceptance=0.5000; macro_q_acceptance=0.3040
+[2026-09-02 11:18:54 HKT] [q_Inflation] iteration 250/5000 (5.0%); elapsed=00:02:04; rate=2.007 iter/s; ETA=00:39:26; lambda_acceptance=0.4240; macro_q_acceptance=0.6720
+[2026-09-02 11:20:33 HKT] [q_FEDFUNDS] iteration 500/5000 (10.0%); elapsed=00:03:44; rate=2.229 iter/s; ETA=00:33:39; lambda_acceptance=0.4780; macro_q_acceptance=0.3460
+[2026-09-02 11:21:07 HKT] [q_Inflation] iteration 500/5000 (10.0%); elapsed=00:04:17; rate=1.941 iter/s; ETA=00:38:38; lambda_acceptance=0.4720; macro_q_acceptance=0.6680
+[2026-09-02 11:21:10 HKT] [q_Output] iteration 500/5000 (10.0%); elapsed=00:04:21; rate=1.915 iter/s; ETA=00:39:09; lambda_acceptance=0.4900; macro_q_acceptance=0.2740
+[2026-09-02 11:22:45 HKT] [q_FEDFUNDS] iteration 750/5000 (15.0%); elapsed=00:05:55; rate=2.109 iter/s; ETA=00:33:34; lambda_acceptance=0.4613; macro_q_acceptance=0.3467
+[2026-09-02 11:23:26 HKT] [q_Inflation] iteration 750/5000 (15.0%); elapsed=00:06:36; rate=1.890 iter/s; ETA=00:37:28; lambda_acceptance=0.4787; macro_q_acceptance=0.6653
+[2026-09-02 11:23:46 HKT] [q_Output] iteration 750/5000 (15.0%); elapsed=00:06:57; rate=1.796 iter/s; ETA=00:39:25; lambda_acceptance=0.4560; macro_q_acceptance=0.2787
+[2026-09-02 11:24:48 HKT] [q_FEDFUNDS] iteration 1000/5000 (20.0%); elapsed=00:07:59; rate=2.086 iter/s; ETA=00:31:57; lambda_acceptance=0.4720; macro_q_acceptance=0.3480
+[2026-09-02 11:25:31 HKT] [q_Inflation] iteration 1000/5000 (20.0%); elapsed=00:08:42; rate=1.915 iter/s; ETA=00:34:48; lambda_acceptance=0.4760; macro_q_acceptance=0.6740
+[2026-09-02 11:25:52 HKT] [q_Output] iteration 1000/5000 (20.0%); elapsed=00:09:03; rate=1.840 iter/s; ETA=00:36:13; lambda_acceptance=0.4620; macro_q_acceptance=0.2710
+[2026-09-02 11:26:44 HKT] [q_FEDFUNDS] iteration 1250/5000 (25.0%); elapsed=00:09:54; rate=2.102 iter/s; ETA=00:29:43; lambda_acceptance=0.4752; macro_q_acceptance=0.3344
+[2026-09-02 11:27:10 HKT] [q_Inflation] iteration 1250/5000 (25.0%); elapsed=00:10:20; rate=2.014 iter/s; ETA=00:31:01; lambda_acceptance=0.4768; macro_q_acceptance=0.6720
+[2026-09-02 11:27:48 HKT] [q_Output] iteration 1250/5000 (25.0%); elapsed=00:10:58; rate=1.898 iter/s; ETA=00:32:56; lambda_acceptance=0.4632; macro_q_acceptance=0.2624
+[2026-09-02 11:28:28 HKT] [q_Inflation] iteration 1500/5000 (30.0%); elapsed=00:11:38; rate=2.146 iter/s; ETA=00:27:10; lambda_acceptance=0.4773; macro_q_acceptance=0.6713
+[2026-09-02 11:28:32 HKT] [q_FEDFUNDS] iteration 1500/5000 (30.0%); elapsed=00:11:43; rate=2.133 iter/s; ETA=00:27:21; lambda_acceptance=0.4733; macro_q_acceptance=0.3393
+[2026-09-02 11:29:31 HKT] [q_Output] iteration 1500/5000 (30.0%); elapsed=00:12:42; rate=1.968 iter/s; ETA=00:29:38; lambda_acceptance=0.4600; macro_q_acceptance=0.2573
+[2026-09-02 11:30:23 HKT] [q_Inflation] iteration 1750/5000 (35.0%); elapsed=00:13:33; rate=2.150 iter/s; ETA=00:25:11; lambda_acceptance=0.4640; macro_q_acceptance=0.6680
+[2026-09-02 11:30:25 HKT] [q_FEDFUNDS] iteration 1750/5000 (35.0%); elapsed=00:13:36; rate=2.145 iter/s; ETA=00:25:15; lambda_acceptance=0.4691; macro_q_acceptance=0.3531
+[2026-09-02 11:30:34 HKT] [q_Output] iteration 1750/5000 (35.0%); elapsed=00:13:45; rate=2.121 iter/s; ETA=00:25:32; lambda_acceptance=0.4623; macro_q_acceptance=0.2560
+[2026-09-02 11:31:30 HKT] [q_FEDFUNDS] iteration 2000/5000 (40.0%); elapsed=00:14:41; rate=2.269 iter/s; ETA=00:22:02; lambda_acceptance=0.4690; macro_q_acceptance=0.3520
+[2026-09-02 11:31:41 HKT] [q_Output] iteration 2000/5000 (40.0%); elapsed=00:14:52; rate=2.242 iter/s; ETA=00:22:18; lambda_acceptance=0.4610; macro_q_acceptance=0.2555
+[2026-09-02 11:32:17 HKT] [q_Inflation] iteration 2000/5000 (40.0%); elapsed=00:15:27; rate=2.155 iter/s; ETA=00:23:11; lambda_acceptance=0.4610; macro_q_acceptance=0.6655
+[2026-09-02 11:32:36 HKT] [q_FEDFUNDS] iteration 2250/5000 (45.0%); elapsed=00:15:46; rate=2.376 iter/s; ETA=00:19:17; lambda_acceptance=0.4662; macro_q_acceptance=0.3458
+[2026-09-02 11:32:44 HKT] [q_Output] iteration 2250/5000 (45.0%); elapsed=00:15:54; rate=2.357 iter/s; ETA=00:19:26; lambda_acceptance=0.4631; macro_q_acceptance=0.2547
+[2026-09-02 11:33:41 HKT] [q_FEDFUNDS] iteration 2500/5000 (50.0%); elapsed=00:16:51; rate=2.471 iter/s; ETA=00:16:51; lambda_acceptance=0.4668; macro_q_acceptance=0.3468
+[2026-09-02 11:33:46 HKT] [q_Output] iteration 2500/5000 (50.0%); elapsed=00:16:56; rate=2.459 iter/s; ETA=00:16:56; lambda_acceptance=0.4620; macro_q_acceptance=0.2600
+[2026-09-02 11:34:10 HKT] [q_Inflation] iteration 2250/5000 (45.0%); elapsed=00:17:20; rate=2.162 iter/s; ETA=00:21:12; lambda_acceptance=0.4627; macro_q_acceptance=0.6636
+[2026-09-02 11:34:44 HKT] [q_FEDFUNDS] iteration 2750/5000 (55.0%); elapsed=00:17:55; rate=2.557 iter/s; ETA=00:14:39; lambda_acceptance=0.4662; macro_q_acceptance=0.3527
+[2026-09-02 11:34:48 HKT] [q_Output] iteration 2750/5000 (55.0%); elapsed=00:17:58; rate=2.549 iter/s; ETA=00:14:42; lambda_acceptance=0.4553; macro_q_acceptance=0.2607
+[2026-09-02 11:35:48 HKT] [q_FEDFUNDS] iteration 3000/5000 (60.0%); elapsed=00:18:58; rate=2.635 iter/s; ETA=00:12:39; lambda_acceptance=0.4610; macro_q_acceptance=0.3490
+[2026-09-02 11:35:49 HKT] [q_Output] iteration 3000/5000 (60.0%); elapsed=00:19:00; rate=2.631 iter/s; ETA=00:12:40; lambda_acceptance=0.4580; macro_q_acceptance=0.2593
+[2026-09-02 11:35:55 HKT] [q_Inflation] iteration 2500/5000 (50.0%); elapsed=00:19:05; rate=2.182 iter/s; ETA=00:19:05; lambda_acceptance=0.4700; macro_q_acceptance=0.6616
+[2026-09-02 11:36:50 HKT] [q_FEDFUNDS] iteration 3250/5000 (65.0%); elapsed=00:20:00; rate=2.707 iter/s; ETA=00:10:46; lambda_acceptance=0.4625; macro_q_acceptance=0.3548
+[2026-09-02 11:36:51 HKT] [q_Output] iteration 3250/5000 (65.0%); elapsed=00:20:01; rate=2.704 iter/s; ETA=00:10:47; lambda_acceptance=0.4566; macro_q_acceptance=0.2615
+[2026-09-02 11:36:56 HKT] [q_Inflation] iteration 2750/5000 (55.0%); elapsed=00:20:07; rate=2.278 iter/s; ETA=00:16:27; lambda_acceptance=0.4727; macro_q_acceptance=0.6625
+[2026-09-02 11:37:51 HKT] [q_FEDFUNDS] iteration 3500/5000 (70.0%); elapsed=00:21:02; rate=2.773 iter/s; ETA=00:09:00; lambda_acceptance=0.4583; macro_q_acceptance=0.3526
+[2026-09-02 11:37:52 HKT] [q_Output] iteration 3500/5000 (70.0%); elapsed=00:21:03; rate=2.771 iter/s; ETA=00:09:01; lambda_acceptance=0.4597; macro_q_acceptance=0.2614
+[2026-09-02 11:37:57 HKT] [q_Inflation] iteration 3000/5000 (60.0%); elapsed=00:21:08; rate=2.365 iter/s; ETA=00:14:05; lambda_acceptance=0.4757; macro_q_acceptance=0.6657
+[2026-09-02 11:38:52 HKT] [q_FEDFUNDS] iteration 3750/5000 (75.0%); elapsed=00:22:03; rate=2.834 iter/s; ETA=00:07:21; lambda_acceptance=0.4611; macro_q_acceptance=0.3541
+[2026-09-02 11:38:53 HKT] [q_Output] iteration 3750/5000 (75.0%); elapsed=00:22:04; rate=2.832 iter/s; ETA=00:07:21; lambda_acceptance=0.4584; macro_q_acceptance=0.2619
+[2026-09-02 11:38:58 HKT] [q_Inflation] iteration 3250/5000 (65.0%); elapsed=00:22:08; rate=2.446 iter/s; ETA=00:11:55; lambda_acceptance=0.4748; macro_q_acceptance=0.6668
+[2026-09-02 11:39:53 HKT] [q_FEDFUNDS] iteration 4000/5000 (80.0%); elapsed=00:23:04; rate=2.890 iter/s; ETA=00:05:46; lambda_acceptance=0.4602; macro_q_acceptance=0.3560
+[2026-09-02 11:39:54 HKT] [q_Output] iteration 4000/5000 (80.0%); elapsed=00:23:05; rate=2.888 iter/s; ETA=00:05:46; lambda_acceptance=0.4587; macro_q_acceptance=0.2622
+[2026-09-02 11:39:58 HKT] [q_Inflation] iteration 3500/5000 (70.0%); elapsed=00:23:09; rate=2.519 iter/s; ETA=00:09:55; lambda_acceptance=0.4746; macro_q_acceptance=0.6694
+[2026-09-02 11:40:53 HKT] [q_FEDFUNDS] iteration 4250/5000 (85.0%); elapsed=00:24:04; rate=2.942 iter/s; ETA=00:04:14; lambda_acceptance=0.4600; macro_q_acceptance=0.3576
+[2026-09-02 11:40:55 HKT] [q_Output] iteration 4250/5000 (85.0%); elapsed=00:24:05; rate=2.940 iter/s; ETA=00:04:15; lambda_acceptance=0.4616; macro_q_acceptance=0.2638
+[2026-09-02 11:40:58 HKT] [q_Inflation] iteration 3750/5000 (75.0%); elapsed=00:24:09; rate=2.588 iter/s; ETA=00:08:03; lambda_acceptance=0.4747; macro_q_acceptance=0.6685
+[2026-09-02 11:41:54 HKT] [q_FEDFUNDS] iteration 4500/5000 (90.0%); elapsed=00:25:04; rate=2.991 iter/s; ETA=00:02:47; lambda_acceptance=0.4631; macro_q_acceptance=0.3564
+[2026-09-02 11:41:58 HKT] [q_Output] iteration 4500/5000 (90.0%); elapsed=00:25:09; rate=2.982 iter/s; ETA=00:02:47; lambda_acceptance=0.4596; macro_q_acceptance=0.2673
+[2026-09-02 11:42:05 HKT] [q_Inflation] iteration 4000/5000 (80.0%); elapsed=00:25:15; rate=2.639 iter/s; ETA=00:06:18; lambda_acceptance=0.4743; macro_q_acceptance=0.6663
+[2026-09-02 11:44:00 HKT] [q_FEDFUNDS] iteration 4750/5000 (95.0%); elapsed=00:27:10; rate=2.913 iter/s; ETA=00:01:25; lambda_acceptance=0.4625; macro_q_acceptance=0.3596
+[2026-09-02 11:44:31 HKT] [q_Output] iteration 4750/5000 (95.0%); elapsed=00:27:42; rate=2.858 iter/s; ETA=00:01:27; lambda_acceptance=0.4594; macro_q_acceptance=0.2712
+[2026-09-02 11:44:36 HKT] [q_Inflation] iteration 4250/5000 (85.0%); elapsed=00:27:46; rate=2.550 iter/s; ETA=00:04:54; lambda_acceptance=0.4701; macro_q_acceptance=0.6687
+[2026-09-02 11:46:05 HKT] [q_FEDFUNDS] iteration 5000/5000 (100.0%); elapsed=00:29:15; rate=2.848 iter/s; ETA=00:00:00; lambda_acceptance=0.4598; macro_q_acceptance=0.3600
+[2026-09-02 11:46:05 HKT] [q_FEDFUNDS] reduced chain complete; elapsed=00:29:15; lambda_acceptance=0.4598; macro_q_acceptance=0.3600; maximum_final_fixed_q_error=0e+00
+[2026-09-02 11:47:07 HKT] [q_Inflation] iteration 4500/5000 (90.0%); elapsed=00:30:18; rate=2.475 iter/s; ETA=00:03:22; lambda_acceptance=0.4702; macro_q_acceptance=0.6693
+[2026-09-02 11:47:13 HKT] [q_Output] iteration 5000/5000 (100.0%); elapsed=00:30:23; rate=2.742 iter/s; ETA=00:00:00; lambda_acceptance=0.4576; macro_q_acceptance=0.2718
+[2026-09-02 11:47:13 HKT] [q_Output] reduced chain complete; elapsed=00:30:23; lambda_acceptance=0.4576; macro_q_acceptance=0.2718; maximum_final_fixed_q_error=0e+00
+[2026-09-02 11:49:16 HKT] [q_Inflation] iteration 4750/5000 (95.0%); elapsed=00:32:26; rate=2.440 iter/s; ETA=00:01:42; lambda_acceptance=0.4686; macro_q_acceptance=0.6701
+[2026-09-02 11:51:21 HKT] [q_Inflation] iteration 5000/5000 (100.0%); elapsed=00:34:32; rate=2.413 iter/s; ETA=00:00:00; lambda_acceptance=0.4682; macro_q_acceptance=0.6700
+[2026-09-02 11:51:21 HKT] [q_Inflation] reduced chain complete; elapsed=00:34:32; lambda_acceptance=0.4682; macro_q_acceptance=0.6700; maximum_final_fixed_q_error=0e+00
+[2026-09-02 11:51:21 HKT] [H] downstream reduced chain start: total=5000, burnin=2000, retained=3000, fixed=Q, rng_seed=2102
+[2026-09-02 11:51:21 HKT] [mu] downstream reduced chain start: total=5000, burnin=2000, retained=3000, fixed=Q,H, rng_seed=2203
+[2026-09-02 11:51:21 HKT] [lambda] downstream reduced chain start: total=5000, burnin=2000, retained=3000, fixed=Q,H,mu, rng_seed=2304
+[2026-09-02 11:51:21 HKT] [A] downstream reduced chain start: total=5000, burnin=2000, retained=3000, fixed=Q,H,mu,lambda, rng_seed=2405
+[2026-09-02 11:52:10 HKT] [A] iteration 250/5000 (5.0%); elapsed=00:00:48; rate=5.189 iter/s; ETA=00:15:15; lambda_acceptance=NA
+[2026-09-02 11:52:38 HKT] [A] iteration 500/5000 (10.0%); elapsed=00:01:16; rate=6.494 iter/s; ETA=00:11:32; lambda_acceptance=NA
+[2026-09-02 11:52:53 HKT] [lambda] iteration 250/5000 (5.0%); elapsed=00:01:31; rate=2.722 iter/s; ETA=00:29:05; lambda_acceptance=0.4440
+[2026-09-02 11:53:00 HKT] [mu] iteration 250/5000 (5.0%); elapsed=00:01:38; rate=2.532 iter/s; ETA=00:31:16; lambda_acceptance=0.4600
+[2026-09-02 11:53:01 HKT] [H] iteration 250/5000 (5.0%); elapsed=00:01:39; rate=2.515 iter/s; ETA=00:31:28; lambda_acceptance=0.4960
+[2026-09-02 11:53:19 HKT] [A] iteration 750/5000 (15.0%); elapsed=00:01:57; rate=6.385 iter/s; ETA=00:11:05; lambda_acceptance=NA
+[2026-09-02 11:53:55 HKT] [H] iteration 500/5000 (10.0%); elapsed=00:02:33; rate=3.261 iter/s; ETA=00:22:59; lambda_acceptance=0.4660
+[2026-09-02 11:54:02 HKT] [A] iteration 1000/5000 (20.0%); elapsed=00:02:40; rate=6.227 iter/s; ETA=00:10:42; lambda_acceptance=NA
+[2026-09-02 11:54:23 HKT] [mu] iteration 500/5000 (10.0%); elapsed=00:03:01; rate=2.748 iter/s; ETA=00:27:17; lambda_acceptance=0.4680
+[2026-09-02 11:54:25 HKT] [lambda] iteration 500/5000 (10.0%); elapsed=00:03:03; rate=2.726 iter/s; ETA=00:27:31; lambda_acceptance=0.4740
+[2026-09-02 11:54:51 HKT] [H] iteration 750/5000 (15.0%); elapsed=00:03:29; rate=3.574 iter/s; ETA=00:19:49; lambda_acceptance=0.4653
+[2026-09-02 11:54:53 HKT] [A] iteration 1250/5000 (25.0%); elapsed=00:03:31; rate=5.914 iter/s; ETA=00:10:34; lambda_acceptance=NA
+[2026-09-02 11:55:28 HKT] [mu] iteration 750/5000 (15.0%); elapsed=00:04:06; rate=3.045 iter/s; ETA=00:23:15; lambda_acceptance=0.4547
+[2026-09-02 11:55:44 HKT] [A] iteration 1500/5000 (30.0%); elapsed=00:04:23; rate=5.703 iter/s; ETA=00:10:13; lambda_acceptance=NA
+[2026-09-02 11:55:45 HKT] [H] iteration 1000/5000 (20.0%); elapsed=00:04:23; rate=3.799 iter/s; ETA=00:17:32; lambda_acceptance=0.4770
+[2026-09-02 11:55:45 HKT] [lambda] iteration 750/5000 (15.0%); elapsed=00:04:23; rate=2.845 iter/s; ETA=00:24:53; lambda_acceptance=0.4773
+[2026-09-02 11:56:35 HKT] [lambda] iteration 1000/5000 (20.0%); elapsed=00:05:13; rate=3.192 iter/s; ETA=00:20:53; lambda_acceptance=0.4890
+[2026-09-02 11:56:36 HKT] [A] iteration 1750/5000 (35.0%); elapsed=00:05:14; rate=5.562 iter/s; ETA=00:09:44; lambda_acceptance=NA
+[2026-09-02 11:56:38 HKT] [H] iteration 1250/5000 (25.0%); elapsed=00:05:16; rate=3.952 iter/s; ETA=00:15:48; lambda_acceptance=0.4752
+[2026-09-02 11:56:48 HKT] [mu] iteration 1000/5000 (20.0%); elapsed=00:05:26; rate=3.064 iter/s; ETA=00:21:45; lambda_acceptance=0.4580
+[2026-09-02 11:57:24 HKT] [lambda] iteration 1250/5000 (25.0%); elapsed=00:06:02; rate=3.444 iter/s; ETA=00:18:08; lambda_acceptance=0.4824
+[2026-09-02 11:57:28 HKT] [A] iteration 2000/5000 (40.0%); elapsed=00:06:06; rate=5.462 iter/s; ETA=00:09:09; lambda_acceptance=NA
+[2026-09-02 11:57:32 HKT] [H] iteration 1500/5000 (30.0%); elapsed=00:06:10; rate=4.049 iter/s; ETA=00:14:24; lambda_acceptance=0.4753
+[2026-09-02 11:58:18 HKT] [lambda] iteration 1500/5000 (30.0%); elapsed=00:06:56; rate=3.600 iter/s; ETA=00:16:12; lambda_acceptance=0.4793
+[2026-09-02 11:58:19 HKT] [A] iteration 2250/5000 (45.0%); elapsed=00:06:57; rate=5.392 iter/s; ETA=00:08:30; lambda_acceptance=NA
+[2026-09-02 11:58:28 HKT] [H] iteration 1750/5000 (35.0%); elapsed=00:07:06; rate=4.105 iter/s; ETA=00:13:11; lambda_acceptance=0.4817
+[2026-09-02 11:58:28 HKT] [mu] iteration 1250/5000 (25.0%); elapsed=00:07:06; rate=2.928 iter/s; ETA=00:21:20; lambda_acceptance=0.4488
+[2026-09-02 11:58:59 HKT] [A] iteration 2500/5000 (50.0%); elapsed=00:07:37; rate=5.465 iter/s; ETA=00:07:37; lambda_acceptance=NA
+[2026-09-02 11:59:16 HKT] [lambda] iteration 1750/5000 (35.0%); elapsed=00:07:54; rate=3.687 iter/s; ETA=00:14:41; lambda_acceptance=0.4823
+[2026-09-02 11:59:21 HKT] [H] iteration 2000/5000 (40.0%); elapsed=00:07:59; rate=4.172 iter/s; ETA=00:11:59; lambda_acceptance=0.4795
+[2026-09-02 11:59:43 HKT] [mu] iteration 1500/5000 (30.0%); elapsed=00:08:21; rate=2.992 iter/s; ETA=00:19:29; lambda_acceptance=0.4520
+[2026-09-02 11:59:51 HKT] [A] iteration 2750/5000 (55.0%); elapsed=00:08:29; rate=5.394 iter/s; ETA=00:06:57; lambda_acceptance=NA
+[2026-09-02 12:00:05 HKT] [lambda] iteration 2000/5000 (40.0%); elapsed=00:08:43; rate=3.819 iter/s; ETA=00:13:05; lambda_acceptance=0.4820
+[2026-09-02 12:00:13 HKT] [H] iteration 2250/5000 (45.0%); elapsed=00:08:51; rate=4.231 iter/s; ETA=00:10:49; lambda_acceptance=0.4747
+[2026-09-02 12:00:42 HKT] [A] iteration 3000/5000 (60.0%); elapsed=00:09:20; rate=5.350 iter/s; ETA=00:06:13; lambda_acceptance=NA
+[2026-09-02 12:00:54 HKT] [lambda] iteration 2250/5000 (45.0%); elapsed=00:09:33; rate=3.926 iter/s; ETA=00:11:40; lambda_acceptance=0.4764
+[2026-09-02 12:01:17 HKT] [mu] iteration 1750/5000 (35.0%); elapsed=00:09:55; rate=2.938 iter/s; ETA=00:18:26; lambda_acceptance=0.4520
+[2026-09-02 12:01:31 HKT] [H] iteration 2500/5000 (50.0%); elapsed=00:10:10; rate=4.097 iter/s; ETA=00:10:10; lambda_acceptance=0.4720
+[2026-09-02 12:01:32 HKT] [A] iteration 3250/5000 (65.0%); elapsed=00:10:10; rate=5.319 iter/s; ETA=00:05:28; lambda_acceptance=NA
+[2026-09-02 12:01:43 HKT] [lambda] iteration 2500/5000 (50.0%); elapsed=00:10:21; rate=4.021 iter/s; ETA=00:10:21; lambda_acceptance=0.4740
+[2026-09-02 12:02:23 HKT] [A] iteration 3500/5000 (70.0%); elapsed=00:11:01; rate=5.294 iter/s; ETA=00:04:43; lambda_acceptance=NA
+[2026-09-02 12:02:32 HKT] [lambda] iteration 2750/5000 (55.0%); elapsed=00:11:10; rate=4.103 iter/s; ETA=00:09:08; lambda_acceptance=0.4669
+[2026-09-02 12:02:45 HKT] [mu] iteration 2000/5000 (40.0%); elapsed=00:11:23; rate=2.924 iter/s; ETA=00:17:05; lambda_acceptance=0.4525
+[2026-09-02 12:02:50 HKT] [H] iteration 2750/5000 (55.0%); elapsed=00:11:28; rate=3.992 iter/s; ETA=00:09:23; lambda_acceptance=0.4691
+[2026-09-02 12:02:56 HKT] [A] iteration 3750/5000 (75.0%); elapsed=00:11:34; rate=5.399 iter/s; ETA=00:03:51; lambda_acceptance=NA
+[2026-09-02 12:03:23 HKT] [A] iteration 4000/5000 (80.0%); elapsed=00:12:01; rate=5.542 iter/s; ETA=00:03:00; lambda_acceptance=NA
+[2026-09-02 12:03:38 HKT] [mu] iteration 2250/5000 (45.0%); elapsed=00:12:16; rate=3.055 iter/s; ETA=00:15:00; lambda_acceptance=0.4596
+[2026-09-02 12:03:42 HKT] [H] iteration 3000/5000 (60.0%); elapsed=00:12:20; rate=4.053 iter/s; ETA=00:08:13; lambda_acceptance=0.4700
+[2026-09-02 12:03:50 HKT] [A] iteration 4250/5000 (85.0%); elapsed=00:12:28; rate=5.675 iter/s; ETA=00:02:12; lambda_acceptance=NA
+[2026-09-02 12:03:56 HKT] [lambda] iteration 3000/5000 (60.0%); elapsed=00:12:35; rate=3.973 iter/s; ETA=00:08:23; lambda_acceptance=0.4663
+[2026-09-02 12:04:17 HKT] [A] iteration 4500/5000 (90.0%); elapsed=00:12:56; rate=5.799 iter/s; ETA=00:01:26; lambda_acceptance=NA
+[2026-09-02 12:04:30 HKT] [mu] iteration 2500/5000 (50.0%); elapsed=00:13:08; rate=3.171 iter/s; ETA=00:13:08; lambda_acceptance=0.4552
+[2026-09-02 12:04:33 HKT] [H] iteration 3250/5000 (65.0%); elapsed=00:13:11; rate=4.108 iter/s; ETA=00:07:06; lambda_acceptance=0.4698
+[2026-09-02 12:04:45 HKT] [A] iteration 4750/5000 (95.0%); elapsed=00:13:23; rate=5.914 iter/s; ETA=00:00:42; lambda_acceptance=NA
+[2026-09-02 12:05:11 HKT] [A] iteration 5000/5000 (100.0%); elapsed=00:13:50; rate=6.024 iter/s; ETA=00:00:00; lambda_acceptance=NA
+[2026-09-02 12:05:15 HKT] [A] downstream reduced chain complete; elapsed=00:13:50
+[2026-09-02 12:05:22 HKT] [mu] iteration 2750/5000 (55.0%); elapsed=00:14:00; rate=3.272 iter/s; ETA=00:11:27; lambda_acceptance=0.4520
+[2026-09-02 12:05:24 HKT] [H] iteration 3500/5000 (70.0%); elapsed=00:14:02; rate=4.155 iter/s; ETA=00:06:01; lambda_acceptance=0.4706
+[2026-09-02 12:05:24 HKT] [lambda] iteration 3250/5000 (65.0%); elapsed=00:14:02; rate=3.856 iter/s; ETA=00:07:33; lambda_acceptance=0.4615
+[2026-09-02 12:06:13 HKT] [mu] iteration 3000/5000 (60.0%); elapsed=00:14:51; rate=3.364 iter/s; ETA=00:09:54; lambda_acceptance=0.4500
+[2026-09-02 12:06:15 HKT] [H] iteration 3750/5000 (75.0%); elapsed=00:14:53; rate=4.197 iter/s; ETA=00:04:57; lambda_acceptance=0.4701
+[2026-09-02 12:06:52 HKT] [lambda] iteration 3500/5000 (70.0%); elapsed=00:15:30; rate=3.762 iter/s; ETA=00:06:38; lambda_acceptance=0.4617
+[2026-09-02 12:07:04 HKT] [mu] iteration 3250/5000 (65.0%); elapsed=00:15:43; rate=3.446 iter/s; ETA=00:08:27; lambda_acceptance=0.4535
+[2026-09-02 12:07:06 HKT] [H] iteration 4000/5000 (80.0%); elapsed=00:15:44; rate=4.235 iter/s; ETA=00:03:56; lambda_acceptance=0.4677
+[2026-09-02 12:07:55 HKT] [mu] iteration 3500/5000 (70.0%); elapsed=00:16:33; rate=3.521 iter/s; ETA=00:07:05; lambda_acceptance=0.4531
+[2026-09-02 12:07:57 HKT] [H] iteration 4250/5000 (85.0%); elapsed=00:16:35; rate=4.270 iter/s; ETA=00:02:55; lambda_acceptance=0.4666
+[2026-09-02 12:08:07 HKT] [lambda] iteration 3750/5000 (75.0%); elapsed=00:16:45; rate=3.730 iter/s; ETA=00:05:35; lambda_acceptance=0.4589
+[2026-09-02 12:08:46 HKT] [mu] iteration 3750/5000 (75.0%); elapsed=00:17:24; rate=3.591 iter/s; ETA=00:05:48; lambda_acceptance=0.4517
+[2026-09-02 12:08:48 HKT] [H] iteration 4500/5000 (90.0%); elapsed=00:17:26; rate=4.301 iter/s; ETA=00:01:56; lambda_acceptance=0.4678
+[2026-09-02 12:08:54 HKT] [lambda] iteration 4000/5000 (80.0%); elapsed=00:17:32; rate=3.799 iter/s; ETA=00:04:23; lambda_acceptance=0.4595
+[2026-09-02 12:09:35 HKT] [mu] iteration 4000/5000 (80.0%); elapsed=00:18:14; rate=3.656 iter/s; ETA=00:04:33; lambda_acceptance=0.4497
+[2026-09-02 12:09:38 HKT] [H] iteration 4750/5000 (95.0%); elapsed=00:18:16; rate=4.332 iter/s; ETA=00:00:57; lambda_acceptance=0.4684
+[2026-09-02 12:09:41 HKT] [lambda] iteration 4250/5000 (85.0%); elapsed=00:18:19; rate=3.864 iter/s; ETA=00:03:14; lambda_acceptance=0.4593
+[2026-09-02 12:10:25 HKT] [mu] iteration 4250/5000 (85.0%); elapsed=00:19:03; rate=3.717 iter/s; ETA=00:03:21; lambda_acceptance=0.4459
+[2026-09-02 12:10:28 HKT] [lambda] iteration 4500/5000 (90.0%); elapsed=00:19:06; rate=3.925 iter/s; ETA=00:02:07; lambda_acceptance=0.4622
+[2026-09-02 12:10:28 HKT] [H] iteration 5000/5000 (100.0%); elapsed=00:19:06; rate=4.360 iter/s; ETA=00:00:00; lambda_acceptance=0.4674
+[2026-09-02 12:10:31 HKT] [H] downstream reduced chain complete; elapsed=00:19:06
+[2026-09-02 12:11:14 HKT] [mu] iteration 4500/5000 (90.0%); elapsed=00:19:52; rate=3.774 iter/s; ETA=00:02:12; lambda_acceptance=0.4462
+[2026-09-02 12:11:15 HKT] [lambda] iteration 4750/5000 (95.0%); elapsed=00:19:53; rate=3.981 iter/s; ETA=00:01:02; lambda_acceptance=0.4611
+[2026-09-02 12:13:11 HKT] [mu] iteration 4750/5000 (95.0%); elapsed=00:21:49; rate=3.627 iter/s; ETA=00:01:08; lambda_acceptance=0.4444
+[2026-09-02 12:13:34 HKT] [lambda] iteration 5000/5000 (100.0%); elapsed=00:22:13; rate=3.751 iter/s; ETA=00:00:00; lambda_acceptance=0.4622
+[2026-09-02 12:13:39 HKT] [lambda] downstream reduced chain complete; elapsed=00:22:13
+[2026-09-02 12:15:00 HKT] [mu] iteration 5000/5000 (100.0%); elapsed=00:23:38; rate=3.525 iter/s; ETA=00:00:00; lambda_acceptance=0.4438
+[2026-09-02 12:15:00 HKT] [mu] downstream reduced chain complete; elapsed=00:23:38
+[2026-09-02 12:15:01 HKT] [H] ordinate evaluation start: draws=3000, workers=4, completed=0
+[2026-09-02 12:15:01 HKT] [H] draws 24/3000 (0.8%); elapsed=00:00:00; rate=115.035 draws/s; ETA=00:00:25
+[2026-09-02 12:15:01 HKT] [H] draws 48/3000 (1.6%); elapsed=00:00:00; rate=112.628 draws/s; ETA=00:00:26
+[2026-09-02 12:15:01 HKT] [H] draws 72/3000 (2.4%); elapsed=00:00:00; rate=120.981 draws/s; ETA=00:00:24
+[2026-09-02 12:15:01 HKT] [H] draws 96/3000 (3.2%); elapsed=00:00:00; rate=122.826 draws/s; ETA=00:00:23
+[2026-09-02 12:15:02 HKT] [H] draws 120/3000 (4.0%); elapsed=00:00:00; rate=124.687 draws/s; ETA=00:00:23
+[2026-09-02 12:15:02 HKT] [H] draws 144/3000 (4.8%); elapsed=00:00:01; rate=123.533 draws/s; ETA=00:00:23
+[2026-09-02 12:15:02 HKT] [H] draws 168/3000 (5.6%); elapsed=00:00:01; rate=125.467 draws/s; ETA=00:00:22
+[2026-09-02 12:15:02 HKT] [H] draws 192/3000 (6.4%); elapsed=00:00:01; rate=122.038 draws/s; ETA=00:00:23
+[2026-09-02 12:15:02 HKT] [H] draws 216/3000 (7.2%); elapsed=00:00:01; rate=123.075 draws/s; ETA=00:00:22
+[2026-09-02 12:15:03 HKT] [H] draws 240/3000 (8.0%); elapsed=00:00:01; rate=125.162 draws/s; ETA=00:00:22
+[2026-09-02 12:15:03 HKT] [H] draws 264/3000 (8.8%); elapsed=00:00:02; rate=124.412 draws/s; ETA=00:00:21
+[2026-09-02 12:15:03 HKT] [H] draws 288/3000 (9.6%); elapsed=00:00:02; rate=123.176 draws/s; ETA=00:00:22
+[2026-09-02 12:15:03 HKT] [H] draws 312/3000 (10.4%); elapsed=00:00:02; rate=122.821 draws/s; ETA=00:00:21
+[2026-09-02 12:15:03 HKT] [H] draws 336/3000 (11.2%); elapsed=00:00:02; rate=124.652 draws/s; ETA=00:00:21
+[2026-09-02 12:15:04 HKT] [H] draws 360/3000 (12.0%); elapsed=00:00:02; rate=124.134 draws/s; ETA=00:00:21
+[2026-09-02 12:15:04 HKT] [H] draws 384/3000 (12.8%); elapsed=00:00:03; rate=124.039 draws/s; ETA=00:00:21
+[2026-09-02 12:15:04 HKT] [H] draws 408/3000 (13.6%); elapsed=00:00:03; rate=124.558 draws/s; ETA=00:00:20
+[2026-09-02 12:15:04 HKT] [H] draws 432/3000 (14.4%); elapsed=00:00:03; rate=124.548 draws/s; ETA=00:00:20
+[2026-09-02 12:15:04 HKT] [H] draws 456/3000 (15.2%); elapsed=00:00:03; rate=124.873 draws/s; ETA=00:00:20
+[2026-09-02 12:15:04 HKT] [H] draws 480/3000 (16.0%); elapsed=00:00:03; rate=125.105 draws/s; ETA=00:00:20
+[2026-09-02 12:15:05 HKT] [H] draws 504/3000 (16.8%); elapsed=00:00:04; rate=125.879 draws/s; ETA=00:00:19
+[2026-09-02 12:15:05 HKT] [H] draws 528/3000 (17.6%); elapsed=00:00:04; rate=126.414 draws/s; ETA=00:00:19
+[2026-09-02 12:15:05 HKT] [H] draws 552/3000 (18.4%); elapsed=00:00:04; rate=126.324 draws/s; ETA=00:00:19
+[2026-09-02 12:15:05 HKT] [H] draws 576/3000 (19.2%); elapsed=00:00:04; rate=126.318 draws/s; ETA=00:00:19
+[2026-09-02 12:15:05 HKT] [H] draws 600/3000 (20.0%); elapsed=00:00:04; rate=126.897 draws/s; ETA=00:00:18
+[2026-09-02 12:15:06 HKT] [H] draws 624/3000 (20.8%); elapsed=00:00:04; rate=127.059 draws/s; ETA=00:00:18
+[2026-09-02 12:15:06 HKT] [H] draws 648/3000 (21.6%); elapsed=00:00:05; rate=127.630 draws/s; ETA=00:00:18
+[2026-09-02 12:15:06 HKT] [H] draws 672/3000 (22.4%); elapsed=00:00:05; rate=127.740 draws/s; ETA=00:00:18
+[2026-09-02 12:15:06 HKT] [H] draws 696/3000 (23.2%); elapsed=00:00:05; rate=127.755 draws/s; ETA=00:00:18
+[2026-09-02 12:15:06 HKT] [H] draws 720/3000 (24.0%); elapsed=00:00:05; rate=127.406 draws/s; ETA=00:00:17
+[2026-09-02 12:15:07 HKT] [H] draws 744/3000 (24.8%); elapsed=00:00:05; rate=126.546 draws/s; ETA=00:00:17
+[2026-09-02 12:15:07 HKT] [H] draws 768/3000 (25.6%); elapsed=00:00:06; rate=126.228 draws/s; ETA=00:00:17
+[2026-09-02 12:15:07 HKT] [H] draws 792/3000 (26.4%); elapsed=00:00:06; rate=126.268 draws/s; ETA=00:00:17
+[2026-09-02 12:15:07 HKT] [H] draws 816/3000 (27.2%); elapsed=00:00:06; rate=125.387 draws/s; ETA=00:00:17
+[2026-09-02 12:15:07 HKT] [H] draws 840/3000 (28.0%); elapsed=00:00:06; rate=125.244 draws/s; ETA=00:00:17
+[2026-09-02 12:15:08 HKT] [H] draws 864/3000 (28.8%); elapsed=00:00:06; rate=124.855 draws/s; ETA=00:00:17
+[2026-09-02 12:15:08 HKT] [H] draws 888/3000 (29.6%); elapsed=00:00:07; rate=125.498 draws/s; ETA=00:00:16
+[2026-09-02 12:15:08 HKT] [H] draws 912/3000 (30.4%); elapsed=00:00:07; rate=125.419 draws/s; ETA=00:00:16
+[2026-09-02 12:15:08 HKT] [H] draws 936/3000 (31.2%); elapsed=00:00:07; rate=125.539 draws/s; ETA=00:00:16
+[2026-09-02 12:15:08 HKT] [H] draws 960/3000 (32.0%); elapsed=00:00:07; rate=125.782 draws/s; ETA=00:00:16
+[2026-09-02 12:15:08 HKT] [H] draws 984/3000 (32.8%); elapsed=00:00:07; rate=126.414 draws/s; ETA=00:00:15
+[2026-09-02 12:15:09 HKT] [H] draws 1008/3000 (33.6%); elapsed=00:00:07; rate=126.514 draws/s; ETA=00:00:15
+[2026-09-02 12:15:09 HKT] [H] draws 1032/3000 (34.4%); elapsed=00:00:08; rate=126.692 draws/s; ETA=00:00:15
+[2026-09-02 12:15:09 HKT] [H] draws 1056/3000 (35.2%); elapsed=00:00:08; rate=126.889 draws/s; ETA=00:00:15
+[2026-09-02 12:15:09 HKT] [H] draws 1080/3000 (36.0%); elapsed=00:00:08; rate=126.492 draws/s; ETA=00:00:15
+[2026-09-02 12:15:09 HKT] [H] draws 1104/3000 (36.8%); elapsed=00:00:08; rate=126.090 draws/s; ETA=00:00:15
+[2026-09-02 12:15:10 HKT] [H] draws 1128/3000 (37.6%); elapsed=00:00:08; rate=126.133 draws/s; ETA=00:00:14
+[2026-09-02 12:15:10 HKT] [H] draws 1152/3000 (38.4%); elapsed=00:00:09; rate=126.329 draws/s; ETA=00:00:14
+[2026-09-02 12:15:10 HKT] [H] draws 1176/3000 (39.2%); elapsed=00:00:09; rate=126.506 draws/s; ETA=00:00:14
+[2026-09-02 12:15:10 HKT] [H] draws 1200/3000 (40.0%); elapsed=00:00:09; rate=126.857 draws/s; ETA=00:00:14
+[2026-09-02 12:15:10 HKT] [H] draws 1224/3000 (40.8%); elapsed=00:00:09; rate=126.693 draws/s; ETA=00:00:14
+[2026-09-02 12:15:10 HKT] [H] draws 1248/3000 (41.6%); elapsed=00:00:09; rate=127.248 draws/s; ETA=00:00:13
+[2026-09-02 12:15:11 HKT] [H] draws 1272/3000 (42.4%); elapsed=00:00:09; rate=127.555 draws/s; ETA=00:00:13
+[2026-09-02 12:15:11 HKT] [H] draws 1296/3000 (43.2%); elapsed=00:00:10; rate=127.663 draws/s; ETA=00:00:13
+[2026-09-02 12:15:11 HKT] [H] draws 1320/3000 (44.0%); elapsed=00:00:10; rate=127.970 draws/s; ETA=00:00:13
+[2026-09-02 12:15:11 HKT] [H] draws 1344/3000 (44.8%); elapsed=00:00:10; rate=128.150 draws/s; ETA=00:00:12
+[2026-09-02 12:15:11 HKT] [H] draws 1368/3000 (45.6%); elapsed=00:00:10; rate=128.553 draws/s; ETA=00:00:12
+[2026-09-02 12:15:11 HKT] [H] draws 1392/3000 (46.4%); elapsed=00:00:10; rate=128.653 draws/s; ETA=00:00:12
+[2026-09-02 12:15:12 HKT] [H] draws 1416/3000 (47.2%); elapsed=00:00:11; rate=128.681 draws/s; ETA=00:00:12
+[2026-09-02 12:15:12 HKT] [H] draws 1440/3000 (48.0%); elapsed=00:00:11; rate=128.805 draws/s; ETA=00:00:12
+[2026-09-02 12:15:12 HKT] [H] draws 1464/3000 (48.8%); elapsed=00:00:11; rate=128.875 draws/s; ETA=00:00:11
+[2026-09-02 12:15:12 HKT] [H] draws 1488/3000 (49.6%); elapsed=00:00:11; rate=128.943 draws/s; ETA=00:00:11
+[2026-09-02 12:15:12 HKT] [H] draws 1512/3000 (50.4%); elapsed=00:00:11; rate=128.818 draws/s; ETA=00:00:11
+[2026-09-02 12:15:13 HKT] [H] draws 1536/3000 (51.2%); elapsed=00:00:11; rate=129.207 draws/s; ETA=00:00:11
+[2026-09-02 12:15:13 HKT] [H] draws 1560/3000 (52.0%); elapsed=00:00:12; rate=128.953 draws/s; ETA=00:00:11
+[2026-09-02 12:15:13 HKT] [H] draws 1584/3000 (52.8%); elapsed=00:00:12; rate=128.767 draws/s; ETA=00:00:10
+[2026-09-02 12:15:13 HKT] [H] draws 1608/3000 (53.6%); elapsed=00:00:12; rate=128.668 draws/s; ETA=00:00:10
+[2026-09-02 12:15:13 HKT] [H] draws 1632/3000 (54.4%); elapsed=00:00:12; rate=128.513 draws/s; ETA=00:00:10
+[2026-09-02 12:15:14 HKT] [H] draws 1656/3000 (55.2%); elapsed=00:00:12; rate=128.708 draws/s; ETA=00:00:10
+[2026-09-02 12:15:14 HKT] [H] draws 1680/3000 (56.0%); elapsed=00:00:13; rate=128.585 draws/s; ETA=00:00:10
+[2026-09-02 12:15:14 HKT] [H] draws 1704/3000 (56.8%); elapsed=00:00:13; rate=128.772 draws/s; ETA=00:00:10
+[2026-09-02 12:15:14 HKT] [H] draws 1728/3000 (57.6%); elapsed=00:00:13; rate=128.927 draws/s; ETA=00:00:09
+[2026-09-02 12:15:14 HKT] [H] draws 1752/3000 (58.4%); elapsed=00:00:13; rate=128.731 draws/s; ETA=00:00:09
+[2026-09-02 12:15:14 HKT] [H] draws 1776/3000 (59.2%); elapsed=00:00:13; rate=128.348 draws/s; ETA=00:00:09
+[2026-09-02 12:15:15 HKT] [H] draws 1800/3000 (60.0%); elapsed=00:00:14; rate=128.040 draws/s; ETA=00:00:09
+[2026-09-02 12:15:15 HKT] [H] draws 1824/3000 (60.8%); elapsed=00:00:14; rate=128.014 draws/s; ETA=00:00:09
+[2026-09-02 12:15:15 HKT] [H] draws 1848/3000 (61.6%); elapsed=00:00:14; rate=128.110 draws/s; ETA=00:00:08
+[2026-09-02 12:15:15 HKT] [H] draws 1872/3000 (62.4%); elapsed=00:00:14; rate=128.191 draws/s; ETA=00:00:08
+[2026-09-02 12:15:15 HKT] [H] draws 1896/3000 (63.2%); elapsed=00:00:14; rate=128.304 draws/s; ETA=00:00:08
+[2026-09-02 12:15:16 HKT] [H] draws 1920/3000 (64.0%); elapsed=00:00:14; rate=128.260 draws/s; ETA=00:00:08
+[2026-09-02 12:15:16 HKT] [H] draws 1944/3000 (64.8%); elapsed=00:00:15; rate=128.068 draws/s; ETA=00:00:08
+[2026-09-02 12:15:16 HKT] [H] draws 1968/3000 (65.6%); elapsed=00:00:15; rate=127.993 draws/s; ETA=00:00:08
+[2026-09-02 12:15:16 HKT] [H] draws 1992/3000 (66.4%); elapsed=00:00:15; rate=127.865 draws/s; ETA=00:00:07
+[2026-09-02 12:15:16 HKT] [H] draws 2016/3000 (67.2%); elapsed=00:00:15; rate=127.650 draws/s; ETA=00:00:07
+[2026-09-02 12:15:17 HKT] [H] draws 2040/3000 (68.0%); elapsed=00:00:15; rate=127.661 draws/s; ETA=00:00:07
+[2026-09-02 12:15:17 HKT] [H] draws 2064/3000 (68.8%); elapsed=00:00:16; rate=127.661 draws/s; ETA=00:00:07
+[2026-09-02 12:15:17 HKT] [H] draws 2088/3000 (69.6%); elapsed=00:00:16; rate=127.475 draws/s; ETA=00:00:07
+[2026-09-02 12:15:17 HKT] [H] draws 2112/3000 (70.4%); elapsed=00:00:16; rate=127.456 draws/s; ETA=00:00:06
+[2026-09-02 12:15:17 HKT] [H] draws 2136/3000 (71.2%); elapsed=00:00:16; rate=127.164 draws/s; ETA=00:00:06
+[2026-09-02 12:15:18 HKT] [H] draws 2160/3000 (72.0%); elapsed=00:00:16; rate=127.110 draws/s; ETA=00:00:06
+[2026-09-02 12:15:18 HKT] [H] draws 2184/3000 (72.8%); elapsed=00:00:17; rate=127.313 draws/s; ETA=00:00:06
+[2026-09-02 12:15:18 HKT] [H] draws 2208/3000 (73.6%); elapsed=00:00:17; rate=127.326 draws/s; ETA=00:00:06
+[2026-09-02 12:15:18 HKT] [H] draws 2232/3000 (74.4%); elapsed=00:00:17; rate=127.184 draws/s; ETA=00:00:06
+[2026-09-02 12:15:18 HKT] [H] draws 2256/3000 (75.2%); elapsed=00:00:17; rate=127.179 draws/s; ETA=00:00:05
+[2026-09-02 12:15:19 HKT] [H] draws 2280/3000 (76.0%); elapsed=00:00:17; rate=127.065 draws/s; ETA=00:00:05
+[2026-09-02 12:15:19 HKT] [H] draws 2304/3000 (76.8%); elapsed=00:00:18; rate=127.082 draws/s; ETA=00:00:05
+[2026-09-02 12:15:19 HKT] [H] draws 2328/3000 (77.6%); elapsed=00:00:18; rate=127.191 draws/s; ETA=00:00:05
+[2026-09-02 12:15:19 HKT] [H] draws 2352/3000 (78.4%); elapsed=00:00:18; rate=127.096 draws/s; ETA=00:00:05
+[2026-09-02 12:15:19 HKT] [H] draws 2376/3000 (79.2%); elapsed=00:00:18; rate=126.954 draws/s; ETA=00:00:04
+[2026-09-02 12:15:20 HKT] [H] draws 2400/3000 (80.0%); elapsed=00:00:18; rate=126.762 draws/s; ETA=00:00:04
+[2026-09-02 12:15:20 HKT] [H] draws 2424/3000 (80.8%); elapsed=00:00:19; rate=126.625 draws/s; ETA=00:00:04
+[2026-09-02 12:15:20 HKT] [H] draws 2448/3000 (81.6%); elapsed=00:00:19; rate=126.478 draws/s; ETA=00:00:04
+[2026-09-02 12:15:20 HKT] [H] draws 2472/3000 (82.4%); elapsed=00:00:19; rate=126.358 draws/s; ETA=00:00:04
+[2026-09-02 12:15:20 HKT] [H] draws 2496/3000 (83.2%); elapsed=00:00:19; rate=126.166 draws/s; ETA=00:00:03
+[2026-09-02 12:15:21 HKT] [H] draws 2520/3000 (84.0%); elapsed=00:00:19; rate=126.074 draws/s; ETA=00:00:03
+[2026-09-02 12:15:21 HKT] [H] draws 2544/3000 (84.8%); elapsed=00:00:20; rate=126.097 draws/s; ETA=00:00:03
+[2026-09-02 12:15:21 HKT] [H] draws 2568/3000 (85.6%); elapsed=00:00:20; rate=126.032 draws/s; ETA=00:00:03
+[2026-09-02 12:15:21 HKT] [H] draws 2592/3000 (86.4%); elapsed=00:00:20; rate=125.954 draws/s; ETA=00:00:03
+[2026-09-02 12:15:21 HKT] [H] draws 2616/3000 (87.2%); elapsed=00:00:20; rate=125.997 draws/s; ETA=00:00:03
+[2026-09-02 12:15:22 HKT] [H] draws 2640/3000 (88.0%); elapsed=00:00:20; rate=125.923 draws/s; ETA=00:00:02
+[2026-09-02 12:15:22 HKT] [H] draws 2664/3000 (88.8%); elapsed=00:00:21; rate=125.975 draws/s; ETA=00:00:02
+[2026-09-02 12:15:22 HKT] [H] draws 2688/3000 (89.6%); elapsed=00:00:21; rate=125.993 draws/s; ETA=00:00:02
+[2026-09-02 12:15:22 HKT] [H] draws 2712/3000 (90.4%); elapsed=00:00:21; rate=126.097 draws/s; ETA=00:00:02
+[2026-09-02 12:15:22 HKT] [H] draws 2736/3000 (91.2%); elapsed=00:00:21; rate=126.163 draws/s; ETA=00:00:02
+[2026-09-02 12:15:23 HKT] [H] draws 2760/3000 (92.0%); elapsed=00:00:21; rate=126.029 draws/s; ETA=00:00:01
+[2026-09-02 12:15:23 HKT] [H] draws 2784/3000 (92.8%); elapsed=00:00:22; rate=125.873 draws/s; ETA=00:00:01
+[2026-09-02 12:15:23 HKT] [H] draws 2808/3000 (93.6%); elapsed=00:00:22; rate=125.984 draws/s; ETA=00:00:01
+[2026-09-02 12:15:23 HKT] [H] draws 2832/3000 (94.4%); elapsed=00:00:22; rate=126.036 draws/s; ETA=00:00:01
+[2026-09-02 12:15:23 HKT] [H] draws 2856/3000 (95.2%); elapsed=00:00:22; rate=126.083 draws/s; ETA=00:00:01
+[2026-09-02 12:15:23 HKT] [H] draws 2880/3000 (96.0%); elapsed=00:00:22; rate=126.132 draws/s; ETA=00:00:00
+[2026-09-02 12:15:24 HKT] [H] draws 2904/3000 (96.8%); elapsed=00:00:23; rate=126.115 draws/s; ETA=00:00:00
+[2026-09-02 12:15:24 HKT] [H] draws 2928/3000 (97.6%); elapsed=00:00:23; rate=126.137 draws/s; ETA=00:00:00
+[2026-09-02 12:15:24 HKT] [H] draws 2952/3000 (98.4%); elapsed=00:00:23; rate=126.167 draws/s; ETA=00:00:00
+[2026-09-02 12:15:24 HKT] [H] draws 2976/3000 (99.2%); elapsed=00:00:23; rate=126.120 draws/s; ETA=00:00:00
+[2026-09-02 12:15:24 HKT] [H] draws 3000/3000 (100.0%); elapsed=00:00:23; rate=126.250 draws/s; ETA=00:00:00
+[2026-09-02 12:15:24 HKT] [mu] ordinate evaluation start: draws=3000, workers=4, completed=0
+[2026-09-02 12:15:26 HKT] [mu] draws 24/3000 (0.8%); elapsed=00:00:01; rate=15.495 draws/s; ETA=00:03:12
+[2026-09-02 12:15:28 HKT] [mu] draws 48/3000 (1.6%); elapsed=00:00:03; rate=13.898 draws/s; ETA=00:03:32
+[2026-09-02 12:15:29 HKT] [mu] draws 72/3000 (2.4%); elapsed=00:00:04; rate=14.813 draws/s; ETA=00:03:17
+[2026-09-02 12:15:31 HKT] [mu] draws 96/3000 (3.2%); elapsed=00:00:06; rate=14.486 draws/s; ETA=00:03:20
+[2026-09-02 12:15:33 HKT] [mu] draws 120/3000 (4.0%); elapsed=00:00:08; rate=14.143 draws/s; ETA=00:03:23
+[2026-09-02 12:15:35 HKT] [mu] draws 144/3000 (4.8%); elapsed=00:00:10; rate=13.846 draws/s; ETA=00:03:26
+[2026-09-02 12:15:36 HKT] [mu] draws 168/3000 (5.6%); elapsed=00:00:11; rate=14.331 draws/s; ETA=00:03:17
+[2026-09-02 12:15:37 HKT] [mu] draws 192/3000 (6.4%); elapsed=00:00:12; rate=14.851 draws/s; ETA=00:03:09
+[2026-09-02 12:15:39 HKT] [mu] draws 216/3000 (7.2%); elapsed=00:00:14; rate=15.028 draws/s; ETA=00:03:05
+[2026-09-02 12:15:40 HKT] [mu] draws 240/3000 (8.0%); elapsed=00:00:15; rate=15.090 draws/s; ETA=00:03:02
+[2026-09-02 12:15:42 HKT] [mu] draws 264/3000 (8.8%); elapsed=00:00:17; rate=15.066 draws/s; ETA=00:03:01
+[2026-09-02 12:15:44 HKT] [mu] draws 288/3000 (9.6%); elapsed=00:00:19; rate=15.049 draws/s; ETA=00:03:00
+[2026-09-02 12:15:45 HKT] [mu] draws 312/3000 (10.4%); elapsed=00:00:20; rate=15.063 draws/s; ETA=00:02:58
+[2026-09-02 12:15:47 HKT] [mu] draws 336/3000 (11.2%); elapsed=00:00:22; rate=14.908 draws/s; ETA=00:02:58
+[2026-09-02 12:15:49 HKT] [mu] draws 360/3000 (12.0%); elapsed=00:00:24; rate=14.957 draws/s; ETA=00:02:56
+[2026-09-02 12:15:50 HKT] [mu] draws 384/3000 (12.8%); elapsed=00:00:25; rate=14.983 draws/s; ETA=00:02:54
+[2026-09-02 12:15:52 HKT] [mu] draws 408/3000 (13.6%); elapsed=00:00:27; rate=15.094 draws/s; ETA=00:02:51
+[2026-09-02 12:15:53 HKT] [mu] draws 432/3000 (14.4%); elapsed=00:00:28; rate=14.949 draws/s; ETA=00:02:51
+[2026-09-02 12:15:55 HKT] [mu] draws 456/3000 (15.2%); elapsed=00:00:30; rate=14.951 draws/s; ETA=00:02:50
+[2026-09-02 12:15:57 HKT] [mu] draws 480/3000 (16.0%); elapsed=00:00:32; rate=14.938 draws/s; ETA=00:02:48
+[2026-09-02 12:15:58 HKT] [mu] draws 504/3000 (16.8%); elapsed=00:00:33; rate=14.997 draws/s; ETA=00:02:46
+[2026-09-02 12:15:59 HKT] [mu] draws 528/3000 (17.6%); elapsed=00:00:34; rate=15.115 draws/s; ETA=00:02:43
+[2026-09-02 12:16:01 HKT] [mu] draws 552/3000 (18.4%); elapsed=00:00:36; rate=15.178 draws/s; ETA=00:02:41
+[2026-09-02 12:16:02 HKT] [mu] draws 576/3000 (19.2%); elapsed=00:00:37; rate=15.254 draws/s; ETA=00:02:38
+[2026-09-02 12:16:04 HKT] [mu] draws 600/3000 (20.0%); elapsed=00:00:39; rate=15.203 draws/s; ETA=00:02:37
+[2026-09-02 12:16:05 HKT] [mu] draws 624/3000 (20.8%); elapsed=00:00:40; rate=15.299 draws/s; ETA=00:02:35
+[2026-09-02 12:16:07 HKT] [mu] draws 648/3000 (21.6%); elapsed=00:00:42; rate=15.281 draws/s; ETA=00:02:33
+[2026-09-02 12:16:08 HKT] [mu] draws 672/3000 (22.4%); elapsed=00:00:43; rate=15.377 draws/s; ETA=00:02:31
+[2026-09-02 12:16:09 HKT] [mu] draws 696/3000 (23.2%); elapsed=00:00:44; rate=15.472 draws/s; ETA=00:02:28
+[2026-09-02 12:16:11 HKT] [mu] draws 720/3000 (24.0%); elapsed=00:00:46; rate=15.494 draws/s; ETA=00:02:27
+[2026-09-02 12:16:13 HKT] [mu] draws 744/3000 (24.8%); elapsed=00:00:48; rate=15.382 draws/s; ETA=00:02:26
+[2026-09-02 12:16:15 HKT] [mu] draws 768/3000 (25.6%); elapsed=00:00:50; rate=15.339 draws/s; ETA=00:02:25
+[2026-09-02 12:16:16 HKT] [mu] draws 792/3000 (26.4%); elapsed=00:00:51; rate=15.242 draws/s; ETA=00:02:24
+[2026-09-02 12:16:18 HKT] [mu] draws 816/3000 (27.2%); elapsed=00:00:53; rate=15.302 draws/s; ETA=00:02:22
+[2026-09-02 12:16:19 HKT] [mu] draws 840/3000 (28.0%); elapsed=00:00:54; rate=15.312 draws/s; ETA=00:02:21
+[2026-09-02 12:16:21 HKT] [mu] draws 864/3000 (28.8%); elapsed=00:00:56; rate=15.255 draws/s; ETA=00:02:20
+[2026-09-02 12:16:23 HKT] [mu] draws 888/3000 (29.6%); elapsed=00:00:58; rate=15.269 draws/s; ETA=00:02:18
+[2026-09-02 12:16:24 HKT] [mu] draws 912/3000 (30.4%); elapsed=00:00:59; rate=15.282 draws/s; ETA=00:02:16
+[2026-09-02 12:16:26 HKT] [mu] draws 936/3000 (31.2%); elapsed=00:01:01; rate=15.328 draws/s; ETA=00:02:14
+[2026-09-02 12:16:27 HKT] [mu] draws 960/3000 (32.0%); elapsed=00:01:02; rate=15.273 draws/s; ETA=00:02:13
+[2026-09-02 12:16:29 HKT] [mu] draws 984/3000 (32.8%); elapsed=00:01:04; rate=15.308 draws/s; ETA=00:02:11
+[2026-09-02 12:16:30 HKT] [mu] draws 1008/3000 (33.6%); elapsed=00:01:05; rate=15.310 draws/s; ETA=00:02:10
+[2026-09-02 12:16:32 HKT] [mu] draws 1032/3000 (34.4%); elapsed=00:01:07; rate=15.301 draws/s; ETA=00:02:08
+[2026-09-02 12:16:33 HKT] [mu] draws 1056/3000 (35.2%); elapsed=00:01:08; rate=15.330 draws/s; ETA=00:02:06
+[2026-09-02 12:16:35 HKT] [mu] draws 1080/3000 (36.0%); elapsed=00:01:10; rate=15.338 draws/s; ETA=00:02:05
+[2026-09-02 12:16:36 HKT] [mu] draws 1104/3000 (36.8%); elapsed=00:01:11; rate=15.397 draws/s; ETA=00:02:03
+[2026-09-02 12:16:38 HKT] [mu] draws 1128/3000 (37.6%); elapsed=00:01:13; rate=15.434 draws/s; ETA=00:02:01
+[2026-09-02 12:16:39 HKT] [mu] draws 1152/3000 (38.4%); elapsed=00:01:14; rate=15.435 draws/s; ETA=00:01:59
+[2026-09-02 12:16:41 HKT] [mu] draws 1176/3000 (39.2%); elapsed=00:01:16; rate=15.392 draws/s; ETA=00:01:58
+[2026-09-02 12:16:42 HKT] [mu] draws 1200/3000 (40.0%); elapsed=00:01:17; rate=15.442 draws/s; ETA=00:01:56
+[2026-09-02 12:16:44 HKT] [mu] draws 1224/3000 (40.8%); elapsed=00:01:19; rate=15.472 draws/s; ETA=00:01:54
+[2026-09-02 12:16:45 HKT] [mu] draws 1248/3000 (41.6%); elapsed=00:01:20; rate=15.505 draws/s; ETA=00:01:52
+[2026-09-02 12:16:46 HKT] [mu] draws 1272/3000 (42.4%); elapsed=00:01:21; rate=15.581 draws/s; ETA=00:01:50
+[2026-09-02 12:16:48 HKT] [mu] draws 1296/3000 (43.2%); elapsed=00:01:23; rate=15.536 draws/s; ETA=00:01:49
+[2026-09-02 12:16:49 HKT] [mu] draws 1320/3000 (44.0%); elapsed=00:01:24; rate=15.534 draws/s; ETA=00:01:48
+[2026-09-02 12:16:51 HKT] [mu] draws 1344/3000 (44.8%); elapsed=00:01:26; rate=15.522 draws/s; ETA=00:01:46
+[2026-09-02 12:16:53 HKT] [mu] draws 1368/3000 (45.6%); elapsed=00:01:28; rate=15.511 draws/s; ETA=00:01:45
+[2026-09-02 12:16:54 HKT] [mu] draws 1392/3000 (46.4%); elapsed=00:01:29; rate=15.509 draws/s; ETA=00:01:43
+[2026-09-02 12:16:56 HKT] [mu] draws 1416/3000 (47.2%); elapsed=00:01:31; rate=15.530 draws/s; ETA=00:01:41
+[2026-09-02 12:16:57 HKT] [mu] draws 1440/3000 (48.0%); elapsed=00:01:32; rate=15.568 draws/s; ETA=00:01:40
+[2026-09-02 12:16:59 HKT] [mu] draws 1464/3000 (48.8%); elapsed=00:01:34; rate=15.554 draws/s; ETA=00:01:38
+[2026-09-02 12:17:00 HKT] [mu] draws 1488/3000 (49.6%); elapsed=00:01:35; rate=15.515 draws/s; ETA=00:01:37
+[2026-09-02 12:17:02 HKT] [mu] draws 1512/3000 (50.4%); elapsed=00:01:37; rate=15.537 draws/s; ETA=00:01:35
+[2026-09-02 12:17:03 HKT] [mu] draws 1536/3000 (51.2%); elapsed=00:01:38; rate=15.552 draws/s; ETA=00:01:34
+[2026-09-02 12:17:05 HKT] [mu] draws 1560/3000 (52.0%); elapsed=00:01:40; rate=15.569 draws/s; ETA=00:01:32
+[2026-09-02 12:17:06 HKT] [mu] draws 1584/3000 (52.8%); elapsed=00:01:41; rate=15.550 draws/s; ETA=00:01:31
+[2026-09-02 12:17:08 HKT] [mu] draws 1608/3000 (53.6%); elapsed=00:01:43; rate=15.592 draws/s; ETA=00:01:29
+[2026-09-02 12:17:09 HKT] [mu] draws 1632/3000 (54.4%); elapsed=00:01:44; rate=15.595 draws/s; ETA=00:01:27
+[2026-09-02 12:17:11 HKT] [mu] draws 1656/3000 (55.2%); elapsed=00:01:46; rate=15.608 draws/s; ETA=00:01:26
+[2026-09-02 12:17:12 HKT] [mu] draws 1680/3000 (56.0%); elapsed=00:01:47; rate=15.642 draws/s; ETA=00:01:24
+[2026-09-02 12:17:13 HKT] [mu] draws 1704/3000 (56.8%); elapsed=00:01:48; rate=15.680 draws/s; ETA=00:01:22
+[2026-09-02 12:17:15 HKT] [mu] draws 1728/3000 (57.6%); elapsed=00:01:50; rate=15.701 draws/s; ETA=00:01:21
+[2026-09-02 12:17:16 HKT] [mu] draws 1752/3000 (58.4%); elapsed=00:01:51; rate=15.697 draws/s; ETA=00:01:19
+[2026-09-02 12:17:18 HKT] [mu] draws 1776/3000 (59.2%); elapsed=00:01:53; rate=15.704 draws/s; ETA=00:01:17
+[2026-09-02 12:17:19 HKT] [mu] draws 1800/3000 (60.0%); elapsed=00:01:54; rate=15.725 draws/s; ETA=00:01:16
+[2026-09-02 12:17:20 HKT] [mu] draws 1824/3000 (60.8%); elapsed=00:01:55; rate=15.759 draws/s; ETA=00:01:14
+[2026-09-02 12:17:22 HKT] [mu] draws 1848/3000 (61.6%); elapsed=00:01:57; rate=15.786 draws/s; ETA=00:01:12
+[2026-09-02 12:17:23 HKT] [mu] draws 1872/3000 (62.4%); elapsed=00:01:58; rate=15.800 draws/s; ETA=00:01:11
+[2026-09-02 12:17:25 HKT] [mu] draws 1896/3000 (63.2%); elapsed=00:02:00; rate=15.770 draws/s; ETA=00:01:10
+[2026-09-02 12:17:26 HKT] [mu] draws 1920/3000 (64.0%); elapsed=00:02:01; rate=15.793 draws/s; ETA=00:01:08
+[2026-09-02 12:17:27 HKT] [mu] draws 1944/3000 (64.8%); elapsed=00:02:03; rate=15.804 draws/s; ETA=00:01:06
+[2026-09-02 12:17:29 HKT] [mu] draws 1968/3000 (65.6%); elapsed=00:02:04; rate=15.814 draws/s; ETA=00:01:05
+[2026-09-02 12:17:30 HKT] [mu] draws 1992/3000 (66.4%); elapsed=00:02:05; rate=15.831 draws/s; ETA=00:01:03
+[2026-09-02 12:17:32 HKT] [mu] draws 2016/3000 (67.2%); elapsed=00:02:07; rate=15.848 draws/s; ETA=00:01:02
+[2026-09-02 12:17:33 HKT] [mu] draws 2040/3000 (68.0%); elapsed=00:02:08; rate=15.848 draws/s; ETA=00:01:00
+[2026-09-02 12:17:34 HKT] [mu] draws 2064/3000 (68.8%); elapsed=00:02:09; rate=15.877 draws/s; ETA=00:00:58
+[2026-09-02 12:17:36 HKT] [mu] draws 2088/3000 (69.6%); elapsed=00:02:11; rate=15.901 draws/s; ETA=00:00:57
+[2026-09-02 12:17:37 HKT] [mu] draws 2112/3000 (70.4%); elapsed=00:02:12; rate=15.940 draws/s; ETA=00:00:55
+[2026-09-02 12:17:38 HKT] [mu] draws 2136/3000 (71.2%); elapsed=00:02:13; rate=15.946 draws/s; ETA=00:00:54
+[2026-09-02 12:17:40 HKT] [mu] draws 2160/3000 (72.0%); elapsed=00:02:15; rate=15.921 draws/s; ETA=00:00:52
+[2026-09-02 12:17:42 HKT] [mu] draws 2184/3000 (72.8%); elapsed=00:02:17; rate=15.927 draws/s; ETA=00:00:51
+[2026-09-02 12:17:43 HKT] [mu] draws 2208/3000 (73.6%); elapsed=00:02:18; rate=15.886 draws/s; ETA=00:00:49
+[2026-09-02 12:17:45 HKT] [mu] draws 2232/3000 (74.4%); elapsed=00:02:20; rate=15.894 draws/s; ETA=00:00:48
+[2026-09-02 12:17:47 HKT] [mu] draws 2256/3000 (75.2%); elapsed=00:02:22; rate=15.849 draws/s; ETA=00:00:46
+[2026-09-02 12:17:48 HKT] [mu] draws 2280/3000 (76.0%); elapsed=00:02:23; rate=15.850 draws/s; ETA=00:00:45
+[2026-09-02 12:17:50 HKT] [mu] draws 2304/3000 (76.8%); elapsed=00:02:25; rate=15.829 draws/s; ETA=00:00:43
+[2026-09-02 12:17:52 HKT] [mu] draws 2328/3000 (77.6%); elapsed=00:02:27; rate=15.829 draws/s; ETA=00:00:42
+[2026-09-02 12:17:53 HKT] [mu] draws 2352/3000 (78.4%); elapsed=00:02:28; rate=15.831 draws/s; ETA=00:00:40
+[2026-09-02 12:17:55 HKT] [mu] draws 2376/3000 (79.2%); elapsed=00:02:30; rate=15.808 draws/s; ETA=00:00:39
+[2026-09-02 12:17:56 HKT] [mu] draws 2400/3000 (80.0%); elapsed=00:02:31; rate=15.801 draws/s; ETA=00:00:37
+[2026-09-02 12:17:58 HKT] [mu] draws 2424/3000 (80.8%); elapsed=00:02:33; rate=15.812 draws/s; ETA=00:00:36
+[2026-09-02 12:17:59 HKT] [mu] draws 2448/3000 (81.6%); elapsed=00:02:34; rate=15.825 draws/s; ETA=00:00:34
+[2026-09-02 12:18:01 HKT] [mu] draws 2472/3000 (82.4%); elapsed=00:02:36; rate=15.787 draws/s; ETA=00:00:33
+[2026-09-02 12:18:02 HKT] [mu] draws 2496/3000 (83.2%); elapsed=00:02:38; rate=15.797 draws/s; ETA=00:00:31
+[2026-09-02 12:18:04 HKT] [mu] draws 2520/3000 (84.0%); elapsed=00:02:39; rate=15.825 draws/s; ETA=00:00:30
+[2026-09-02 12:18:05 HKT] [mu] draws 2544/3000 (84.8%); elapsed=00:02:40; rate=15.853 draws/s; ETA=00:00:28
+[2026-09-02 12:18:06 HKT] [mu] draws 2568/3000 (85.6%); elapsed=00:02:41; rate=15.882 draws/s; ETA=00:00:27
+[2026-09-02 12:18:08 HKT] [mu] draws 2592/3000 (86.4%); elapsed=00:02:43; rate=15.891 draws/s; ETA=00:00:25
+[2026-09-02 12:18:09 HKT] [mu] draws 2616/3000 (87.2%); elapsed=00:02:44; rate=15.901 draws/s; ETA=00:00:24
+[2026-09-02 12:18:10 HKT] [mu] draws 2640/3000 (88.0%); elapsed=00:02:45; rate=15.922 draws/s; ETA=00:00:22
+[2026-09-02 12:18:12 HKT] [mu] draws 2664/3000 (88.8%); elapsed=00:02:47; rate=15.944 draws/s; ETA=00:00:21
+[2026-09-02 12:18:13 HKT] [mu] draws 2688/3000 (89.6%); elapsed=00:02:48; rate=15.968 draws/s; ETA=00:00:19
+[2026-09-02 12:18:14 HKT] [mu] draws 2712/3000 (90.4%); elapsed=00:02:49; rate=15.976 draws/s; ETA=00:00:18
+[2026-09-02 12:18:16 HKT] [mu] draws 2736/3000 (91.2%); elapsed=00:02:51; rate=15.956 draws/s; ETA=00:00:16
+[2026-09-02 12:18:17 HKT] [mu] draws 2760/3000 (92.0%); elapsed=00:02:52; rate=15.956 draws/s; ETA=00:00:15
+[2026-09-02 12:18:19 HKT] [mu] draws 2784/3000 (92.8%); elapsed=00:02:54; rate=15.968 draws/s; ETA=00:00:13
+[2026-09-02 12:18:20 HKT] [mu] draws 2808/3000 (93.6%); elapsed=00:02:55; rate=15.969 draws/s; ETA=00:00:12
+[2026-09-02 12:18:22 HKT] [mu] draws 2832/3000 (94.4%); elapsed=00:02:57; rate=15.965 draws/s; ETA=00:00:10
+[2026-09-02 12:18:24 HKT] [mu] draws 2856/3000 (95.2%); elapsed=00:02:59; rate=15.951 draws/s; ETA=00:00:09
+[2026-09-02 12:18:25 HKT] [mu] draws 2880/3000 (96.0%); elapsed=00:03:00; rate=15.940 draws/s; ETA=00:00:07
+[2026-09-02 12:18:27 HKT] [mu] draws 2904/3000 (96.8%); elapsed=00:03:02; rate=15.954 draws/s; ETA=00:00:06
+[2026-09-02 12:18:28 HKT] [mu] draws 2928/3000 (97.6%); elapsed=00:03:03; rate=15.954 draws/s; ETA=00:00:04
+[2026-09-02 12:18:30 HKT] [mu] draws 2952/3000 (98.4%); elapsed=00:03:05; rate=15.935 draws/s; ETA=00:00:03
+[2026-09-02 12:18:31 HKT] [mu] draws 2976/3000 (99.2%); elapsed=00:03:06; rate=15.930 draws/s; ETA=00:00:01
+[2026-09-02 12:18:33 HKT] [mu] draws 3000/3000 (100.0%); elapsed=00:03:08; rate=15.932 draws/s; ETA=00:00:00
+[2026-09-02 12:18:33 HKT] [lambda] ordinate evaluation start: draws=3000, workers=4, completed=0
+[2026-09-02 12:19:04 HKT] [lambda] draws 24/3000 (0.8%); elapsed=00:00:31; rate=0.769 draws/s; ETA=01:04:28
+[2026-09-02 12:19:40 HKT] [lambda] draws 48/3000 (1.6%); elapsed=00:01:07; rate=0.715 draws/s; ETA=01:08:47
+[2026-09-02 12:20:16 HKT] [lambda] draws 72/3000 (2.4%); elapsed=00:01:43; rate=0.697 draws/s; ETA=01:09:58
+[2026-09-02 12:20:46 HKT] [lambda] draws 96/3000 (3.2%); elapsed=00:02:13; rate=0.720 draws/s; ETA=01:07:14
+[2026-09-02 12:21:16 HKT] [lambda] draws 120/3000 (4.0%); elapsed=00:02:43; rate=0.734 draws/s; ETA=01:05:24
+[2026-09-02 12:21:44 HKT] [lambda] draws 144/3000 (4.8%); elapsed=00:03:10; rate=0.755 draws/s; ETA=01:03:04
+[2026-09-02 12:22:12 HKT] [lambda] draws 168/3000 (5.6%); elapsed=00:03:39; rate=0.766 draws/s; ETA=01:01:38
+[2026-09-02 12:22:42 HKT] [lambda] draws 192/3000 (6.4%); elapsed=00:04:09; rate=0.770 draws/s; ETA=01:00:45
+[2026-09-02 12:23:08 HKT] [lambda] draws 216/3000 (7.2%); elapsed=00:04:34; rate=0.786 draws/s; ETA=00:59:02
+[2026-09-02 12:23:33 HKT] [lambda] draws 240/3000 (8.0%); elapsed=00:04:59; rate=0.800 draws/s; ETA=00:57:29
+[2026-09-02 12:23:56 HKT] [lambda] draws 264/3000 (8.8%); elapsed=00:05:23; rate=0.816 draws/s; ETA=00:55:52
+[2026-09-02 12:24:24 HKT] [lambda] draws 288/3000 (9.6%); elapsed=00:05:50; rate=0.821 draws/s; ETA=00:55:02
+[2026-09-02 12:24:50 HKT] [lambda] draws 312/3000 (10.4%); elapsed=00:06:16; rate=0.828 draws/s; ETA=00:54:07
+[2026-09-02 12:25:16 HKT] [lambda] draws 336/3000 (11.2%); elapsed=00:06:43; rate=0.833 draws/s; ETA=00:53:17
+[2026-09-02 12:25:44 HKT] [lambda] draws 360/3000 (12.0%); elapsed=00:07:11; rate=0.835 draws/s; ETA=00:52:41
+[2026-09-02 12:26:09 HKT] [lambda] draws 384/3000 (12.8%); elapsed=00:07:36; rate=0.842 draws/s; ETA=00:51:47
+[2026-09-02 12:26:36 HKT] [lambda] draws 408/3000 (13.6%); elapsed=00:08:03; rate=0.844 draws/s; ETA=00:51:12
+[2026-09-02 12:27:05 HKT] [lambda] draws 432/3000 (14.4%); elapsed=00:08:32; rate=0.843 draws/s; ETA=00:50:44
+[2026-09-02 12:27:27 HKT] [lambda] draws 456/3000 (15.2%); elapsed=00:08:54; rate=0.854 draws/s; ETA=00:49:39
+[2026-09-02 12:27:52 HKT] [lambda] draws 480/3000 (16.0%); elapsed=00:09:19; rate=0.858 draws/s; ETA=00:48:57
+[2026-09-02 12:28:18 HKT] [lambda] draws 504/3000 (16.8%); elapsed=00:09:45; rate=0.861 draws/s; ETA=00:48:18
+[2026-09-02 12:28:36 HKT] [lambda] draws 528/3000 (17.6%); elapsed=00:10:03; rate=0.875 draws/s; ETA=00:47:05
+[2026-09-02 12:28:59 HKT] [lambda] draws 552/3000 (18.4%); elapsed=00:10:26; rate=0.881 draws/s; ETA=00:46:17
+[2026-09-02 12:29:21 HKT] [lambda] draws 576/3000 (19.2%); elapsed=00:10:48; rate=0.888 draws/s; ETA=00:45:29
+[2026-09-02 12:29:41 HKT] [lambda] draws 600/3000 (20.0%); elapsed=00:11:07; rate=0.898 draws/s; ETA=00:44:31
+[2026-09-02 12:30:07 HKT] [lambda] draws 624/3000 (20.8%); elapsed=00:11:34; rate=0.899 draws/s; ETA=00:44:04
+[2026-09-02 12:30:28 HKT] [lambda] draws 648/3000 (21.6%); elapsed=00:11:55; rate=0.906 draws/s; ETA=00:43:17
+[2026-09-02 12:30:52 HKT] [lambda] draws 672/3000 (22.4%); elapsed=00:12:19; rate=0.909 draws/s; ETA=00:42:40
+[2026-09-02 12:31:12 HKT] [lambda] draws 696/3000 (23.2%); elapsed=00:12:38; rate=0.917 draws/s; ETA=00:41:51
+[2026-09-02 12:31:34 HKT] [lambda] draws 720/3000 (24.0%); elapsed=00:13:01; rate=0.921 draws/s; ETA=00:41:14
+[2026-09-02 12:31:56 HKT] [lambda] draws 744/3000 (24.8%); elapsed=00:13:23; rate=0.926 draws/s; ETA=00:40:36
+[2026-09-02 12:32:19 HKT] [lambda] draws 768/3000 (25.6%); elapsed=00:13:46; rate=0.930 draws/s; ETA=00:40:01
+[2026-09-02 12:32:40 HKT] [lambda] draws 792/3000 (26.4%); elapsed=00:14:06; rate=0.935 draws/s; ETA=00:39:21
+[2026-09-02 12:33:06 HKT] [lambda] draws 816/3000 (27.2%); elapsed=00:14:33; rate=0.934 draws/s; ETA=00:38:58
+[2026-09-02 12:33:28 HKT] [lambda] draws 840/3000 (28.0%); elapsed=00:14:54; rate=0.939 draws/s; ETA=00:38:21
+[2026-09-02 12:33:44 HKT] [lambda] draws 864/3000 (28.8%); elapsed=00:15:10; rate=0.949 draws/s; ETA=00:37:31
+[2026-09-02 12:33:57 HKT] [lambda] draws 888/3000 (29.6%); elapsed=00:15:24; rate=0.961 draws/s; ETA=00:36:38
+[2026-09-02 12:34:13 HKT] [lambda] draws 912/3000 (30.4%); elapsed=00:15:40; rate=0.970 draws/s; ETA=00:35:52
+[2026-09-02 12:34:29 HKT] [lambda] draws 936/3000 (31.2%); elapsed=00:15:56; rate=0.979 draws/s; ETA=00:35:08
+[2026-09-02 12:34:43 HKT] [lambda] draws 960/3000 (32.0%); elapsed=00:16:10; rate=0.989 draws/s; ETA=00:34:22
+[2026-09-02 12:35:01 HKT] [lambda] draws 984/3000 (32.8%); elapsed=00:16:28; rate=0.996 draws/s; ETA=00:33:44
+[2026-09-02 12:35:18 HKT] [lambda] draws 1008/3000 (33.6%); elapsed=00:16:45; rate=1.003 draws/s; ETA=00:33:06
+[2026-09-02 12:35:34 HKT] [lambda] draws 1032/3000 (34.4%); elapsed=00:17:01; rate=1.010 draws/s; ETA=00:32:28
+[2026-09-02 12:35:51 HKT] [lambda] draws 1056/3000 (35.2%); elapsed=00:17:17; rate=1.018 draws/s; ETA=00:31:50
+[2026-09-02 12:36:07 HKT] [lambda] draws 1080/3000 (36.0%); elapsed=00:17:33; rate=1.025 draws/s; ETA=00:31:13
+[2026-09-02 12:36:20 HKT] [lambda] draws 1104/3000 (36.8%); elapsed=00:17:47; rate=1.035 draws/s; ETA=00:30:32
+[2026-09-02 12:36:35 HKT] [lambda] draws 1128/3000 (37.6%); elapsed=00:18:02; rate=1.042 draws/s; ETA=00:29:55
+[2026-09-02 12:36:50 HKT] [lambda] draws 1152/3000 (38.4%); elapsed=00:18:17; rate=1.050 draws/s; ETA=00:29:19
+[2026-09-02 12:37:05 HKT] [lambda] draws 1176/3000 (39.2%); elapsed=00:18:32; rate=1.057 draws/s; ETA=00:28:44
+[2026-09-02 12:37:19 HKT] [lambda] draws 1200/3000 (40.0%); elapsed=00:18:46; rate=1.065 draws/s; ETA=00:28:09
+[2026-09-02 12:37:33 HKT] [lambda] draws 1224/3000 (40.8%); elapsed=00:19:00; rate=1.074 draws/s; ETA=00:27:34
+[2026-09-02 12:37:46 HKT] [lambda] draws 1248/3000 (41.6%); elapsed=00:19:13; rate=1.082 draws/s; ETA=00:26:59
+[2026-09-02 12:38:21 HKT] [lambda] draws 1272/3000 (42.4%); elapsed=00:19:48; rate=1.070 draws/s; ETA=00:26:54
+[2026-09-02 12:39:04 HKT] [lambda] draws 1296/3000 (43.2%); elapsed=00:20:31; rate=1.052 draws/s; ETA=00:26:59
+[2026-09-02 12:39:47 HKT] [lambda] draws 1320/3000 (44.0%); elapsed=00:21:14; rate=1.036 draws/s; ETA=00:27:01
+[2026-09-02 12:40:28 HKT] [lambda] draws 1344/3000 (44.8%); elapsed=00:21:54; rate=1.022 draws/s; ETA=00:27:00
+[2026-09-02 12:41:09 HKT] [lambda] draws 1368/3000 (45.6%); elapsed=00:22:36; rate=1.009 draws/s; ETA=00:26:57
+[2026-09-02 12:41:50 HKT] [lambda] draws 1392/3000 (46.4%); elapsed=00:23:17; rate=0.996 draws/s; ETA=00:26:54
+[2026-09-02 12:42:27 HKT] [lambda] draws 1416/3000 (47.2%); elapsed=00:23:54; rate=0.987 draws/s; ETA=00:26:44
+[2026-09-02 12:43:04 HKT] [lambda] draws 1440/3000 (48.0%); elapsed=00:24:31; rate=0.979 draws/s; ETA=00:26:33
+[2026-09-02 12:43:42 HKT] [lambda] draws 1464/3000 (48.8%); elapsed=00:25:09; rate=0.970 draws/s; ETA=00:26:23
+[2026-09-02 12:44:17 HKT] [lambda] draws 1488/3000 (49.6%); elapsed=00:25:44; rate=0.964 draws/s; ETA=00:26:09
+[2026-09-02 12:44:56 HKT] [lambda] draws 1512/3000 (50.4%); elapsed=00:26:22; rate=0.955 draws/s; ETA=00:25:57
+[2026-09-02 12:45:31 HKT] [lambda] draws 1536/3000 (51.2%); elapsed=00:26:58; rate=0.949 draws/s; ETA=00:25:42
+[2026-09-02 12:46:05 HKT] [lambda] draws 1560/3000 (52.0%); elapsed=00:27:32; rate=0.944 draws/s; ETA=00:25:25
+[2026-09-02 12:46:42 HKT] [lambda] draws 1584/3000 (52.8%); elapsed=00:28:08; rate=0.938 draws/s; ETA=00:25:09
+[2026-09-02 12:47:16 HKT] [lambda] draws 1608/3000 (53.6%); elapsed=00:28:43; rate=0.933 draws/s; ETA=00:24:52
+[2026-09-02 12:47:55 HKT] [lambda] draws 1632/3000 (54.4%); elapsed=00:29:21; rate=0.926 draws/s; ETA=00:24:36
+[2026-09-02 12:48:35 HKT] [lambda] draws 1656/3000 (55.2%); elapsed=00:30:02; rate=0.919 draws/s; ETA=00:24:22
+[2026-09-02 12:49:15 HKT] [lambda] draws 1680/3000 (56.0%); elapsed=00:30:42; rate=0.912 draws/s; ETA=00:24:07
+[2026-09-02 12:49:49 HKT] [lambda] draws 1704/3000 (56.8%); elapsed=00:31:15; rate=0.908 draws/s; ETA=00:23:46
+[2026-09-02 12:50:22 HKT] [lambda] draws 1728/3000 (57.6%); elapsed=00:31:49; rate=0.905 draws/s; ETA=00:23:25
+[2026-09-02 12:50:51 HKT] [lambda] draws 1752/3000 (58.4%); elapsed=00:32:18; rate=0.904 draws/s; ETA=00:23:00
+[2026-09-02 12:51:20 HKT] [lambda] draws 1776/3000 (59.2%); elapsed=00:32:47; rate=0.903 draws/s; ETA=00:22:36
+[2026-09-02 12:51:52 HKT] [lambda] draws 1800/3000 (60.0%); elapsed=00:33:19; rate=0.900 draws/s; ETA=00:22:12
+[2026-09-02 12:52:21 HKT] [lambda] draws 1824/3000 (60.8%); elapsed=00:33:48; rate=0.899 draws/s; ETA=00:21:47
+[2026-09-02 12:52:49 HKT] [lambda] draws 1848/3000 (61.6%); elapsed=00:34:16; rate=0.899 draws/s; ETA=00:21:22
+[2026-09-02 12:53:15 HKT] [lambda] draws 1872/3000 (62.4%); elapsed=00:34:42; rate=0.899 draws/s; ETA=00:20:54
+[2026-09-02 12:53:42 HKT] [lambda] draws 1896/3000 (63.2%); elapsed=00:35:09; rate=0.899 draws/s; ETA=00:20:28
+[2026-09-02 12:54:08 HKT] [lambda] draws 1920/3000 (64.0%); elapsed=00:35:35; rate=0.899 draws/s; ETA=00:20:01
+[2026-09-02 12:54:36 HKT] [lambda] draws 1944/3000 (64.8%); elapsed=00:36:03; rate=0.899 draws/s; ETA=00:19:35
+[2026-09-02 12:55:02 HKT] [lambda] draws 1968/3000 (65.6%); elapsed=00:36:29; rate=0.899 draws/s; ETA=00:19:07
+[2026-09-02 12:55:27 HKT] [lambda] draws 1992/3000 (66.4%); elapsed=00:36:54; rate=0.900 draws/s; ETA=00:18:40
+[2026-09-02 12:55:55 HKT] [lambda] draws 2016/3000 (67.2%); elapsed=00:37:21; rate=0.899 draws/s; ETA=00:18:14
+[2026-09-02 12:56:20 HKT] [lambda] draws 2040/3000 (68.0%); elapsed=00:37:47; rate=0.900 draws/s; ETA=00:17:47
+[2026-09-02 12:56:47 HKT] [lambda] draws 2064/3000 (68.8%); elapsed=00:38:13; rate=0.900 draws/s; ETA=00:17:20
+[2026-09-02 12:57:13 HKT] [lambda] draws 2088/3000 (69.6%); elapsed=00:38:39; rate=0.900 draws/s; ETA=00:16:53
+[2026-09-02 12:57:37 HKT] [lambda] draws 2112/3000 (70.4%); elapsed=00:39:03; rate=0.901 draws/s; ETA=00:16:25
+[2026-09-02 12:58:01 HKT] [lambda] draws 2136/3000 (71.2%); elapsed=00:39:28; rate=0.902 draws/s; ETA=00:15:57
+[2026-09-02 12:58:24 HKT] [lambda] draws 2160/3000 (72.0%); elapsed=00:39:51; rate=0.903 draws/s; ETA=00:15:29
+[2026-09-02 12:58:43 HKT] [lambda] draws 2184/3000 (72.8%); elapsed=00:40:10; rate=0.906 draws/s; ETA=00:15:00
+[2026-09-02 12:59:09 HKT] [lambda] draws 2208/3000 (73.6%); elapsed=00:40:36; rate=0.906 draws/s; ETA=00:14:33
+[2026-09-02 12:59:32 HKT] [lambda] draws 2232/3000 (74.4%); elapsed=00:40:58; rate=0.908 draws/s; ETA=00:14:06
+[2026-09-02 12:59:54 HKT] [lambda] draws 2256/3000 (75.2%); elapsed=00:41:21; rate=0.909 draws/s; ETA=00:13:38
+[2026-09-02 13:00:15 HKT] [lambda] draws 2280/3000 (76.0%); elapsed=00:41:42; rate=0.911 draws/s; ETA=00:13:10
+[2026-09-02 13:00:35 HKT] [lambda] draws 2304/3000 (76.8%); elapsed=00:42:02; rate=0.913 draws/s; ETA=00:12:41
+[2026-09-02 13:00:58 HKT] [lambda] draws 2328/3000 (77.6%); elapsed=00:42:25; rate=0.915 draws/s; ETA=00:12:14
+[2026-09-02 13:01:17 HKT] [lambda] draws 2352/3000 (78.4%); elapsed=00:42:44; rate=0.917 draws/s; ETA=00:11:46
+[2026-09-02 13:01:36 HKT] [lambda] draws 2376/3000 (79.2%); elapsed=00:43:02; rate=0.920 draws/s; ETA=00:11:18
+[2026-09-02 13:01:51 HKT] [lambda] draws 2400/3000 (80.0%); elapsed=00:43:17; rate=0.924 draws/s; ETA=00:10:49
+[2026-09-02 13:02:07 HKT] [lambda] draws 2424/3000 (80.8%); elapsed=00:43:33; rate=0.927 draws/s; ETA=00:10:21
+[2026-09-02 13:02:27 HKT] [lambda] draws 2448/3000 (81.6%); elapsed=00:43:54; rate=0.929 draws/s; ETA=00:09:54
+[2026-09-02 13:02:44 HKT] [lambda] draws 2472/3000 (82.4%); elapsed=00:44:10; rate=0.933 draws/s; ETA=00:09:26
+[2026-09-02 13:02:59 HKT] [lambda] draws 2496/3000 (83.2%); elapsed=00:44:25; rate=0.936 draws/s; ETA=00:08:58
+[2026-09-02 13:03:16 HKT] [lambda] draws 2520/3000 (84.0%); elapsed=00:44:42; rate=0.939 draws/s; ETA=00:08:31
+[2026-09-02 13:03:33 HKT] [lambda] draws 2544/3000 (84.8%); elapsed=00:44:59; rate=0.942 draws/s; ETA=00:08:03
+[2026-09-02 13:03:48 HKT] [lambda] draws 2568/3000 (85.6%); elapsed=00:45:15; rate=0.946 draws/s; ETA=00:07:36
+[2026-09-02 13:04:05 HKT] [lambda] draws 2592/3000 (86.4%); elapsed=00:45:32; rate=0.949 draws/s; ETA=00:07:10
+[2026-09-02 13:04:24 HKT] [lambda] draws 2616/3000 (87.2%); elapsed=00:45:50; rate=0.951 draws/s; ETA=00:06:43
+[2026-09-02 13:04:41 HKT] [lambda] draws 2640/3000 (88.0%); elapsed=00:46:07; rate=0.954 draws/s; ETA=00:06:17
+[2026-09-02 13:04:59 HKT] [lambda] draws 2664/3000 (88.8%); elapsed=00:46:26; rate=0.956 draws/s; ETA=00:05:51
+[2026-09-02 13:05:14 HKT] [lambda] draws 2688/3000 (89.6%); elapsed=00:46:41; rate=0.959 draws/s; ETA=00:05:25
+[2026-09-02 13:05:29 HKT] [lambda] draws 2712/3000 (90.4%); elapsed=00:46:56; rate=0.963 draws/s; ETA=00:04:59
+[2026-09-02 13:05:44 HKT] [lambda] draws 2736/3000 (91.2%); elapsed=00:47:11; rate=0.966 draws/s; ETA=00:04:33
+[2026-09-02 13:06:23 HKT] [lambda] draws 2760/3000 (92.0%); elapsed=00:47:49; rate=0.962 draws/s; ETA=00:04:09
+[2026-09-02 13:07:02 HKT] [lambda] draws 2784/3000 (92.8%); elapsed=00:48:28; rate=0.957 draws/s; ETA=00:03:45
+[2026-09-02 13:07:47 HKT] [lambda] draws 2808/3000 (93.6%); elapsed=00:49:14; rate=0.950 draws/s; ETA=00:03:22
+[2026-09-02 13:08:30 HKT] [lambda] draws 2832/3000 (94.4%); elapsed=00:49:57; rate=0.945 draws/s; ETA=00:02:57
+[2026-09-02 13:09:07 HKT] [lambda] draws 2856/3000 (95.2%); elapsed=00:50:34; rate=0.941 draws/s; ETA=00:02:32
+[2026-09-02 13:09:52 HKT] [lambda] draws 2880/3000 (96.0%); elapsed=00:51:18; rate=0.935 draws/s; ETA=00:02:08
+[2026-09-02 13:10:34 HKT] [lambda] draws 2904/3000 (96.8%); elapsed=00:52:00; rate=0.930 draws/s; ETA=00:01:43
+[2026-09-02 13:11:22 HKT] [lambda] draws 2928/3000 (97.6%); elapsed=00:52:49; rate=0.924 draws/s; ETA=00:01:17
+[2026-09-02 13:12:07 HKT] [lambda] draws 2952/3000 (98.4%); elapsed=00:53:33; rate=0.918 draws/s; ETA=00:00:52
+[2026-09-02 13:12:45 HKT] [lambda] draws 2976/3000 (99.2%); elapsed=00:54:12; rate=0.915 draws/s; ETA=00:00:26
+[2026-09-02 13:13:25 HKT] [lambda] draws 3000/3000 (100.0%); elapsed=00:54:51; rate=0.911 draws/s; ETA=00:00:00
+[2026-09-02 13:13:25 HKT] [A] ordinate evaluation start: draws=3000, workers=4, completed=0
+[2026-09-02 13:13:26 HKT] [A] draws 24/3000 (0.8%); elapsed=00:00:00; rate=26.395 draws/s; ETA=00:01:52
+[2026-09-02 13:13:27 HKT] [A] draws 48/3000 (1.6%); elapsed=00:00:01; rate=28.476 draws/s; ETA=00:01:43
+[2026-09-02 13:13:27 HKT] [A] draws 72/3000 (2.4%); elapsed=00:00:02; rate=28.529 draws/s; ETA=00:01:42
+[2026-09-02 13:13:28 HKT] [A] draws 96/3000 (3.2%); elapsed=00:00:03; rate=30.058 draws/s; ETA=00:01:36
+[2026-09-02 13:13:29 HKT] [A] draws 120/3000 (4.0%); elapsed=00:00:04; rate=29.819 draws/s; ETA=00:01:36
+[2026-09-02 13:13:30 HKT] [A] draws 144/3000 (4.8%); elapsed=00:00:04; rate=29.510 draws/s; ETA=00:01:36
+[2026-09-02 13:13:31 HKT] [A] draws 168/3000 (5.6%); elapsed=00:00:05; rate=29.203 draws/s; ETA=00:01:36
+[2026-09-02 13:13:31 HKT] [A] draws 192/3000 (6.4%); elapsed=00:00:06; rate=29.586 draws/s; ETA=00:01:34
+[2026-09-02 13:13:32 HKT] [A] draws 216/3000 (7.2%); elapsed=00:00:07; rate=30.109 draws/s; ETA=00:01:32
+[2026-09-02 13:13:33 HKT] [A] draws 240/3000 (8.0%); elapsed=00:00:07; rate=30.146 draws/s; ETA=00:01:31
+[2026-09-02 13:13:34 HKT] [A] draws 264/3000 (8.8%); elapsed=00:00:08; rate=29.712 draws/s; ETA=00:01:32
+[2026-09-02 13:13:35 HKT] [A] draws 288/3000 (9.6%); elapsed=00:00:09; rate=29.643 draws/s; ETA=00:01:31
+[2026-09-02 13:13:35 HKT] [A] draws 312/3000 (10.4%); elapsed=00:00:10; rate=29.486 draws/s; ETA=00:01:31
+[2026-09-02 13:13:36 HKT] [A] draws 336/3000 (11.2%); elapsed=00:00:11; rate=29.729 draws/s; ETA=00:01:29
+[2026-09-02 13:13:37 HKT] [A] draws 360/3000 (12.0%); elapsed=00:00:11; rate=30.158 draws/s; ETA=00:01:27
+[2026-09-02 13:13:38 HKT] [A] draws 384/3000 (12.8%); elapsed=00:00:12; rate=30.335 draws/s; ETA=00:01:26
+[2026-09-02 13:13:38 HKT] [A] draws 408/3000 (13.6%); elapsed=00:00:13; rate=30.630 draws/s; ETA=00:01:24
+[2026-09-02 13:13:39 HKT] [A] draws 432/3000 (14.4%); elapsed=00:00:13; rate=30.880 draws/s; ETA=00:01:23
+[2026-09-02 13:13:40 HKT] [A] draws 456/3000 (15.2%); elapsed=00:00:14; rate=30.940 draws/s; ETA=00:01:22
+[2026-09-02 13:13:40 HKT] [A] draws 480/3000 (16.0%); elapsed=00:00:15; rate=30.890 draws/s; ETA=00:01:21
+[2026-09-02 13:13:41 HKT] [A] draws 504/3000 (16.8%); elapsed=00:00:16; rate=31.049 draws/s; ETA=00:01:20
+[2026-09-02 13:13:42 HKT] [A] draws 528/3000 (17.6%); elapsed=00:00:16; rate=31.212 draws/s; ETA=00:01:19
+[2026-09-02 13:13:42 HKT] [A] draws 552/3000 (18.4%); elapsed=00:00:17; rate=31.362 draws/s; ETA=00:01:18
+[2026-09-02 13:13:43 HKT] [A] draws 576/3000 (19.2%); elapsed=00:00:18; rate=31.236 draws/s; ETA=00:01:17
+[2026-09-02 13:13:44 HKT] [A] draws 600/3000 (20.0%); elapsed=00:00:19; rate=31.444 draws/s; ETA=00:01:16
+[2026-09-02 13:13:45 HKT] [A] draws 624/3000 (20.8%); elapsed=00:00:19; rate=31.295 draws/s; ETA=00:01:15
+[2026-09-02 13:13:46 HKT] [A] draws 648/3000 (21.6%); elapsed=00:00:20; rate=31.260 draws/s; ETA=00:01:15
+[2026-09-02 13:13:47 HKT] [A] draws 672/3000 (22.4%); elapsed=00:00:21; rate=31.033 draws/s; ETA=00:01:15
+[2026-09-02 13:13:47 HKT] [A] draws 696/3000 (23.2%); elapsed=00:00:22; rate=31.030 draws/s; ETA=00:01:14
+[2026-09-02 13:13:48 HKT] [A] draws 720/3000 (24.0%); elapsed=00:00:23; rate=31.219 draws/s; ETA=00:01:13
+[2026-09-02 13:13:49 HKT] [A] draws 744/3000 (24.8%); elapsed=00:00:23; rate=31.085 draws/s; ETA=00:01:12
+[2026-09-02 13:13:50 HKT] [A] draws 768/3000 (25.6%); elapsed=00:00:24; rate=31.137 draws/s; ETA=00:01:11
+[2026-09-02 13:13:50 HKT] [A] draws 792/3000 (26.4%); elapsed=00:00:25; rate=30.979 draws/s; ETA=00:01:11
+[2026-09-02 13:13:51 HKT] [A] draws 816/3000 (27.2%); elapsed=00:00:26; rate=30.888 draws/s; ETA=00:01:10
+[2026-09-02 13:13:52 HKT] [A] draws 840/3000 (28.0%); elapsed=00:00:27; rate=30.848 draws/s; ETA=00:01:10
+[2026-09-02 13:13:53 HKT] [A] draws 864/3000 (28.8%); elapsed=00:00:27; rate=31.012 draws/s; ETA=00:01:08
+[2026-09-02 13:13:54 HKT] [A] draws 888/3000 (29.6%); elapsed=00:00:28; rate=30.975 draws/s; ETA=00:01:08
+[2026-09-02 13:13:54 HKT] [A] draws 912/3000 (30.4%); elapsed=00:00:29; rate=30.877 draws/s; ETA=00:01:07
+[2026-09-02 13:13:55 HKT] [A] draws 936/3000 (31.2%); elapsed=00:00:30; rate=30.912 draws/s; ETA=00:01:06
+[2026-09-02 13:13:56 HKT] [A] draws 960/3000 (32.0%); elapsed=00:00:31; rate=30.784 draws/s; ETA=00:01:06
+[2026-09-02 13:13:57 HKT] [A] draws 984/3000 (32.8%); elapsed=00:00:31; rate=30.869 draws/s; ETA=00:01:05
+[2026-09-02 13:13:57 HKT] [A] draws 1008/3000 (33.6%); elapsed=00:00:32; rate=30.940 draws/s; ETA=00:01:04
+[2026-09-02 13:13:58 HKT] [A] draws 1032/3000 (34.4%); elapsed=00:00:33; rate=31.035 draws/s; ETA=00:01:03
+[2026-09-02 13:13:59 HKT] [A] draws 1056/3000 (35.2%); elapsed=00:00:34; rate=31.046 draws/s; ETA=00:01:02
+[2026-09-02 13:14:00 HKT] [A] draws 1080/3000 (36.0%); elapsed=00:00:34; rate=31.051 draws/s; ETA=00:01:01
+[2026-09-02 13:14:00 HKT] [A] draws 1104/3000 (36.8%); elapsed=00:00:35; rate=31.132 draws/s; ETA=00:01:00
+[2026-09-02 13:14:01 HKT] [A] draws 1128/3000 (37.6%); elapsed=00:00:36; rate=31.180 draws/s; ETA=00:01:00
+[2026-09-02 13:14:02 HKT] [A] draws 1152/3000 (38.4%); elapsed=00:00:36; rate=31.217 draws/s; ETA=00:00:59
+[2026-09-02 13:14:03 HKT] [A] draws 1176/3000 (39.2%); elapsed=00:00:37; rate=31.230 draws/s; ETA=00:00:58
+[2026-09-02 13:14:03 HKT] [A] draws 1200/3000 (40.0%); elapsed=00:00:38; rate=31.097 draws/s; ETA=00:00:57
+[2026-09-02 13:14:04 HKT] [A] draws 1224/3000 (40.8%); elapsed=00:00:39; rate=31.151 draws/s; ETA=00:00:57
+[2026-09-02 13:14:05 HKT] [A] draws 1248/3000 (41.6%); elapsed=00:00:40; rate=31.044 draws/s; ETA=00:00:56
+[2026-09-02 13:14:06 HKT] [A] draws 1272/3000 (42.4%); elapsed=00:00:41; rate=31.023 draws/s; ETA=00:00:55
+[2026-09-02 13:14:07 HKT] [A] draws 1296/3000 (43.2%); elapsed=00:00:41; rate=31.091 draws/s; ETA=00:00:54
+[2026-09-02 13:14:07 HKT] [A] draws 1320/3000 (44.0%); elapsed=00:00:42; rate=31.098 draws/s; ETA=00:00:54
+[2026-09-02 13:14:08 HKT] [A] draws 1344/3000 (44.8%); elapsed=00:00:43; rate=31.001 draws/s; ETA=00:00:53
+[2026-09-02 13:14:09 HKT] [A] draws 1368/3000 (45.6%); elapsed=00:00:44; rate=30.935 draws/s; ETA=00:00:52
+[2026-09-02 13:14:10 HKT] [A] draws 1392/3000 (46.4%); elapsed=00:00:45; rate=30.883 draws/s; ETA=00:00:52
+[2026-09-02 13:14:11 HKT] [A] draws 1416/3000 (47.2%); elapsed=00:00:45; rate=30.910 draws/s; ETA=00:00:51
+[2026-09-02 13:14:11 HKT] [A] draws 1440/3000 (48.0%); elapsed=00:00:46; rate=30.940 draws/s; ETA=00:00:50
+[2026-09-02 13:14:12 HKT] [A] draws 1464/3000 (48.8%); elapsed=00:00:47; rate=30.923 draws/s; ETA=00:00:49
+[2026-09-02 13:14:13 HKT] [A] draws 1488/3000 (49.6%); elapsed=00:00:48; rate=30.991 draws/s; ETA=00:00:48
+[2026-09-02 13:14:14 HKT] [A] draws 1512/3000 (50.4%); elapsed=00:00:48; rate=31.040 draws/s; ETA=00:00:47
+[2026-09-02 13:14:15 HKT] [A] draws 1536/3000 (51.2%); elapsed=00:00:49; rate=30.948 draws/s; ETA=00:00:47
+[2026-09-02 13:14:15 HKT] [A] draws 1560/3000 (52.0%); elapsed=00:00:50; rate=30.870 draws/s; ETA=00:00:46
+[2026-09-02 13:14:16 HKT] [A] draws 1584/3000 (52.8%); elapsed=00:00:51; rate=30.821 draws/s; ETA=00:00:45
+[2026-09-02 13:14:17 HKT] [A] draws 1608/3000 (53.6%); elapsed=00:00:52; rate=30.759 draws/s; ETA=00:00:45
+[2026-09-02 13:14:18 HKT] [A] draws 1632/3000 (54.4%); elapsed=00:00:53; rate=30.712 draws/s; ETA=00:00:44
+[2026-09-02 13:14:19 HKT] [A] draws 1656/3000 (55.2%); elapsed=00:00:53; rate=30.726 draws/s; ETA=00:00:43
+[2026-09-02 13:14:20 HKT] [A] draws 1680/3000 (56.0%); elapsed=00:00:54; rate=30.679 draws/s; ETA=00:00:43
+[2026-09-02 13:14:21 HKT] [A] draws 1704/3000 (56.8%); elapsed=00:00:55; rate=30.627 draws/s; ETA=00:00:42
+[2026-09-02 13:14:21 HKT] [A] draws 1728/3000 (57.6%); elapsed=00:00:56; rate=30.565 draws/s; ETA=00:00:41
+[2026-09-02 13:14:22 HKT] [A] draws 1752/3000 (58.4%); elapsed=00:00:57; rate=30.545 draws/s; ETA=00:00:40
+[2026-09-02 13:14:23 HKT] [A] draws 1776/3000 (59.2%); elapsed=00:00:58; rate=30.587 draws/s; ETA=00:00:40
+[2026-09-02 13:14:24 HKT] [A] draws 1800/3000 (60.0%); elapsed=00:00:58; rate=30.653 draws/s; ETA=00:00:39
+[2026-09-02 13:14:24 HKT] [A] draws 1824/3000 (60.8%); elapsed=00:00:59; rate=30.592 draws/s; ETA=00:00:38
+[2026-09-02 13:14:25 HKT] [A] draws 1848/3000 (61.6%); elapsed=00:01:00; rate=30.556 draws/s; ETA=00:00:37
+[2026-09-02 13:14:26 HKT] [A] draws 1872/3000 (62.4%); elapsed=00:01:01; rate=30.492 draws/s; ETA=00:00:36
+[2026-09-02 13:14:27 HKT] [A] draws 1896/3000 (63.2%); elapsed=00:01:02; rate=30.425 draws/s; ETA=00:00:36
+[2026-09-02 13:14:28 HKT] [A] draws 1920/3000 (64.0%); elapsed=00:01:03; rate=30.356 draws/s; ETA=00:00:35
+[2026-09-02 13:14:29 HKT] [A] draws 1944/3000 (64.8%); elapsed=00:01:04; rate=30.284 draws/s; ETA=00:00:34
+[2026-09-02 13:14:30 HKT] [A] draws 1968/3000 (65.6%); elapsed=00:01:05; rate=30.260 draws/s; ETA=00:00:34
+[2026-09-02 13:14:31 HKT] [A] draws 1992/3000 (66.4%); elapsed=00:01:05; rate=30.229 draws/s; ETA=00:00:33
+[2026-09-02 13:14:32 HKT] [A] draws 2016/3000 (67.2%); elapsed=00:01:06; rate=30.166 draws/s; ETA=00:00:32
+[2026-09-02 13:14:32 HKT] [A] draws 2040/3000 (68.0%); elapsed=00:01:07; rate=30.167 draws/s; ETA=00:00:31
+[2026-09-02 13:14:33 HKT] [A] draws 2064/3000 (68.8%); elapsed=00:01:08; rate=30.238 draws/s; ETA=00:00:30
+[2026-09-02 13:14:34 HKT] [A] draws 2088/3000 (69.6%); elapsed=00:01:08; rate=30.269 draws/s; ETA=00:00:30
+[2026-09-02 13:14:35 HKT] [A] draws 2112/3000 (70.4%); elapsed=00:01:09; rate=30.221 draws/s; ETA=00:00:29
+[2026-09-02 13:14:36 HKT] [A] draws 2136/3000 (71.2%); elapsed=00:01:10; rate=30.170 draws/s; ETA=00:00:28
+[2026-09-02 13:14:36 HKT] [A] draws 2160/3000 (72.0%); elapsed=00:01:11; rate=30.192 draws/s; ETA=00:00:27
+[2026-09-02 13:14:37 HKT] [A] draws 2184/3000 (72.8%); elapsed=00:01:12; rate=30.152 draws/s; ETA=00:00:27
+[2026-09-02 13:14:38 HKT] [A] draws 2208/3000 (73.6%); elapsed=00:01:13; rate=30.205 draws/s; ETA=00:00:26
+[2026-09-02 13:14:39 HKT] [A] draws 2232/3000 (74.4%); elapsed=00:01:14; rate=30.158 draws/s; ETA=00:00:25
+[2026-09-02 13:14:40 HKT] [A] draws 2256/3000 (75.2%); elapsed=00:01:14; rate=30.102 draws/s; ETA=00:00:24
+[2026-09-02 13:14:41 HKT] [A] draws 2280/3000 (76.0%); elapsed=00:01:15; rate=30.119 draws/s; ETA=00:00:23
+[2026-09-02 13:14:41 HKT] [A] draws 2304/3000 (76.8%); elapsed=00:01:16; rate=30.142 draws/s; ETA=00:00:23
+[2026-09-02 13:14:42 HKT] [A] draws 2328/3000 (77.6%); elapsed=00:01:17; rate=30.170 draws/s; ETA=00:00:22
+[2026-09-02 13:14:43 HKT] [A] draws 2352/3000 (78.4%); elapsed=00:01:18; rate=30.114 draws/s; ETA=00:00:21
+[2026-09-02 13:14:44 HKT] [A] draws 2376/3000 (79.2%); elapsed=00:01:18; rate=30.106 draws/s; ETA=00:00:20
+[2026-09-02 13:14:44 HKT] [A] draws 2400/3000 (80.0%); elapsed=00:01:19; rate=30.150 draws/s; ETA=00:00:19
+[2026-09-02 13:14:45 HKT] [A] draws 2424/3000 (80.8%); elapsed=00:01:20; rate=30.135 draws/s; ETA=00:00:19
+[2026-09-02 13:14:46 HKT] [A] draws 2448/3000 (81.6%); elapsed=00:01:21; rate=30.181 draws/s; ETA=00:00:18
+[2026-09-02 13:14:47 HKT] [A] draws 2472/3000 (82.4%); elapsed=00:01:21; rate=30.195 draws/s; ETA=00:00:17
+[2026-09-02 13:14:47 HKT] [A] draws 2496/3000 (83.2%); elapsed=00:01:22; rate=30.228 draws/s; ETA=00:00:16
+[2026-09-02 13:14:48 HKT] [A] draws 2520/3000 (84.0%); elapsed=00:01:23; rate=30.283 draws/s; ETA=00:00:15
+[2026-09-02 13:14:49 HKT] [A] draws 2544/3000 (84.8%); elapsed=00:01:24; rate=30.237 draws/s; ETA=00:00:15
+[2026-09-02 13:14:50 HKT] [A] draws 2568/3000 (85.6%); elapsed=00:01:24; rate=30.300 draws/s; ETA=00:00:14
+[2026-09-02 13:14:50 HKT] [A] draws 2592/3000 (86.4%); elapsed=00:01:25; rate=30.333 draws/s; ETA=00:00:13
+[2026-09-02 13:14:51 HKT] [A] draws 2616/3000 (87.2%); elapsed=00:01:26; rate=30.317 draws/s; ETA=00:00:12
+[2026-09-02 13:14:52 HKT] [A] draws 2640/3000 (88.0%); elapsed=00:01:27; rate=30.335 draws/s; ETA=00:00:11
+[2026-09-02 13:14:53 HKT] [A] draws 2664/3000 (88.8%); elapsed=00:01:27; rate=30.291 draws/s; ETA=00:00:11
+[2026-09-02 13:14:54 HKT] [A] draws 2688/3000 (89.6%); elapsed=00:01:28; rate=30.284 draws/s; ETA=00:00:10
+[2026-09-02 13:14:54 HKT] [A] draws 2712/3000 (90.4%); elapsed=00:01:29; rate=30.271 draws/s; ETA=00:00:09
+[2026-09-02 13:14:55 HKT] [A] draws 2736/3000 (91.2%); elapsed=00:01:30; rate=30.323 draws/s; ETA=00:00:08
+[2026-09-02 13:14:56 HKT] [A] draws 2760/3000 (92.0%); elapsed=00:01:31; rate=30.279 draws/s; ETA=00:00:07
+[2026-09-02 13:14:57 HKT] [A] draws 2784/3000 (92.8%); elapsed=00:01:32; rate=30.251 draws/s; ETA=00:00:07
+[2026-09-02 13:14:58 HKT] [A] draws 2808/3000 (93.6%); elapsed=00:01:32; rate=30.288 draws/s; ETA=00:00:06
+[2026-09-02 13:14:58 HKT] [A] draws 2832/3000 (94.4%); elapsed=00:01:33; rate=30.331 draws/s; ETA=00:00:05
+[2026-09-02 13:14:59 HKT] [A] draws 2856/3000 (95.2%); elapsed=00:01:33; rate=30.385 draws/s; ETA=00:00:04
+[2026-09-02 13:15:00 HKT] [A] draws 2880/3000 (96.0%); elapsed=00:01:34; rate=30.418 draws/s; ETA=00:00:03
+[2026-09-02 13:15:00 HKT] [A] draws 2904/3000 (96.8%); elapsed=00:01:35; rate=30.453 draws/s; ETA=00:00:03
+[2026-09-02 13:15:01 HKT] [A] draws 2928/3000 (97.6%); elapsed=00:01:35; rate=30.513 draws/s; ETA=00:00:02
+[2026-09-02 13:15:02 HKT] [A] draws 2952/3000 (98.4%); elapsed=00:01:36; rate=30.539 draws/s; ETA=00:00:01
+[2026-09-02 13:15:02 HKT] [A] draws 2976/3000 (99.2%); elapsed=00:01:37; rate=30.544 draws/s; ETA=00:00:00
+[2026-09-02 13:15:03 HKT] [A] draws 3000/3000 (100.0%); elapsed=00:01:38; rate=30.590 draws/s; ETA=00:00:00
+[2026-09-02 13:15:03 HKT] [root] single-regime model complete; logml=5500.395994; elapsed=02:24:31
+[1] "measurement error covariance: "
+ [1] 0.0399 0.0070 0.0009 0.0028 0.0047 0.0025 0.0009 0.0010 0.0016 0.0011
+[11] 0.0007 0.0012 0.0028 0.0101 0.0042 0.0050
+[1] "std of measurement error covariance: "
+ [1] 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+[1] "coverage diagQ: "
+ [1] TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE
+[16] TRUE
+[1] "transition error covariance H0: "
+        [,1]    [,2]    [,3]    [,4]    [,5]    [,6]
+[1,]  0.1060 -0.0983 -0.0866  0.0113  0.0029  0.0062
+[2,] -0.0983  0.1421  0.0669 -0.0077  0.0119 -0.0025
+[3,] -0.0866  0.0669  0.7860 -0.0012 -0.0183  0.0112
+[4,]  0.0113 -0.0077 -0.0012  0.4144  0.0235  0.0608
+[5,]  0.0029  0.0119 -0.0183  0.0235  0.0338  0.0080
+[6,]  0.0062 -0.0025  0.0112  0.0608  0.0080  0.0433
+[1] "std of transition error covariance H0: "
+     [,1] [,2] [,3] [,4] [,5] [,6]
+[1,] 0.01 0.01 0.02 0.01 0.00 0.00
+[2,] 0.01 0.01 0.02 0.01 0.00 0.00
+[3,] 0.02 0.02 0.07 0.03 0.01 0.01
+[4,] 0.01 0.01 0.03 0.03 0.01 0.01
+[5,] 0.00 0.00 0.01 0.01 0.00 0.00
+[6,] 0.00 0.00 0.01 0.01 0.00 0.00
+[1] "coverage H0: "
+      [,1]  [,2]  [,3]  [,4]  [,5]  [,6]
+[1,]  TRUE  TRUE  TRUE FALSE FALSE FALSE
+[2,]  TRUE  TRUE  TRUE FALSE  TRUE FALSE
+[3,]  TRUE  TRUE  TRUE FALSE FALSE FALSE
+[4,] FALSE FALSE FALSE  TRUE  TRUE  TRUE
+[5,] FALSE  TRUE FALSE  TRUE  TRUE  TRUE
+[6,] FALSE FALSE FALSE  TRUE  TRUE  TRUE
+[1] "transition matrix A0 estimate: "
+        [,1]    [,2]   [,3]    [,4]    [,5]    [,6]
+[1,]  0.9671 -0.0014 0.0076 -0.0049  0.0081  0.0212
+[2,] -0.0087  0.9625 0.0166 -0.0008  0.0023  0.0456
+[3,]  0.0088  0.0103 0.9482  0.0004 -0.0081 -0.0384
+[4,]  0.0007 -0.0026 0.0020  0.9073 -0.0018 -0.1306
+[5,]  0.0182  0.0221 0.0214  0.0056  0.9550  0.0507
+[6,] -0.0024  0.0017 0.0063  0.0074 -0.0025  0.9406
+[1] "std of transition matrix A0 estimate: "
+     [,1] [,2] [,3] [,4] [,5] [,6]
+[1,] 0.01 0.01 0.01 0.01 0.01 0.02
+[2,] 0.02 0.01 0.01 0.01 0.02 0.02
+[3,] 0.04 0.03 0.02 0.02 0.04 0.06
+[4,] 0.03 0.02 0.01 0.02 0.03 0.05
+[5,] 0.01 0.01 0.00 0.01 0.01 0.01
+[6,] 0.01 0.01 0.00 0.01 0.01 0.01
+[1] "coverage A0: "
+      [,1]  [,2]  [,3]  [,4]  [,5]  [,6]
+[1,]  TRUE FALSE FALSE FALSE FALSE FALSE
+[2,] FALSE  TRUE  TRUE FALSE FALSE FALSE
+[3,] FALSE FALSE  TRUE FALSE FALSE FALSE
+[4,] FALSE FALSE FALSE  TRUE FALSE  TRUE
+[5,]  TRUE  TRUE  TRUE FALSE  TRUE  TRUE
+[6,] FALSE FALSE FALSE FALSE FALSE  TRUE
+[1] "A0 stationary draws: 2892/3000 (ratio = 0.964)"
+[1] "A0 non-stationary draws: 108/3000 (ratio = 0.036)"
+[1] "posterior mean A0 stationary: TRUE | spectral radius = 0.9703"
+[1] "factor mean mu0 estimate: "
+[1]  5.3281 -2.3631 -1.4733  2.4016  2.8773  2.4003
+[1] "std of factor mean mu0 estimate: "
+[1] 0.78 0.95 0.95 0.39 1.04 0.20
+[1] "coverage mu0: "
+[1]  TRUE  TRUE FALSE  TRUE  TRUE  TRUE
+[1] "decay rate lambda: "
+[1] 0.0372
+[2026-09-02 13:15:14 HKT] [overall] single-regime experiment complete run_id=YieldsMacro_1reg_forward2025_seed1_cp13_23_min60_rho095; logml=5500.395994; elapsed=02:24:42

@@ -71,18 +71,24 @@ read_split_q_settings <- function(path) {
 }
 
 build_split_q_specification <- function(observed_names) {
-    macro_names <- c("CUMFNS", "FEDFUNDS", "PCEPI_PC1")
-    macro_indices <- match(macro_names, observed_names)
-    if (anyNA(macro_indices)) {
-        stop(
-            "Unable to locate all macro Q components: ",
-            paste(macro_names[is.na(macro_indices)], collapse = ", ")
-        )
-    }
-    yield_indices <- setdiff(seq_along(observed_names), macro_indices)
-    if (length(observed_names) != 16L || length(yield_indices) != 13L) {
-        stop("This diagnostic requires 13 yield and 3 macro Q components")
-    }
+    # Original hard-coded macro specification retained for reference:
+    # macro_names <- c("CUMFNS", "FEDFUNDS", "PCEPI_PC1")
+    # macro_indices <- match(macro_names, observed_names)
+    # if (anyNA(macro_indices)) {
+    #     stop(
+    #         "Unable to locate all macro Q components: ",
+    #         paste(macro_names[is.na(macro_indices)], collapse = ", ")
+    #     )
+    # }
+    # yield_indices <- setdiff(seq_along(observed_names), macro_indices)
+    # if (length(observed_names) != 16L || length(yield_indices) != 13L) {
+    #     stop("This diagnostic requires 13 yield and 3 macro Q components")
+    # }
+
+    q_spec <- macro_q_specification(observed_names)
+    macro_names <- q_spec$macro_names
+    macro_indices <- q_spec$macro_indices
+    yield_indices <- q_spec$yield_indices
 
     macro_specs <- lapply(seq_along(macro_indices), function(index) {
         fixed_indices <- c(

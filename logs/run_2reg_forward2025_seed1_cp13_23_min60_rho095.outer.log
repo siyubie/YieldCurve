@@ -1,0 +1,14 @@
+[outer] start 2026-09-02 10:34:06 HKT
+[outer] run_id=YieldsMacro_2reg_forward2025_seed1_cp13_23_min60_rho095
+[outer] project_root=/home/siyu/YieldCurve/Code_202608
+[outer] config=/home/siyu/YieldCurve/Code_202608/configs/experiments_forward2025.csv
+[outer] status=1
+[outer] end 2026-09-02 10:34:11 HKT
+[outer] elapsed_seconds=5
+[outer] start 2026-09-02 10:49:19 HKT
+[outer] run_id=YieldsMacro_2reg_forward2025_seed1_cp13_23_min60_rho095
+[outer] project_root=/home/siyu/YieldCurve/Code_202608
+[outer] config=/home/siyu/YieldCurve/Code_202608/configs/experiments_forward2025.csv
+[outer] status=0
+[outer] end 2026-09-02 13:25:37 HKT
+[outer] elapsed_seconds=9378

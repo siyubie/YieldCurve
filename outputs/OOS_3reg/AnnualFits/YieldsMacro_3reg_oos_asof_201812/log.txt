@@ -1,0 +1,200 @@
+===== Revision main-results run =====
+start_time: 2026-09-11 08:03:52 HKT 
+mode: new 
+run_id: YieldsMacro_3reg_oos_asof_201812 
+code_dir: /home/siyu/YieldCurve/Code_202608/code 
+config: /home/siyu/YieldCurve/Code_202608/configs/experiments_oos_3reg.csv 
+output: /home/siyu/YieldCurve/Code_202608/outputs/OOS_3reg/AnnualFits/YieldsMacro_3reg_oos_asof_201812 
+log: /home/siyu/YieldCurve/Code_202608/outputs/OOS_3reg/AnnualFits/YieldsMacro_3reg_oos_asof_201812/log.txt 
+available_cores: 96 
+load_average: 36.91/41.60/41.97 
+algorithm: full MCMC -> own-seed theta_star -> verified Chib, inside each candidate
+tree: all legal candidates at split 1, then all legal candidates at split 2
+
+[2026-09-11 08:03:53 HKT] [overall] start run_id=YieldsMacro_3reg_oos_asof_201812; observations=569; target_regimes=3; total_cores=28; chib_workers_per_candidate=4; maximum_candidate_workers=7
+[2026-09-11 08:03:53 HKT] [split] order=1; legal_candidates=6; candidate_workers=6; bounded_total_workers<=24
+[2026-09-11 10:21:34 HKT] [split] order=1 complete; winner=candidate_04; node=1; split=FEDFUNDS_split<=0.666666666666667; logml=5678.587806; elapsed=02:17:41
+[2026-09-11 10:21:34 HKT] [split] order=2; legal_candidates=6; candidate_workers=6; bounded_total_workers<=24
+[2026-09-11 12:44:21 HKT] [split] order=2 complete; winner=candidate_06; node=3; split=PCEPI_PC1_split<=0.666666666666667; logml=5694.254616; elapsed=02:22:46
+[1] "measurement error covariance: "
+ [1] 0.0687 0.0105 0.0009 0.0033 0.0061 0.0024 0.0014 0.0029 0.0032 0.0022
+[11] 0.0015 0.0035 0.0095 0.0067 0.0034 0.0036
+[1] "std of measurement error covariance: "
+ [1] 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+[1] "coverage diagQ: "
+ [1] TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE
+[16] TRUE
+[1] "transition error covariance H0: "
+        [,1]    [,2]    [,3]    [,4]    [,5]    [,6]
+[1,]  0.1263  0.0253 -0.0524 -0.0408  0.0117  0.0112
+[2,]  0.0253  0.3684 -0.0877  0.0295  0.1686 -0.0149
+[3,] -0.0524 -0.0877  0.8753  0.0838 -0.1094  0.0064
+[4,] -0.0408  0.0295  0.0838  0.4817  0.0845  0.0064
+[5,]  0.0117  0.1686 -0.1094  0.0845  0.3261 -0.0316
+[6,]  0.0112 -0.0149  0.0064  0.0064 -0.0316  0.0739
+[1] "std of transition error covariance H0: "
+     [,1] [,2] [,3] [,4] [,5] [,6]
+[1,] 0.03 0.03 0.05 0.03 0.03 0.01
+[2,] 0.03 0.07 0.08 0.06 0.05 0.02
+[3,] 0.05 0.08 0.19 0.09 0.08 0.04
+[4,] 0.03 0.06 0.09 0.09 0.06 0.03
+[5,] 0.03 0.05 0.08 0.06 0.06 0.02
+[6,] 0.01 0.02 0.04 0.03 0.02 0.01
+[1] "coverage H0: "
+      [,1]  [,2]  [,3]  [,4]  [,5]  [,6]
+[1,]  TRUE FALSE FALSE FALSE FALSE FALSE
+[2,] FALSE  TRUE FALSE FALSE  TRUE FALSE
+[3,] FALSE FALSE  TRUE FALSE FALSE FALSE
+[4,] FALSE FALSE FALSE  TRUE FALSE FALSE
+[5,] FALSE  TRUE FALSE FALSE  TRUE FALSE
+[6,] FALSE FALSE FALSE FALSE FALSE  TRUE
+[1] "transition matrix A0 estimate: "
+        [,1]    [,2]    [,3]    [,4]    [,5]    [,6]
+[1,]  0.9504  0.0049  0.0004  0.0064  0.0073  0.0224
+[2,] -0.0187  0.9391  0.0038  0.0129 -0.0100 -0.0167
+[3,]  0.0214  0.0029  0.9452 -0.0143  0.0158  0.0258
+[4,] -0.0180 -0.0023  0.0020  0.9922 -0.0112 -0.0098
+[5,] -0.0112  0.0149 -0.0062  0.0232  0.9484 -0.0068
+[6,] -0.0018 -0.0015  0.0022  0.0059 -0.0009  0.9581
+[1] "std of transition matrix A0 estimate: "
+     [,1] [,2] [,3] [,4] [,5] [,6]
+[1,] 0.01 0.01 0.01 0.01 0.01 0.02
+[2,] 0.02 0.02 0.01 0.01 0.02 0.03
+[3,] 0.04 0.03 0.02 0.02 0.03 0.05
+[4,] 0.03 0.02 0.01 0.01 0.02 0.03
+[5,] 0.02 0.02 0.01 0.01 0.02 0.03
+[6,] 0.01 0.01 0.01 0.01 0.01 0.01
+[1] "coverage A0: "
+      [,1]  [,2]  [,3]  [,4]  [,5]  [,6]
+[1,]  TRUE FALSE FALSE FALSE FALSE FALSE
+[2,] FALSE  TRUE FALSE FALSE FALSE FALSE
+[3,] FALSE FALSE  TRUE FALSE FALSE FALSE
+[4,] FALSE FALSE FALSE  TRUE FALSE FALSE
+[5,] FALSE FALSE FALSE  TRUE  TRUE FALSE
+[6,] FALSE FALSE FALSE FALSE FALSE  TRUE
+[1] "A0 stationary draws: 2203/3000 (ratio = 0.7343)"
+[1] "A0 non-stationary draws: 797/3000 (ratio = 0.2657)"
+[1] "posterior mean A0 stationary: TRUE | spectral radius = 0.9752"
+[1] "factor mean mu0 estimate: "
+[1]  6.0755 -1.7672 -0.5308 78.7260  4.5783  2.3466
+[1] "std of factor mean mu0 estimate: "
+[1] 0.56 0.45 0.74 0.93 0.76 0.39
+[1] "coverage mu0: "
+[1]  TRUE  TRUE FALSE  TRUE  TRUE  TRUE
+[1] "transition error covariance H1: "
+        [,1]    [,2]    [,3]    [,4]    [,5]    [,6]
+[1,]  0.1906 -0.0116 -0.4656  0.0448  0.1571  0.0021
+[2,] -0.0116  1.0965 -0.0498  0.2399  0.4964  0.0882
+[3,] -0.4656 -0.0498  2.7407 -0.1249 -0.8076 -0.0105
+[4,]  0.0448  0.2399 -0.1249  0.4418  0.3672  0.0257
+[5,]  0.1571  0.4964 -0.8076  0.3672  1.4259  0.0323
+[6,]  0.0021  0.0882 -0.0105  0.0257  0.0323  0.0642
+[1] "std of transition error covariance H1: "
+     [,1] [,2] [,3] [,4] [,5] [,6]
+[1,] 0.03 0.06 0.11 0.03 0.06 0.01
+[2,] 0.06 0.18 0.20 0.08 0.16 0.03
+[3,] 0.11 0.20 0.46 0.13 0.24 0.05
+[4,] 0.03 0.08 0.13 0.07 0.10 0.02
+[5,] 0.06 0.16 0.24 0.10 0.23 0.04
+[6,] 0.01 0.03 0.05 0.02 0.04 0.01
+[1] "coverage H1: "
+      [,1]  [,2]  [,3]  [,4]  [,5]  [,6]
+[1,]  TRUE FALSE  TRUE FALSE  TRUE FALSE
+[2,] FALSE  TRUE FALSE  TRUE  TRUE  TRUE
+[3,]  TRUE FALSE  TRUE FALSE  TRUE FALSE
+[4,] FALSE  TRUE FALSE  TRUE  TRUE FALSE
+[5,]  TRUE  TRUE  TRUE  TRUE  TRUE FALSE
+[6,] FALSE  TRUE FALSE FALSE FALSE  TRUE
+[1] "transition matrix A1 estimate: "
+        [,1]    [,2]    [,3]    [,4]    [,5]    [,6]
+[1,]  0.9725 -0.0021 -0.0005 -0.0044  0.0117  0.0174
+[2,]  0.0130  0.9341  0.0069 -0.0079 -0.0046  0.0298
+[3,]  0.0392 -0.0088  0.9343 -0.0113  0.0116 -0.0148
+[4,]  0.0237 -0.0061  0.0002  0.9760 -0.0095 -0.0343
+[5,]  0.0102  0.0204 -0.0021  0.0022  0.9521  0.0372
+[6,] -0.0168  0.0055 -0.0026  0.0288  0.0010  1.0050
+[1] "std of transition matrix A1 estimate: "
+     [,1] [,2] [,3] [,4] [,5] [,6]
+[1,] 0.01 0.01 0.01 0.01 0.01 0.01
+[2,] 0.03 0.02 0.01 0.01 0.02 0.02
+[3,] 0.05 0.03 0.02 0.02 0.03 0.04
+[4,] 0.03 0.02 0.01 0.01 0.02 0.02
+[5,] 0.03 0.02 0.01 0.01 0.02 0.02
+[6,] 0.01 0.01 0.01 0.01 0.01 0.01
+[1] "coverage A1: "
+      [,1]  [,2]  [,3]  [,4]  [,5]  [,6]
+[1,]  TRUE FALSE FALSE FALSE FALSE FALSE
+[2,] FALSE  TRUE FALSE FALSE FALSE FALSE
+[3,] FALSE FALSE  TRUE FALSE FALSE FALSE
+[4,] FALSE FALSE FALSE  TRUE FALSE FALSE
+[5,] FALSE FALSE FALSE FALSE  TRUE FALSE
+[6,] FALSE FALSE FALSE  TRUE FALSE  TRUE
+[1] "A1 stationary draws: 1374/3000 (ratio = 0.458)"
+[1] "A1 non-stationary draws: 1626/3000 (ratio = 0.542)"
+[1] "posterior mean A1 stationary: TRUE | spectral radius = 0.9915"
+[1] "factor mean mu1 estimate: "
+[1]  5.9416 -1.8880 -0.5757 78.9821  4.6204  2.6384
+[1] "std of factor mean mu1 estimate: "
+[1] 0.56 0.47 0.78 0.92 0.77 0.38
+[1] "coverage mu1: "
+[1]  TRUE  TRUE FALSE  TRUE  TRUE  TRUE
+[1] "transition error covariance H2: "
+        [,1]    [,2]    [,3]   [,4]    [,5]    [,6]
+[1,]  0.1252 -0.1048 -0.1067 0.0155  0.0017  0.0150
+[2,] -0.1048  0.1898  0.1105 0.0176  0.0433 -0.0061
+[3,] -0.1067  0.1105  0.8565 0.0177 -0.0006  0.0038
+[4,]  0.0155  0.0176  0.0177 0.3298  0.0365  0.0290
+[5,]  0.0017  0.0433 -0.0006 0.0365  0.0588  0.0101
+[6,]  0.0150 -0.0061  0.0038 0.0290  0.0101  0.0721
+[1] "std of transition error covariance H2: "
+     [,1] [,2] [,3] [,4] [,5] [,6]
+[1,] 0.01 0.01 0.02 0.01 0.00 0.01
+[2,] 0.01 0.01 0.02 0.01 0.01 0.01
+[3,] 0.02 0.02 0.07 0.03 0.01 0.01
+[4,] 0.01 0.01 0.03 0.02 0.01 0.01
+[5,] 0.00 0.01 0.01 0.01 0.00 0.00
+[6,] 0.01 0.01 0.01 0.01 0.00 0.01
+[1] "coverage H2: "
+      [,1]  [,2]  [,3]  [,4]  [,5]  [,6]
+[1,]  TRUE  TRUE  TRUE FALSE FALSE  TRUE
+[2,]  TRUE  TRUE  TRUE FALSE  TRUE FALSE
+[3,]  TRUE  TRUE  TRUE FALSE FALSE FALSE
+[4,] FALSE FALSE FALSE  TRUE  TRUE  TRUE
+[5,] FALSE  TRUE FALSE  TRUE  TRUE  TRUE
+[6,]  TRUE FALSE FALSE  TRUE  TRUE  TRUE
+[1] "transition matrix A2 estimate: "
+        [,1]    [,2]    [,3]    [,4]    [,5]    [,6]
+[1,]  0.9675  0.0018  0.0081 -0.0054  0.0159 -0.0010
+[2,] -0.0121  0.9379  0.0076  0.0198 -0.0003 -0.0014
+[3,]  0.0120  0.0091  0.9319  0.0087  0.0129  0.0222
+[4,]  0.0414 -0.0188  0.0273  0.9880 -0.0183 -0.0340
+[5,]  0.0745  0.0597  0.0157  0.0117  0.9168 -0.0227
+[6,]  0.0056 -0.0034 -0.0006  0.0072  0.0025  0.9587
+[1] "std of transition matrix A2 estimate: "
+     [,1] [,2] [,3] [,4] [,5] [,6]
+[1,] 0.01 0.01 0.01 0.00 0.01 0.01
+[2,] 0.02 0.01 0.01 0.01 0.01 0.01
+[3,] 0.03 0.03 0.02 0.01 0.02 0.03
+[4,] 0.02 0.02 0.01 0.01 0.02 0.02
+[5,] 0.01 0.01 0.01 0.00 0.01 0.01
+[6,] 0.01 0.01 0.00 0.00 0.01 0.01
+[1] "coverage A2: "
+      [,1]  [,2]  [,3]  [,4]  [,5]  [,6]
+[1,]  TRUE FALSE FALSE FALSE FALSE FALSE
+[2,] FALSE  TRUE FALSE  TRUE FALSE FALSE
+[3,] FALSE FALSE  TRUE FALSE FALSE FALSE
+[4,]  TRUE FALSE  TRUE  TRUE FALSE  TRUE
+[5,]  TRUE  TRUE  TRUE  TRUE  TRUE  TRUE
+[6,] FALSE FALSE FALSE  TRUE FALSE  TRUE
+[1] "A2 stationary draws: 2521/3000 (ratio = 0.8403)"
+[1] "A2 non-stationary draws: 479/3000 (ratio = 0.1597)"
+[1] "posterior mean A2 stationary: TRUE | spectral radius = 0.994"
+[1] "factor mean mu2 estimate: "
+[1]  5.9493 -2.1757 -0.6117 78.5364  3.9778  2.4419
+[1] "std of factor mean mu2 estimate: "
+[1] 0.55 0.44 0.73 0.91 0.75 0.39
+[1] "coverage mu2: "
+[1]  TRUE  TRUE FALSE  TRUE  TRUE  TRUE
+[1] "decay rate lambda: "
+[1] 0.0395
+[2026-09-11 12:44:30 HKT] [overall] tree experiment complete run_id=YieldsMacro_3reg_oos_asof_201812; elapsed=04:40:36

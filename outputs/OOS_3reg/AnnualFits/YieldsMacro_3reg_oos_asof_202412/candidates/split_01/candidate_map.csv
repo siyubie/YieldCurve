@@ -1,0 +1,7 @@
+"candidate_id","candidate_index","parent_node","var","cut","left_count","right_count","leaf_counts"
+"candidate_01",1,1,"CUMFNS_split",0.333333333333333,175,466,"175;466"
+"candidate_02",2,1,"CUMFNS_split",0.666666666666667,451,190,"451;190"
+"candidate_03",3,1,"FEDFUNDS_split",0.333333333333333,285,356,"285;356"
+"candidate_04",4,1,"FEDFUNDS_split",0.666666666666667,445,196,"445;196"
+"candidate_05",5,1,"PCEPI_PC1_split",0.333333333333333,280,361,"280;361"
+"candidate_06",6,1,"PCEPI_PC1_split",0.666666666666667,441,200,"441;200"

@@ -1,0 +1,6 @@
+[outer] start 2026-09-11 17:56:56 HKT
+[outer] run_id=YieldsMacro_3reg_oos_asof_202312
+[outer] config=/home/siyu/YieldCurve/Code_202608/configs/experiments_oos_3reg.csv
+[outer] status=0
+[outer] end 2026-09-11 23:08:18 HKT
+[outer] elapsed_seconds=18682

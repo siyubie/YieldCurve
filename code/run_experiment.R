@@ -1,5 +1,3 @@
-# Run from the project root:
-# Rscript code/run_experiment.R YieldsMacro_3reg_seed1_cp13_23_min60_rho095 configs/experiments_main_results.csv
 #
 # Background run:
 # cd /home/siyu/YieldCurve/Code_202608 && screen -dmS revision_main scripts/run_3reg_seed1_cp13_23_min60_rho095.sh

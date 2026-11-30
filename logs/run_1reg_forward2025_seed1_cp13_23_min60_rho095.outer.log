@@ -1,7 +1,0 @@
-[outer] start 2026-09-02 10:50:29 HKT
-[outer] run_id=YieldsMacro_1reg_forward2025_seed1_cp13_23_min60_rho095
-[outer] project_root=/home/siyu/YieldCurve/Code_202608
-[outer] config=/home/siyu/YieldCurve/Code_202608/configs/experiments_forward2025.csv
-[outer] status=0
-[outer] end 2026-09-02 13:15:15 HKT
-[outer] elapsed_seconds=8686

@@ -1,3 +1,0 @@
-"candidate_id","candidate_index","parent_node","var","cut","left_count","right_count","leaf_counts","split_order","splitvar_order","log_marginal_likelihood"
-"candidate_03",3,1,"FEDFUNDS_split",0.333333333333333,172,207,"172;207",1,2,5572.7082841571
-"candidate_02",2,2,"Output_split",0.666666666666667,104,68,"207;104;68",2,1,5571.47194403735

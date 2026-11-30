@@ -1,0 +1,7 @@
+[outer] start 2026-09-20 17:11:34 HKT
+[outer] run_id=YieldsMacro_3reg_revised2025_nolag_post1984_seed1_cp13_23_min60_rho095
+[outer] project_root=/home/siyu/YieldCurve/Code_202608
+[outer] config=/home/siyu/YieldCurve/Code_202608/configs/experiments_revised2025_nolag_post1984.csv
+[outer] status=0
+[outer] end 2026-09-20 21:06:29 HKT
+[outer] elapsed_seconds=14095

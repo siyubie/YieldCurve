@@ -1,0 +1,125 @@
+Run/input start: 2026-10-26T02:27:53+08:00
+Posterior draws: 3000; months: 653
+Initial regime counts (1, 2, 3): [205 146 302]
+CU/FFR windows: (653, 120, 2)
+Input end: 2026-10-26T02:28:02+08:00; elapsed 9.2s
+Center start: 2026-10-26T02:28:02+08:00
+Center IRF (regime, horizon, shock, response): (3, 48, 6, 6)
+Center end: 2026-10-26T02:28:12+08:00; elapsed 9.6s
+Posterior start: 2026-10-26T02:28:12+08:00; 3000 draws, 6 workers
+16/3000 (0.5%); 30.7s; 0.52 draws/s; remaining 5730.3s
+35/3000 (1.2%); 61.4s; 0.57 draws/s; remaining 5198.3s
+54/3000 (1.8%); 92.9s; 0.58 draws/s; remaining 5070.3s
+73/3000 (2.4%); 123.5s; 0.59 draws/s; remaining 4953.2s
+94/3000 (3.1%); 157.7s; 0.60 draws/s; remaining 4875.1s
+115/3000 (3.8%); 188.4s; 0.61 draws/s; remaining 4725.2s
+134/3000 (4.5%); 218.6s; 0.61 draws/s; remaining 4674.4s
+153/3000 (5.1%); 251.3s; 0.61 draws/s; remaining 4676.9s
+174/3000 (5.8%); 283.8s; 0.61 draws/s; remaining 4609.6s
+195/3000 (6.5%); 316.4s; 0.62 draws/s; remaining 4551.6s
+216/3000 (7.2%); 350.3s; 0.62 draws/s; remaining 4515.2s
+236/3000 (7.9%); 380.8s; 0.62 draws/s; remaining 4459.7s
+255/3000 (8.5%); 410.9s; 0.62 draws/s; remaining 4423.6s
+275/3000 (9.2%); 441.5s; 0.62 draws/s; remaining 4374.9s
+294/3000 (9.8%); 472.8s; 0.62 draws/s; remaining 4351.5s
+314/3000 (10.5%); 507.6s; 0.62 draws/s; remaining 4342.3s
+334/3000 (11.1%); 538.1s; 0.62 draws/s; remaining 4295.5s
+355/3000 (11.8%); 569.0s; 0.62 draws/s; remaining 4239.4s
+374/3000 (12.5%); 602.2s; 0.62 draws/s; remaining 4228.6s
+395/3000 (13.2%); 633.3s; 0.62 draws/s; remaining 4176.5s
+415/3000 (13.8%); 663.4s; 0.63 draws/s; remaining 4132.3s
+434/3000 (14.5%); 695.7s; 0.62 draws/s; remaining 4113.2s
+454/3000 (15.1%); 725.7s; 0.63 draws/s; remaining 4069.6s
+475/3000 (15.8%); 758.5s; 0.63 draws/s; remaining 4031.8s
+494/3000 (16.5%); 789.0s; 0.63 draws/s; remaining 4002.3s
+514/3000 (17.1%); 821.2s; 0.63 draws/s; remaining 3971.7s
+535/3000 (17.8%); 852.8s; 0.63 draws/s; remaining 3929.1s
+555/3000 (18.5%); 885.7s; 0.63 draws/s; remaining 3901.9s
+575/3000 (19.2%); 916.5s; 0.63 draws/s; remaining 3865.1s
+595/3000 (19.8%); 948.5s; 0.63 draws/s; remaining 3833.7s
+612/3000 (20.4%); 980.8s; 0.62 draws/s; remaining 3826.9s
+633/3000 (21.1%); 1011.2s; 0.63 draws/s; remaining 3781.4s
+652/3000 (21.7%); 1044.8s; 0.62 draws/s; remaining 3762.7s
+672/3000 (22.4%); 1075.9s; 0.62 draws/s; remaining 3727.4s
+690/3000 (23.0%); 1106.5s; 0.62 draws/s; remaining 3704.5s
+709/3000 (23.6%); 1141.0s; 0.62 draws/s; remaining 3687.1s
+730/3000 (24.3%); 1174.1s; 0.62 draws/s; remaining 3651.1s
+747/3000 (24.9%); 1204.2s; 0.62 draws/s; remaining 3632.1s
+765/3000 (25.5%); 1236.3s; 0.62 draws/s; remaining 3612.0s
+782/3000 (26.1%); 1268.0s; 0.62 draws/s; remaining 3596.5s
+804/3000 (26.8%); 1302.6s; 0.62 draws/s; remaining 3557.7s
+823/3000 (27.4%); 1332.6s; 0.62 draws/s; remaining 3525.1s
+840/3000 (28.0%); 1365.4s; 0.62 draws/s; remaining 3511.1s
+860/3000 (28.7%); 1396.2s; 0.62 draws/s; remaining 3474.4s
+878/3000 (29.3%); 1428.8s; 0.61 draws/s; remaining 3453.1s
+898/3000 (29.9%); 1462.0s; 0.61 draws/s; remaining 3422.1s
+918/3000 (30.6%); 1494.6s; 0.61 draws/s; remaining 3389.8s
+935/3000 (31.2%); 1525.0s; 0.61 draws/s; remaining 3368.1s
+953/3000 (31.8%); 1555.3s; 0.61 draws/s; remaining 3340.7s
+972/3000 (32.4%); 1587.4s; 0.61 draws/s; remaining 3312.0s
+990/3000 (33.0%); 1618.0s; 0.61 draws/s; remaining 3285.1s
+1008/3000 (33.6%); 1649.7s; 0.61 draws/s; remaining 3260.2s
+1026/3000 (34.2%); 1680.4s; 0.61 draws/s; remaining 3233.1s
+1045/3000 (34.8%); 1711.7s; 0.61 draws/s; remaining 3202.2s
+1063/3000 (35.4%); 1743.5s; 0.61 draws/s; remaining 3176.9s
+1080/3000 (36.0%); 1773.7s; 0.61 draws/s; remaining 3153.2s
+1099/3000 (36.6%); 1803.8s; 0.61 draws/s; remaining 3120.2s
+1117/3000 (37.2%); 1834.8s; 0.61 draws/s; remaining 3093.1s
+1136/3000 (37.9%); 1868.1s; 0.61 draws/s; remaining 3065.2s
+1156/3000 (38.5%); 1900.2s; 0.61 draws/s; remaining 3031.2s
+1175/3000 (39.2%); 1931.9s; 0.61 draws/s; remaining 3000.6s
+1193/3000 (39.8%); 1962.7s; 0.61 draws/s; remaining 2972.8s
+1212/3000 (40.4%); 1993.6s; 0.61 draws/s; remaining 2941.1s
+1229/3000 (41.0%); 2024.6s; 0.61 draws/s; remaining 2917.5s
+1247/3000 (41.6%); 2054.9s; 0.61 draws/s; remaining 2888.8s
+1268/3000 (42.3%); 2088.0s; 0.61 draws/s; remaining 2852.0s
+1286/3000 (42.9%); 2118.5s; 0.61 draws/s; remaining 2823.6s
+1306/3000 (43.5%); 2149.7s; 0.61 draws/s; remaining 2788.4s
+1327/3000 (44.2%); 2181.5s; 0.61 draws/s; remaining 2750.3s
+1349/3000 (45.0%); 2212.9s; 0.61 draws/s; remaining 2708.4s
+1373/3000 (45.8%); 2243.7s; 0.61 draws/s; remaining 2658.7s
+1400/3000 (46.7%); 2275.0s; 0.62 draws/s; remaining 2599.9s
+1429/3000 (47.6%); 2305.9s; 0.62 draws/s; remaining 2535.1s
+1461/3000 (48.7%); 2337.0s; 0.63 draws/s; remaining 2461.8s
+1491/3000 (49.7%); 2368.0s; 0.63 draws/s; remaining 2396.6s
+1522/3000 (50.7%); 2398.4s; 0.63 draws/s; remaining 2329.1s
+1553/3000 (51.8%); 2429.6s; 0.64 draws/s; remaining 2263.8s
+1591/3000 (53.0%); 2462.0s; 0.65 draws/s; remaining 2180.3s
+1632/3000 (54.4%); 2493.2s; 0.65 draws/s; remaining 2089.9s
+1670/3000 (55.7%); 2523.6s; 0.66 draws/s; remaining 2009.8s
+1710/3000 (57.0%); 2554.3s; 0.67 draws/s; remaining 1926.9s
+1749/3000 (58.3%); 2584.3s; 0.68 draws/s; remaining 1848.5s
+1790/3000 (59.7%); 2614.4s; 0.68 draws/s; remaining 1767.3s
+1832/3000 (61.1%); 2645.6s; 0.69 draws/s; remaining 1686.7s
+1874/3000 (62.5%); 2676.5s; 0.70 draws/s; remaining 1608.2s
+1916/3000 (63.9%); 2707.1s; 0.71 draws/s; remaining 1531.6s
+1958/3000 (65.3%); 2738.1s; 0.72 draws/s; remaining 1457.2s
+2000/3000 (66.7%); 2769.0s; 0.72 draws/s; remaining 1384.5s
+2042/3000 (68.1%); 2799.7s; 0.73 draws/s; remaining 1313.5s
+2084/3000 (69.5%); 2830.4s; 0.74 draws/s; remaining 1244.1s
+2126/3000 (70.9%); 2861.1s; 0.74 draws/s; remaining 1176.2s
+2168/3000 (72.3%); 2891.7s; 0.75 draws/s; remaining 1109.7s
+2210/3000 (73.7%); 2922.5s; 0.76 draws/s; remaining 1044.7s
+2252/3000 (75.1%); 2953.0s; 0.76 draws/s; remaining 980.8s
+2293/3000 (76.4%); 2983.0s; 0.77 draws/s; remaining 919.8s
+2334/3000 (77.8%); 3013.5s; 0.77 draws/s; remaining 859.9s
+2376/3000 (79.2%); 3044.3s; 0.78 draws/s; remaining 799.5s
+2417/3000 (80.6%); 3074.5s; 0.79 draws/s; remaining 741.6s
+2458/3000 (81.9%); 3104.5s; 0.79 draws/s; remaining 684.6s
+2500/3000 (83.3%); 3135.3s; 0.80 draws/s; remaining 627.1s
+2542/3000 (84.7%); 3166.0s; 0.80 draws/s; remaining 570.4s
+2584/3000 (86.1%); 3196.6s; 0.81 draws/s; remaining 514.6s
+2625/3000 (87.5%); 3227.1s; 0.81 draws/s; remaining 461.0s
+2667/3000 (88.9%); 3257.9s; 0.82 draws/s; remaining 406.8s
+2709/3000 (90.3%); 3288.6s; 0.82 draws/s; remaining 353.3s
+2751/3000 (91.7%); 3319.2s; 0.83 draws/s; remaining 300.4s
+2793/3000 (93.1%); 3349.8s; 0.83 draws/s; remaining 248.3s
+2835/3000 (94.5%); 3380.4s; 0.84 draws/s; remaining 196.7s
+2877/3000 (95.9%); 3411.1s; 0.84 draws/s; remaining 145.8s
+2919/3000 (97.3%); 3441.7s; 0.85 draws/s; remaining 95.5s
+2961/3000 (98.7%); 3472.3s; 0.85 draws/s; remaining 45.7s
+3000/3000 (100.0%); 3501.4s; 0.86 draws/s; remaining 0.0s
+Posterior end: 2026-10-26T03:26:33+08:00; elapsed 3501.4s
+Output start: 2026-10-26T03:26:33+08:00
+Output end: 2026-10-26T03:26:42+08:00; elapsed 9.0s
+Run end: 2026-10-26T03:26:42+08:00; total elapsed 3529.2s

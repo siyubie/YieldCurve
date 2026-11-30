@@ -38,30 +38,44 @@ switching_regime_irf.log      Reference switching-IRF run log
 
 ## 3. Data Preparation
 
-Prepared empirical input CSVs are supplied in `Data/`. To rebuild them from the source data, use the notebooks in the following order. The OOS, forward-looking, post-1984, and bond-return branches can be prepared after their shared inputs are available.
+Prepared empirical input CSVs are supplied in `Data/`. To rebuild them from the source data, use the notebooks in the following order.
 
 | Order | Notebook in `DataProcess/` | Purpose |
 |---|---|---|
-| 1 | [1.RealTime3Macro.ipynb](DataProcess/1.RealTime3Macro.ipynb) | Use the initial yields-processing, plotting, and descriptive-statistics sections to generate `yields_197108_202512.csv`, Figure 1, and the statistics for Table 1 from `RawData/LW_monthly.xlsx`. Later full-sample real-time and 2022 sections are not needed for the paper's baseline results. |
-| 2 | [2.Revised3Macro.ipynb](DataProcess/2.Revised3Macro.ipynb) | Generate `MacroYields_197108_202512.csv` from yields and revised CU, FFR, and PCE inflation. The non-NoLag splitting file is retained for the single-regime runner; the final 2022 truncation section is not needed. |
+| 1 | [1.RealTime3Macro.ipynb](DataProcess/1.RealTime3Macro.ipynb) | Use the initial yields-processing, plotting, and descriptive-statistics sections to generate `yields_197108_202512.csv`, Figure 1, and the statistics for Table 1 from `RawData/LW_monthly.xlsx`. |
+| 2 | [2.Revised3Macro.ipynb](DataProcess/2.Revised3Macro.ipynb) | Generate `MacroYields_197108_202512.csv` from yields and revised CU, FFR, and PCE inflation. |
 | 3 | [6.Revised3Macro_NoLagSplit.ipynb](DataProcess/6.Revised3Macro_NoLagSplit.ipynb) | Generate `dynamic_MacroSplit_197108_202512_10y_nolag.csv`, used by the baseline two- and three-regime models, denser-cutpoint experiment, and simulations. |
-| 4 | [3.Forward3Macro.ipynb](DataProcess/3.Forward3Macro.ipynb) | Process `RawData/BCFF_Macro.csv` into forward-looking split scores and an intermediate forward-macro dataset. |
-| 5 | [5.RevisedModel_ForwardSplit.ipynb](DataProcess/5.RevisedModel_ForwardSplit.ipynb) | Align revised model data with the Blue Chip sample, June 1994–December 2025. The intermediate `Forward_MacroYields_199406_202512.csv` supplies the sample alignment; forecasts are not substituted for macroeconomic states in the model. |
+| 4 | [3.Forward3Macro.ipynb](DataProcess/3.Forward3Macro.ipynb) | Construct forward-looking split variables from `RawData/BCFF_Macro.csv`. |
+| 5 | [5.RevisedModel_ForwardSplit.ipynb](DataProcess/5.RevisedModel_ForwardSplit.ipynb) | Align revised model data with the Blue Chip sample, June 1994–December 2025. |
 | 6 | [8.RealTimeOOSData.ipynb](DataProcess/8.RealTimeOOSData.ipynb) | Generate the 11 annual training datasets and split files, plus monthly real-time information for forecasting, in `Data/OOS/Annual/`. |
 | 7 | [prepare_revised2025_nolag_post1984.ipynb](DataProcess/prepare_revised2025_nolag_post1984.ipynb) | Restrict the baseline inputs to January 1985–December 2025, retaining 492 months. Existing rolling-quantile scores are truncated, not recomputed from a 1985 start. |
 | 8 | [9.ComputeExcessBondReturns.ipynb](DataProcess/9.ComputeExcessBondReturns.ipynb) | Generate `BondExcessReturns_197108_202412.csv` for return-based spanning regressions. There are 641 purchase months with complete one-year holding periods. |
 
-Source data are in `DataProcess/RawData/`. The real-time OOS procedure uses the supplied `CUMFNS_Real.csv`, `FEDFUNDS_Real.csv`, and `PCEPI_Real.csv`. Blue Chip replication starts from the consolidated `BCFF_Macro.csv`; extraction from upstream proprietary publications is outside this package.
+Source data are in `DataProcess/RawData/`. The real-time OOS procedure uses `CUMFNS_Real.csv`, `FEDFUNDS_Real.csv`, and `PCEPI_Real.csv`, which contain vintage data obtained from ALFRED. Blue Chip replication starts from the consolidated `BCFF_Macro.csv`.
 
 ### Initialization
 
 Use the supplied initialization JSONs for estimation. Empirical and annual OOS packages are in `code/Matlab_InitialValues/exports/`; simulation packages are in `simulation_yields_only/inputs/`.
 
-For optional reconstruction of these values, follow [MATLAB Initialization Export](code/Matlab_InitialValues/README_R_Export.md). The baseline regime counts and denser-cutpoint experiment share the full-sample initialization. The Blue Chip sample, post-1984 sample, and each annual OOS training sample have their own packages.
+Initialization values for the empirical and simulation analyses are generated using the MATLAB code in [`code/Matlab_InitialValues/`](code/Matlab_InitialValues/). See [MATLAB Initialization Export](code/Matlab_InitialValues/README_R_Export.md) for instructions. The baseline models and denser-cutpoint experiment share the full-sample initialization. The Blue Chip sample, post-1984 sample, and each annual OOS training sample have their own packages.
 
 ## 4. Run the Empirical Cases
 
-The commands below launch detached Screen sessions. Run the full-sample estimation commands one at a time unless resources permit concurrent runs. The OOS and simulation batch launchers already manage parallel jobs; review their worker settings before running multiple batches together.
+The commands below launch detached Screen sessions.
+
+The default parallel CPU budgets are listed below.
+
+| Analysis | CPU budget per run | Concurrent runs | Total CPU budget |
+|---|---:|---:|---:|
+| Single-regime benchmark | 4 | 1 | 4 |
+| Two- and three-regime baseline models | 28 | 1 | 28 |
+| Forward-looking splits | 28 | 1 | 28 |
+| Denser cutpoints | 72 | 1 | 72 |
+| Post-1984 sample | 28 | 1 | 28 |
+| Annual OOS estimation | 28 per year | 2 | 56 |
+| Simulation estimation | 36 per replication | 2–3 | 72–108 |
+
+These are configured worker budgets, not minimum hardware requirements. Actual CPU usage varies across computation stages. Parallel settings can be reduced to match the available resources.
 
 ### 4.1 Single-Regime Benchmark
 
@@ -85,7 +99,7 @@ Results: the two-regime run under `outputs/Revised2025_NoLag/`. Used for Supplem
 screen -dmS revised2025_nolag_3reg bash scripts/run_3reg_revised2025_nolag_seed1_cp13_23_min60_rho095.sh
 ```
 
-Results: the three-regime run under `outputs/Revised2025_NoLag/`. The selected tree first splits on FFR at 2/3, then on CU at 1/3 within the lower-FFR branch. The saved regime counts are 205, 146, and 302 months.
+Results: the three-regime run under `outputs/Revised2025_NoLag/`. Used for main-text Figures 3–6 and Tables 2, 4, 5, and 7, and Supplementary Figure S.4 and Tables S.3–S.4.
 
 ### 4.4 Annual Real-Time Out-of-Sample Forecasts
 
@@ -116,7 +130,7 @@ These provide Table 6. The annual split records provide the tree structures in F
 screen -dmS revisedmodel_forwardsplit2025_3reg bash scripts/run_3reg_revisedmodel_forwardsplit2025_seed1_cp13_23_min60_rho095.sh
 ```
 
-Results: `outputs/RevisedModel_ForwardSplit2025/`. The paper uses this three-regime specification for Figure S.2, Table S.5, and the corresponding row of Table 7. Additional one- and two-regime launchers for this case are retained but are not needed for those exhibits.
+Results: `outputs/RevisedModel_ForwardSplit2025/`. The paper uses this three-regime specification for Figure S.2, Table S.5, and the corresponding row of Table 7.
 
 ### 4.6 Denser Cutpoints
 
@@ -132,7 +146,7 @@ Results: `outputs/Revised2025_NoLag_CutpointRobustness/`. Candidate thresholds a
 screen -dmS revised2025_nolag_post1984_3reg bash scripts/run_3reg_revised2025_nolag_post1984_seed1_cp13_23_min60_rho095.sh
 ```
 
-Results: `outputs/Revised2025_NoLag_Post1984/`. Used for Table S.7 and Table 7. Inputs, initialization, code, and reference logs are supplied; the parameter outputs are generated by estimation.
+Results: `outputs/Revised2025_NoLag_Post1984/`. Used for Table S.7 and Table 7.
 
 ## 5. Simulation Study
 

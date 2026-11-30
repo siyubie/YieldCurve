@@ -21,7 +21,7 @@ MATLAB is not required for model estimation when using the supplied initializati
 
 ```text
 DataProcess/
-  RawData/                    Source yields, macroeconomic vintages, and BCFF data
+  RawData/                    Source yields and macroeconomic vintages
   *.ipynb                     Data preparation and descriptive statistics
 Data/                         Prepared model inputs and splitting variables
   OOS/Annual/                 Annual training inputs and monthly OOS information
@@ -38,20 +38,22 @@ switching_regime_irf.log      Reference switching-IRF run log
 
 ## 3. Data Preparation
 
-Prepared empirical input CSVs are supplied in `Data/`. To rebuild them from the source data, use the notebooks in the following order.
+Prepared empirical input CSVs are supplied in `Data/`, except for `Forward_MacroYields_199406_202512.csv`, which contains proprietary Blue Chip forecasts. To rebuild the datasets from source data, use the notebooks in the following order.
 
 | Order | Notebook in `DataProcess/` | Purpose |
 |---|---|---|
 | 1 | [1.RealTime3Macro.ipynb](DataProcess/1.RealTime3Macro.ipynb) | Use the initial yields-processing, plotting, and descriptive-statistics sections to generate `yields_197108_202512.csv`, Figure 1, and the statistics for Table 1 from `RawData/LW_monthly.xlsx`. |
 | 2 | [2.Revised3Macro.ipynb](DataProcess/2.Revised3Macro.ipynb) | Generate `MacroYields_197108_202512.csv` from yields and revised CU, FFR, and PCE inflation. |
 | 3 | [6.Revised3Macro_NoLagSplit.ipynb](DataProcess/6.Revised3Macro_NoLagSplit.ipynb) | Generate `dynamic_MacroSplit_197108_202512_10y_nolag.csv`, used by the baseline two- and three-regime models, denser-cutpoint experiment, and simulations. |
-| 4 | [3.Forward3Macro.ipynb](DataProcess/3.Forward3Macro.ipynb) | Construct forward-looking split variables from `RawData/BCFF_Macro.csv`. |
+| 4 | [3.Forward3Macro.ipynb](DataProcess/3.Forward3Macro.ipynb) | Generate `Forward_MacroYields_199406_202512.csv` and forward-looking split variables from the externally supplied `RawData/BCFF_Macro.csv`. |
 | 5 | [5.RevisedModel_ForwardSplit.ipynb](DataProcess/5.RevisedModel_ForwardSplit.ipynb) | Align revised model data with the Blue Chip sample, June 1994–December 2025. |
 | 6 | [8.RealTimeOOSData.ipynb](DataProcess/8.RealTimeOOSData.ipynb) | Generate the 11 annual training datasets and split files, plus monthly real-time information for forecasting, in `Data/OOS/Annual/`. |
 | 7 | [prepare_revised2025_nolag_post1984.ipynb](DataProcess/prepare_revised2025_nolag_post1984.ipynb) | Restrict the baseline inputs to January 1985–December 2025, retaining 492 months. Existing rolling-quantile scores are truncated, not recomputed from a 1985 start. |
 | 8 | [9.ComputeExcessBondReturns.ipynb](DataProcess/9.ComputeExcessBondReturns.ipynb) | Generate `BondExcessReturns_197108_202412.csv` for return-based spanning regressions. There are 641 purchase months with complete one-year holding periods. |
 
-Source data are in `DataProcess/RawData/`. The real-time OOS procedure uses `CUMFNS_Real.csv`, `FEDFUNDS_Real.csv`, and `PCEPI_Real.csv`, which contain vintage data obtained from ALFRED. Blue Chip replication starts from the consolidated `BCFF_Macro.csv`.
+Supplied source data are in `DataProcess/RawData/`. The real-time OOS procedure uses `CUMFNS_Real.csv`, `FEDFUNDS_Real.csv`, and `PCEPI_Real.csv`, which contain vintage data obtained from ALFRED.
+
+Blue Chip forecast data were obtained from [*Blue Chip Financial Forecasts*](https://www.wolterskluwer.com/en/solutions/blue-chip), published by CCH Incorporated (Wolters Kluwer), through the University of Pennsylvania Libraries’ subscription access. The proprietary source file `BCFF_Macro.csv` and the intermediate dataset `Forward_MacroYields_199406_202512.csv` are not included in this repository. Users with authorized access must prepare the consolidated `BCFF_Macro.csv` and place it in `DataProcess/RawData/`. Then run `3.Forward3Macro.ipynb`, followed by `5.RevisedModel_ForwardSplit.ipynb`, to rebuild the corresponding datasets.
 
 ### Initialization
 

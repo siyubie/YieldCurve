@@ -273,7 +273,7 @@ Empirical parameter exports are generated within each run at `Onetree_paraMCMCsa
 |---|---|
 | Table S.1: Simulation recovery | `simulation_yields_only/code/summarize_performance.R`; A, H, and mu rows of `simulation_performance_50rep.csv`. |
 | Figure S.1: Two-regime tree and factors | Two-regime NoLag split records and `scripts/plot_yield_factors_2reg.R`. |
-| Table S.2: Two-regime parameters | Two-regime NoLag parameter exports under `outputs/Revised2025_NoLag/YieldsMacro_2reg_revised2025_nolag_seed1_cp13_23_min60_rho095/`. |
+| Table S.2: Two-regime parameters | Two-regime parameter exports under `outputs/Revised2025_NoLag/`. |
 | Table S.3: Average excess returns, 2–5 years | `scripts/run_return_based_spanning.R`; all six specifications in worksheet `rx_avg_2_5y`. |
 | Table S.4: Average excess returns, 2–10 years | `scripts/run_return_based_spanning.R`; all six specifications in worksheet `rx_avg_2_10y`. |
 | Figure S.2: Forward-looking tree and factors | Three-regime `RevisedModel_ForwardSplit2025` split records and `scripts/plot_yield_factors_3reg_forward.R`. |

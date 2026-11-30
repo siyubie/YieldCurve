@@ -11,11 +11,11 @@ All commands below are run from the replication root. Paths are assumed to have 
 ## 1. Software Requirements
 
 - **R:** `coda`, `LaplacesDemon`, `MCMCpack`, `plyr`, `purrr`, `foreach`, `doParallel`, `iterators`, `MASS`, `matrixsampling`, `matrixcalc`, `dplyr`, `jsonlite`, `openxlsx`, and `ggplot2`.
-- **Python/Jupyter:** `numpy`, `pandas`, `scipy`, `statsmodels`, `matplotlib`, `tqdm`, and `openpyxl`. Switching-regime IRFs additionally require `rdata`.
-- **MATLAB:** Econometrics Toolbox, Statistics and Machine Learning Toolbox, and Optimization Toolbox for rebuilding initialization values; Econometrics Toolbox for fixed-regime IRFs.
-- **Shell:** Linux/Bash and GNU Screen for the detached estimation commands below. The annual OOS launcher uses Bash features including `wait -n -p`.
+- **Python/Jupyter:** `numpy`, `pandas`, `scipy`, `statsmodels`, `matplotlib`, `tqdm`, `openpyxl`, and `rdata`.
+- **MATLAB:** Econometrics Toolbox, Statistics and Machine Learning Toolbox, and Optimization Toolbox.
+- **Shell:** Linux, Bash, and GNU Screen.
 
-MATLAB is not required for model estimation when using the supplied initialization JSON files. Each empirical estimation run records its R environment in `sessionInfo.txt`.
+MATLAB is not required for model estimation when using the supplied initialization JSON files.
 
 ## 2. Repository Structure
 
@@ -35,8 +35,6 @@ outputs/                      Selected reference results and case-specific outpu
 simulation_yields_only/      Simulation generation, estimation, inputs, and logs
 switching_regime_irf.log      Reference switching-IRF run log
 ```
-
-The shell launchers select the corresponding experiment settings automatically; users do not need to select configuration rows manually.
 
 ## 3. Data Preparation
 

@@ -2,6 +2,7 @@
 
 # Run dgp_seed=1021,...,1030 with mcmc_seed=1 in batches of 3, 3, 2, 2.
 # Run from /home/siyu/YieldCurve/Code_202608:
+# Run from the project root:
 # screen -dmS yields_only_dgp1021_1030 bash simulation_yields_only/scripts/run_3reg_dgp1021_1030.sh
 
 mkdir -p simulation_yields_only/logs

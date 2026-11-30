@@ -3,6 +3,7 @@
 # constructs the true regimes, and generates the simulated yield panel.
 #
 # Run independently from /home/siyu/YieldCurve/Code_202608:
+# For replication, run the following commands from the downloaded project's root directory:
 # mkdir -p simulation_yields_only/logs
 # Rscript simulation_yields_only/code/R/simulate_yields_only.R > simulation_yields_only/logs/simulate_yields_3reg.log 2>&1
 

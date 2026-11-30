@@ -3,7 +3,9 @@
 # Run from a screen session with:
 # screen -dmS yields_only_3reg_seeds12 bash simulation_yields_only/scripts/run_3reg.sh
 
-cd /home/siyu/YieldCurve/Code_202608 || exit 1
+# cd /home/siyu/YieldCurve/Code_202608 || exit 1
+PROJECT_ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)"
+cd "$PROJECT_ROOT" || exit 1
 mkdir -p simulation_yields_only/logs
 
 run_seed() {

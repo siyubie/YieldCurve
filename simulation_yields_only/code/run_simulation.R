@@ -2,6 +2,7 @@
 # The simulated yields and initialization package must already exist.
 #
 # Run from /home/siyu/YieldCurve/Code_202608:
+# Run from the project root:
 # MCMC_SEED=1 Rscript simulation_yields_only/code/run_simulation.R > simulation_yields_only/logs/run_simulation_mcmc1.log 2>&1
 
 suppressPackageStartupMessages({
@@ -19,7 +20,8 @@ suppressPackageStartupMessages({
     library(dplyr)
 })
 
-project_root <- "/home/siyu/YieldCurve/Code_202608"
+# project_root <- "/home/siyu/YieldCurve/Code_202608"
+project_root <- getwd()
 code_dir <- file.path(project_root, "code")
 
 source(file.path(code_dir, "experiment_utils.R"))

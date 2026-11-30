@@ -5,6 +5,9 @@
 # Run in the background with screen:
 # screen -dmS summarize_50 bash -lc 'cd /home/siyu/YieldCurve/Code_202608 && Rscript simulation_yields_only/code/summarize_performance.R > simulation_yields_only/logs/summarize_performance_50rep.log 2>&1'
 
+# Run from the project root:
+# screen -dmS summarize_50 bash -c 'Rscript simulation_yields_only/code/summarize_performance.R > simulation_yields_only/logs/summarize_performance_50rep.log 2>&1'
+
 dgp_seeds <- 1001:1050
 mcmc_seed <- 1L
 

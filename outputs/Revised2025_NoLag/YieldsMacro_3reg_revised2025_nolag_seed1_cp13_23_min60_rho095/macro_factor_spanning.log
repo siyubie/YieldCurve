@@ -1,0 +1,111 @@
+Start: 2026-10-10 13:37:06 HKT 
+Input: /home/siyu/YieldCurve/Code_202608/outputs/Revised2025_NoLag/YieldsMacro_3reg_revised2025_nolag_seed1_cp13_23_min60_rho095/experiment_result.rds 
+Log: /home/siyu/YieldCurve/Code_202608/outputs/Revised2025_NoLag/YieldsMacro_3reg_revised2025_nolag_seed1_cp13_23_min60_rho095/macro_factor_spanning.log 
+
+Dependent variable: CU 
+          VARIABLES                         (1)      (2)      (3)       (4)
+             Sample Single regime (full sample)       R1       R2        R3
+              Level                       0.192    0.072   -0.086     0.493
+                                        (1.177)  (0.420) (-0.212)   (4.570)
+              Slope                       0.819    0.856    0.822     0.834
+                                        (4.357)  (3.016)  (1.897)   (5.250)
+          Curvature                       0.345    0.072    0.318     0.299
+                                        (2.318)  (0.292)  (1.405)   (2.764)
+           Constant                      78.832   78.583   77.817    78.745
+                                       (78.011) (77.946) (24.161) (100.053)
+                                                                           
+       Observations                         653      205      146       302
+          R-squared                       0.283    0.118    0.266     0.567
+ Adjusted R-squared                       0.279    0.105    0.250     0.563
+        Residual SD                       3.692    3.763    3.927     1.949
+
+Dependent variable: FFR 
+          VARIABLES                         (1)      (2)      (3)      (4)
+             Sample Single regime (full sample)       R1       R2       R3
+              Level                       1.137    1.179    1.041    1.114
+                                       (55.322) (30.612) (43.250) (53.511)
+              Slope                       1.041    0.966    0.945    1.012
+                                       (32.884)  (8.846) (24.014) (37.341)
+          Curvature                      -0.014   -0.048    0.068   -0.015
+                                       (-0.600) (-0.521)  (2.987) (-0.558)
+           Constant                      -0.508   -0.741   -0.106   -0.470
+                                       (-3.501) (-2.371) (-0.650) (-3.637)
+                                                                          
+       Observations                         653      205      146      302
+          R-squared                       0.974    0.960    0.984    0.988
+ Adjusted R-squared                       0.974    0.959    0.984    0.987
+        Residual SD                       0.627    0.976    0.375    0.335
+
+Dependent variable: INFL 
+          VARIABLES                         (1)     (2)     (3)     (4)
+             Sample Single regime (full sample)      R1      R2      R3
+              Level                       0.452   0.543   0.345   0.164
+                                        (5.717) (5.030) (2.904) (1.132)
+              Slope                       0.579   0.845   0.217   0.162
+                                        (7.466) (3.884) (0.942) (1.514)
+          Curvature                       0.002   0.174   0.261   0.086
+                                        (0.022) (0.972) (1.951) (0.644)
+           Constant                       1.644   1.489   1.677   2.241
+                                        (2.614) (1.985) (1.889) (2.291)
+                                                                       
+       Observations                         653     205     146     302
+          R-squared                       0.489   0.627   0.494   0.173
+ Adjusted R-squared                       0.486   0.621   0.483   0.165
+        Residual SD                       1.810   2.038   1.621   1.338
+
+Yield PCs; Dependent variable: CU 
+          VARIABLES                (1)       (2)      (3)       (4)
+             Sample Pooled full sample        R1       R2        R3
+                PC1              0.146     0.095    0.104     0.205
+                               (3.698)   (2.098)  (1.161)   (8.465)
+                PC2             -0.691    -0.879   -0.974    -0.546
+                              (-3.245)  (-2.550) (-1.864)  (-2.830)
+                PC3              2.031     1.475    1.835     1.666
+                               (2.474)   (1.244)  (1.074)   (3.081)
+           Constant             78.196    77.256   75.576    80.072
+                             (212.350) (113.251) (84.212) (330.928)
+                                                                   
+       Observations                653       205      146       302
+          R-squared              0.273     0.121    0.239     0.568
+ Adjusted R-squared              0.270     0.108    0.223     0.564
+        Residual SD              3.716     3.757    3.998     1.948
+
+Yield PCs; Dependent variable: FFR 
+          VARIABLES                (1)      (2)       (3)       (4)
+             Sample Pooled full sample       R1        R2        R3
+                PC1              0.317    0.318     0.303     0.308
+                              (83.447) (26.245)  (53.949)  (95.966)
+                PC2             -0.517   -0.403    -0.460    -0.507
+                             (-18.107) (-3.874) (-10.432) (-20.509)
+                PC3             -0.905   -1.149    -0.517    -0.907
+                              (-7.086) (-2.275)  (-3.808)  (-7.355)
+           Constant              4.863    5.122     4.779     4.804
+                             (111.496) (28.986)  (56.914) (128.681)
+                                                                   
+       Observations                653      205       146       302
+          R-squared              0.977    0.964     0.986     0.990
+ Adjusted R-squared              0.976    0.963     0.985     0.990
+        Residual SD              0.597    0.929     0.354     0.305
+
+Yield PCs; Dependent variable: INFL 
+          VARIABLES                (1)      (2)     (3)      (4)
+             Sample Pooled full sample       R1      R2       R3
+                PC1              0.139    0.199   0.114    0.057
+                               (9.652)  (8.408) (4.533)  (2.731)
+                PC2             -0.369   -0.567   0.043   -0.055
+                              (-4.428) (-2.245) (0.195) (-0.619)
+                PC3              0.006    0.831   1.229    0.473
+                               (0.012)  (0.899) (1.818)  (0.611)
+           Constant              3.459    3.238   3.194    2.906
+                              (19.126)  (6.358) (7.645) (15.955)
+                                                                
+       Observations                653      205     146      302
+          R-squared              0.485    0.625   0.501    0.177
+ Adjusted R-squared              0.482    0.620   0.491    0.169
+        Residual SD              1.816    2.042   1.609    1.335
+
+Saved: /home/siyu/YieldCurve/Code_202608/outputs/Revised2025_NoLag/YieldsMacro_3reg_revised2025_nolag_seed1_cp13_23_min60_rho095/macro_factor_spanning.xlsx 
+
+Status: COMPLETE 
+End: 2026-10-10 13:37:08 HKT 
+Elapsed seconds: 1.686 

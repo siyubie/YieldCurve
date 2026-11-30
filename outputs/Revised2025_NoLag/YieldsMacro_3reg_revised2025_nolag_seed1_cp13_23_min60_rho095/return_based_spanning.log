@@ -1,0 +1,26 @@
+Returns: /home/siyu/YieldCurve/Code_202608/Data/BondExcessReturns_197108_202412.csv 
+Yields/macro: /home/siyu/YieldCurve/Code_202608/Data/MacroYields_197108_202512.csv 
+Regimes: /home/siyu/YieldCurve/Code_202608/outputs/Revised2025_NoLag/YieldsMacro_3reg_revised2025_nolag_seed1_cp13_23_min60_rho095/experiment_result.rds 
+Calendar-month NW lag: 18 
+
+Sample: 1971-08 to 2024-12 
+FullSample         R1         R2         R3 
+       641        193        146        302 
+
+Running regressions and tests.
+Completed 1/11: rx_2y
+Completed 2/11: rx_3y
+Completed 3/11: rx_4y
+Completed 4/11: rx_5y
+Completed 5/11: rx_6y
+Completed 6/11: rx_7y
+Completed 7/11: rx_8y
+Completed 8/11: rx_9y
+Completed 9/11: rx_10y
+Completed 10/11: rx_avg_2_5y
+Completed 11/11: rx_avg_2_10y
+
+Preparing output tables.
+Workbook: /home/siyu/YieldCurve/Code_202608/outputs/Revised2025_NoLag/YieldsMacro_3reg_revised2025_nolag_seed1_cp13_23_min60_rho095/return_based_spanning.xlsx 
+
+Completed successfully.

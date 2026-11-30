@@ -1,0 +1,23 @@
+
+===== batch start 2026-10-25 21:47:07 HKT | total=20 | batch_sizes=3 3 3 3 3 3 2 =====
+[2026-10-26 03:07:26 HKT] completed=1/20; percent=5%; elapsed_seconds=19219; rate=0.19 jobs/hour; eta_seconds=365161
+[2026-10-26 03:12:39 HKT] completed=2/20; percent=10%; elapsed_seconds=19532; rate=0.37 jobs/hour; eta_seconds=175788
+[2026-10-26 03:13:05 HKT] completed=3/20; percent=15%; elapsed_seconds=19558; rate=0.55 jobs/hour; eta_seconds=110828
+[2026-10-26 08:22:32 HKT] completed=4/20; percent=20%; elapsed_seconds=38125; rate=0.38 jobs/hour; eta_seconds=152500
+[2026-10-26 08:28:52 HKT] completed=5/20; percent=25%; elapsed_seconds=38505; rate=0.47 jobs/hour; eta_seconds=115515
+[2026-10-26 08:31:35 HKT] completed=6/20; percent=30%; elapsed_seconds=38668; rate=0.56 jobs/hour; eta_seconds=90225
+[2026-10-26 13:42:52 HKT] completed=7/20; percent=35%; elapsed_seconds=57345; rate=0.44 jobs/hour; eta_seconds=106497
+[2026-10-26 13:43:33 HKT] completed=8/20; percent=40%; elapsed_seconds=57386; rate=0.50 jobs/hour; eta_seconds=86079
+[2026-10-26 13:45:27 HKT] completed=9/20; percent=45%; elapsed_seconds=57500; rate=0.56 jobs/hour; eta_seconds=70277
+[2026-10-26 18:54:43 HKT] completed=10/20; percent=50%; elapsed_seconds=76056; rate=0.47 jobs/hour; eta_seconds=76056
+[2026-10-26 18:56:02 HKT] completed=11/20; percent=55%; elapsed_seconds=76135; rate=0.52 jobs/hour; eta_seconds=62292
+[2026-10-26 18:56:32 HKT] completed=12/20; percent=60%; elapsed_seconds=76165; rate=0.57 jobs/hour; eta_seconds=50776
+[2026-10-27 00:31:14 HKT] completed=13/20; percent=65%; elapsed_seconds=96247; rate=0.49 jobs/hour; eta_seconds=51825
+[2026-10-27 00:31:42 HKT] completed=14/20; percent=70%; elapsed_seconds=96275; rate=0.52 jobs/hour; eta_seconds=41260
+[2026-10-27 00:32:59 HKT] completed=15/20; percent=75%; elapsed_seconds=96352; rate=0.56 jobs/hour; eta_seconds=32117
+[2026-10-27 05:43:31 HKT] completed=16/20; percent=80%; elapsed_seconds=114983; rate=0.50 jobs/hour; eta_seconds=28745
+[2026-10-27 05:44:15 HKT] completed=17/20; percent=85%; elapsed_seconds=115028; rate=0.53 jobs/hour; eta_seconds=20299
+[2026-10-27 05:44:56 HKT] completed=18/20; percent=90%; elapsed_seconds=115069; rate=0.56 jobs/hour; eta_seconds=12785
+[2026-10-27 09:33:20 HKT] completed=19/20; percent=95%; elapsed_seconds=128773; rate=0.53 jobs/hour; eta_seconds=6777
+[2026-10-27 09:35:20 HKT] completed=20/20; percent=100%; elapsed_seconds=128893; rate=0.56 jobs/hour; eta_seconds=0
+===== batch end 2026-10-27 09:35:20 HKT | elapsed_seconds=128893 | exit_status=0 =====

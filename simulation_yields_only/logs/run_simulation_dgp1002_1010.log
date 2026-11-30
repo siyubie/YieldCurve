@@ -1,0 +1,12 @@
+
+===== batch start 2026-10-22 21:15:23 HKT | total=9 | max_parallel=3 =====
+[2026-10-23 02:24:42 HKT] completed=1/9; percent=11%; elapsed_seconds=18559; rate=0.19 jobs/hour; eta_seconds=148472
+[2026-10-23 02:25:20 HKT] completed=2/9; percent=22%; elapsed_seconds=18597; rate=0.39 jobs/hour; eta_seconds=65089
+[2026-10-23 02:25:37 HKT] completed=3/9; percent=33%; elapsed_seconds=18614; rate=0.58 jobs/hour; eta_seconds=37228
+[2026-10-23 07:38:14 HKT] completed=4/9; percent=44%; elapsed_seconds=37371; rate=0.39 jobs/hour; eta_seconds=46713
+[2026-10-23 07:39:45 HKT] completed=5/9; percent=55%; elapsed_seconds=37462; rate=0.48 jobs/hour; eta_seconds=29969
+[2026-10-23 07:46:50 HKT] completed=6/9; percent=66%; elapsed_seconds=37887; rate=0.57 jobs/hour; eta_seconds=18943
+[2026-10-23 12:41:37 HKT] completed=7/9; percent=77%; elapsed_seconds=55574; rate=0.45 jobs/hour; eta_seconds=15878
+[2026-10-23 12:41:56 HKT] completed=8/9; percent=88%; elapsed_seconds=55593; rate=0.52 jobs/hour; eta_seconds=6949
+[2026-10-23 12:47:21 HKT] completed=9/9; percent=100%; elapsed_seconds=55918; rate=0.58 jobs/hour; eta_seconds=0
+===== batch end 2026-10-23 12:47:21 HKT | elapsed_seconds=55918 | exit_status=0 =====

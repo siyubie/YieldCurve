@@ -29,7 +29,7 @@ run_id <- if (length(args) >= 1L) args[[1L]] else NULL
 config_path <- if (length(args) >= 2L) {
     normalizePath(args[[2L]], winslash = "/", mustWork = TRUE)
 } else {
-    file.path(project_root, "configs", "experiments_main_results.csv")
+    file.path(project_root, "configs", "experiments_revised2025_nolag.csv")
 }
 
 required_packages <- c(

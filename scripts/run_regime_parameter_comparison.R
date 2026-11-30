@@ -1,6 +1,13 @@
 library(ggplot2)
 
-run_dir <- "/home/siyu/YieldCurve/Code_202608/outputs/Revised2025_NoLag/YieldsMacro_3reg_revised2025_nolag_seed1_cp13_23_min60_rho095"
+# run_dir <- "/home/siyu/YieldCurve/Code_202608/outputs/Revised2025_NoLag/YieldsMacro_3reg_revised2025_nolag_seed1_cp13_23_min60_rho095"
+
+project_root <- getwd()
+
+run_dir <- file.path(
+    project_root, "outputs", "Revised2025_NoLag",
+    "YieldsMacro_3reg_revised2025_nolag_seed1_cp13_23_min60_rho095"
+)
 mcmc_file <- file.path(run_dir, "Onetree_paraMCMCsample/RData/paras_MCMCsample.RData")
 output_dir <- file.path(run_dir, "Onetree_paraMCMCsample/RegimeComparison")
 dir.create(output_dir, recursive = TRUE, showWarnings = FALSE)

@@ -2,7 +2,8 @@
 # Regress each macro variable on contemporaneous yield factors:
 # single-regime factors for the full sample, and three-regime factors for each regime separately.
 
-project_root <- "/home/siyu/YieldCurve/Code_202608"
+# project_root <- "/home/siyu/YieldCurve/Code_202608"
+project_root <- getwd()
 run_dir <- file.path(
     project_root, "outputs", "Revised2025_NoLag",
     "YieldsMacro_3reg_revised2025_nolag_seed1_cp13_23_min60_rho095"

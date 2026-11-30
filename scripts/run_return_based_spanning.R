@@ -2,10 +2,12 @@
 # rx_(t+1)^(n): one-year excess log return predicted by variables at purchase month t.
 
 # Rscript /home/siyu/YieldCurve/Code_202608/scripts/run_return_based_spanning.R 2>&1 | tee /home/siyu/YieldCurve/Code_202608/outputs/Revised2025_NoLag/YieldsMacro_3reg_revised2025_nolag_seed1_cp13_23_min60_rho095/return_based_spanning.log
+# Rscript scripts/run_return_based_spanning.R 2>&1 | tee outputs/Revised2025_NoLag/YieldsMacro_3reg_revised2025_nolag_seed1_cp13_23_min60_rho095/return_based_spanning.log
 
 library(openxlsx)
 
-project_root <- "/home/siyu/YieldCurve/Code_202608"
+# project_root <- "/home/siyu/YieldCurve/Code_202608"
+project_root <- getwd()
 run_dir <- file.path(
     project_root, "outputs", "Revised2025_NoLag",
     "YieldsMacro_3reg_revised2025_nolag_seed1_cp13_23_min60_rho095"

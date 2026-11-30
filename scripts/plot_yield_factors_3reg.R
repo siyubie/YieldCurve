@@ -8,8 +8,26 @@
 # result_file <- "/home/siyu/YieldCurve/Code_202608/outputs/Revised2025_NoLag/YieldsMacro_3reg_revised2025_nolag_seed1_cp13_23_min60_rho095/experiment_result.rds"
 # output_file <- "/home/siyu/YieldCurve/Code_202608/outputs/Revised2025_NoLag/YieldsMacro_3reg_revised2025_nolag_seed1_cp13_23_min60_rho095/Onetree_paraMCMCsample/RegimeOutputs/yield_factors_3reg_197108_202512.pdf"
 
-result_file <- "/home/siyu/YieldCurve/Code_202608/outputs/Revised2025_NoLag_CutpointRobustness/YieldsMacro_3reg_revised2025_nolag_seed1_cp10to90by10_min60_rho095/experiment_result.rds"
-output_file <- "/home/siyu/YieldCurve/Code_202608/outputs/Revised2025_NoLag_CutpointRobustness/YieldsMacro_3reg_revised2025_nolag_seed1_cp10to90by10_min60_rho095/Onetree_paraMCMCsample/RegimeOutputs/yield_factors_3reg_197108_202512.pdf"
+# result_file <- "/home/siyu/YieldCurve/Code_202608/outputs/Revised2025_NoLag_CutpointRobustness/YieldsMacro_3reg_revised2025_nolag_seed1_cp10to90by10_min60_rho095/experiment_result.rds"
+# output_file <- "/home/siyu/YieldCurve/Code_202608/outputs/Revised2025_NoLag_CutpointRobustness/YieldsMacro_3reg_revised2025_nolag_seed1_cp10to90by10_min60_rho095/Onetree_paraMCMCsample/RegimeOutputs/yield_factors_3reg_197108_202512.pdf"
+
+project_root <- getwd()
+
+# run_dir <- file.path(
+#     project_root, "outputs", "Revised2025_NoLag",
+#     "YieldsMacro_3reg_revised2025_nolag_seed1_cp13_23_min60_rho095"
+# )
+
+run_dir <- file.path(
+    project_root, "outputs", "Revised2025_NoLag_CutpointRobustness",
+    "YieldsMacro_3reg_revised2025_nolag_seed1_cp10to90by10_min60_rho095"
+)
+
+result_file <- file.path(run_dir, "experiment_result.rds")
+output_file <- file.path(
+    run_dir, "Onetree_paraMCMCsample", "RegimeOutputs",
+    "yield_factors_3reg_197108_202512.pdf"
+)
 
 result <- readRDS(result_file)
 paralist <- result$parameter_result$para_list
@@ -86,10 +104,13 @@ dev.off()
 tau <- result$experiment$tau
 hat.y <- result$parameter_result$fitted_y_onetree[, 1:13]
 
+# data_file <- file.path(
+#     result$experiment$project_path,
+#     "Data",
+#     result$experiment$data_file
+# )
 data_file <- file.path(
-    result$experiment$project_path,
-    "Data",
-    result$experiment$data_file
+    project_root, "Data", result$experiment$data_file
 )
 yields_date <- read.csv(data_file)
 colnames(yields_date) <- gsub("^X(\\d+)\\.m$", "\\1m", colnames(yields_date))

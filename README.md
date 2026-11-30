@@ -286,8 +286,6 @@ Empirical parameter exports are generated within each run at `Onetree_paraMCMCsa
 
 Supplementary Sections S4 and S5 describe posterior inference and marginal likelihood; their implementations are shared estimation routines in `code/` and `code/R/`.
 
-## 8. Reference Results, Logs, and Re-Estimation
-
-For a fresh estimation, preserve the reference case output directory outside its configured run location before launching that case, so that estimation starts in a fresh directory. The main empirical runner stops if `STATUS_COMPLETE` already exists, and the annual OOS launcher skips completed years. The bundled outputs are not a complete set of restart checkpoints; removing only the completion marker is not a substitute for a fresh run.
+## 8. Logs
 
 Empirical outer logs are in `logs/`, with per-run logs in the corresponding output directories. OOS logs are in `logs/OOS_3reg/`, and simulation logs are in `simulation_yields_only/logs/`.

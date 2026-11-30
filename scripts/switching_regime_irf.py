@@ -1,5 +1,9 @@
 """Switching IRF: inputs, grouped responses, posterior bands, saving and plots.
 
+Background run from the project root:
+screen -dmS switching_irf bash -c 'exec python -u scripts/switching_regime_irf.py > switching_regime_irf.log 2>&1'
+
+Original local command (retained for reference):
 Background run from /home/siyu/YieldCurve/Code_202608:
 screen -dmS switching_irf bash -lc 'cd /home/siyu/YieldCurve/Code_202608 && exec /home/siyu/anaconda3/bin/python -u scripts/switching_regime_irf.py > switching_regime_irf.log 2>&1'
 

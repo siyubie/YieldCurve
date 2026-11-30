@@ -4,7 +4,7 @@
 
 This package reproduces the empirical and simulation analyses in the main manuscript and Supplementary Materials. The baseline sample contains 653 monthly observations, from August 1971 through December 2025, at 13 yield maturities: 3, 6, 9, 12, 24, 36, 48, 60, 72, 84, 96, 108, and 120 months.
 
-The paper uses `Revised2025` for the single-regime benchmark and `Revised2025_NoLag` for the two- and three-regime baseline models. The latter use contemporaneous macroeconomic rolling-quantile scores to define candidate splits. The forward-looking extension retains revised macroeconomic variables in the model and uses Blue Chip forecasts only for splitting (`RevisedModel_ForwardSplit2025`).
+Empirical results are organized under `outputs/`: the single-regime benchmark (`Revised2025`), the two- and three-regime baseline models (`Revised2025_NoLag`), annual real-time out-of-sample forecasting (`OOS_3reg`), and robustness analyses using a denser cutpoint grid (`Revised2025_NoLag_CutpointRobustness`), the post-1984 sample (`Revised2025_NoLag_Post1984`), and forward-looking splits based on Blue Chip forecasts (`RevisedModel_ForwardSplit2025`). The yields-only simulation study is provided separately in `simulation_yields_only/`.
 
 All commands below are run from the replication root. Paths are assumed to have been adapted to the local installation.
 

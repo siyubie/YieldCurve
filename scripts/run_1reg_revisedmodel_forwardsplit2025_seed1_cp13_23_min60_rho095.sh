@@ -3,9 +3,13 @@
 # Run in a detached screen session:
 # cd /home/siyu/YieldCurve/Code_202608 && screen -dmS revisedmodel_forwardsplit2025_1reg scripts/run_1reg_revisedmodel_forwardsplit2025_seed1_cp13_23_min60_rho095.sh
 
+# Run from the project root in a detached screen session:
+# screen -dmS revisedmodel_forwardsplit2025_1reg bash scripts/run_1reg_revisedmodel_forwardsplit2025_seed1_cp13_23_min60_rho095.sh
+
 set -u
 
-PROJECT_ROOT=/home/siyu/YieldCurve/Code_202608
+# PROJECT_ROOT=/home/siyu/YieldCurve/Code_202608
+PROJECT_ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
 RUN_ID=YieldsMacro_1reg_revisedmodel_forwardsplit2025_seed1_cp13_23_min60_rho095
 CONFIG_PATH="$PROJECT_ROOT/configs/experiments_revisedmodel_forwardsplit2025.csv"
 OUTER_LOG="$PROJECT_ROOT/logs/run_1reg_revisedmodel_forwardsplit2025_seed1_cp13_23_min60_rho095.outer.log"

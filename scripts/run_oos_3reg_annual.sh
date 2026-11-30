@@ -3,9 +3,13 @@
 # Run in a detached screen session:
 # cd /home/siyu/YieldCurve/Code_202608 && screen -dmS oos_3reg_annual bash scripts/run_oos_3reg_annual.sh
 
+# Run from the project root in a detached screen session:
+# screen -dmS oos_3reg_annual bash scripts/run_oos_3reg_annual.sh
+
 set -u
 
-PROJECT_ROOT=/home/siyu/YieldCurve/Code_202608
+# PROJECT_ROOT=/home/siyu/YieldCurve/Code_202608
+PROJECT_ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
 CONFIG_PATH="$PROJECT_ROOT/configs/experiments_oos_3reg.csv"
 OUTPUT_ROOT="$PROJECT_ROOT/outputs/OOS_3reg/AnnualFits"
 LOG_DIR="$PROJECT_ROOT/logs/OOS_3reg"

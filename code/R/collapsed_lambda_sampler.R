@@ -295,25 +295,25 @@ RunCollapsedMuLambdaChain <- function(initial_state, sampler_context,
     )
     if (!is.null(log_connection)) flush(log_connection)
 
-    if (start_iter == 1L && !is.null(checkpoint_path) &&
-        !file.exists(checkpoint_path)) {
-        save_chain_checkpoint(
-            checkpoint_path,
-            list(
-                config = expected_config,
-                iter = 0L,
-                state = state,
-                draws = draws,
-                diagnostics = diagnostics,
-                retained_pos = retained_pos,
-                elapsed_seconds = elapsed_before_resume,
-                stage_totals = stage_totals,
-                total_accept_count = total_accept_count,
-                total_proposal_count = total_proposal_count,
-                rng_state = get(".Random.seed", envir = .GlobalEnv)
-            )
-        )
-    }
+#    if (start_iter == 1L && !is.null(checkpoint_path) &&  # Update 2026-11-15: Disable initial simulation MCMC checkpoint output; keep sampling and final results unchanged.
+#        !file.exists(checkpoint_path)) {
+#        save_chain_checkpoint(
+#            checkpoint_path,
+#            list(
+#                config = expected_config,
+#                iter = 0L,
+#                state = state,
+#                draws = draws,
+#                diagnostics = diagnostics,
+#                retained_pos = retained_pos,
+#                elapsed_seconds = elapsed_before_resume,
+#                stage_totals = stage_totals,
+#                total_accept_count = total_accept_count,
+#                total_proposal_count = total_proposal_count,
+#                rng_state = get(".Random.seed", envir = .GlobalEnv)
+#            )
+#        )
+#    }
 
     if (start_iter <= n_total) {
         for (iter in seq.int(start_iter, n_total)) {
@@ -372,25 +372,25 @@ RunCollapsedMuLambdaChain <- function(initial_state, sampler_context,
                 if (!is.null(log_connection)) flush(log_connection)
             }
 
-            if (!is.null(checkpoint_path) &&
-                (iter %% checkpoint_every == 0L || iter == n_total)) {
-                save_chain_checkpoint(
-                    checkpoint_path,
-                    list(
-                        config = expected_config,
-                        iter = iter,
-                        state = state,
-                        draws = draws,
-                        diagnostics = diagnostics,
-                        retained_pos = retained_pos,
-                        elapsed_seconds = elapsed,
-                        stage_totals = stage_totals,
-                        total_accept_count = total_accept_count,
-                        total_proposal_count = total_proposal_count,
-                        rng_state = get(".Random.seed", envir = .GlobalEnv)
-                    )
-                )
-            }
+#            if (!is.null(checkpoint_path) &&  # Update 2026-11-15: Disable periodic and final simulation MCMC checkpoint output; keep sampling and final results unchanged.
+#                (iter %% checkpoint_every == 0L || iter == n_total)) {
+#                save_chain_checkpoint(
+#                    checkpoint_path,
+#                    list(
+#                        config = expected_config,
+#                        iter = iter,
+#                        state = state,
+#                        draws = draws,
+#                        diagnostics = diagnostics,
+#                        retained_pos = retained_pos,
+#                        elapsed_seconds = elapsed,
+#                        stage_totals = stage_totals,
+#                        total_accept_count = total_accept_count,
+#                        total_proposal_count = total_proposal_count,
+#                        rng_state = get(".Random.seed", envir = .GlobalEnv)
+#                    )
+#                )
+#            }
         }
     }
 

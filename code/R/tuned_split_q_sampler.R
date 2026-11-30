@@ -471,26 +471,26 @@ run_tuned_split_q_reduced_chain <- function(
                 )
             }
 
-            if (iter %% as.integer(checkpoint_every) == 0L || iter == n_total) {
-                split_q_atomic_save_rds(
-                    list(
-                        complete = FALSE,
-                        config = expected_config,
-                        iter = as.integer(iter),
-                        state = state,
-                        records = records,
-                        retained_pos = as.integer(retained_pos),
-                        elapsed_seconds = as.numeric(elapsed),
-                        stage_totals = stage_totals,
-                        lambda_accepted = lambda_accepted,
-                        macro_accepted = macro_accepted,
-                        proposed = proposed,
-                        rng_state = get(".Random.seed", envir = .GlobalEnv)
-                    ),
-                    result_path,
-                    compress = FALSE
-                )
-            }
+#            if (iter %% as.integer(checkpoint_every) == 0L || iter == n_total) {  # Update 2026-11-15: Disable macro-Q reduced-chain checkpoint output; retain in-memory records for ordinate calculations.
+#                split_q_atomic_save_rds(
+#                    list(
+#                        complete = FALSE,
+#                        config = expected_config,
+#                        iter = as.integer(iter),
+#                        state = state,
+#                        records = records,
+#                        retained_pos = as.integer(retained_pos),
+#                        elapsed_seconds = as.numeric(elapsed),
+#                        stage_totals = stage_totals,
+#                        lambda_accepted = lambda_accepted,
+#                        macro_accepted = macro_accepted,
+#                        proposed = proposed,
+#                        rng_state = get(".Random.seed", envir = .GlobalEnv)
+#                    ),
+#                    result_path,
+#                    compress = FALSE
+#                )
+#            }
         }
     }
 
@@ -519,7 +519,7 @@ run_tuned_split_q_reduced_chain <- function(
             stage_seconds = stage_totals
         )
     )
-    split_q_atomic_save_rds(result, result_path, compress = "gzip")
+#    split_q_atomic_save_rds(result, result_path, compress = "gzip")  # Update 2026-11-15: Disable completed macro-Q reduced-chain output; retain the returned result and ordinate outputs.
     split_q_log(
         spec$block,
         "reduced chain complete; elapsed=", split_q_elapsed(elapsed_total),
@@ -694,25 +694,25 @@ run_tuned_downstream_reduced_chain <- function(
                 )
             }
 
-            if (iter %% as.integer(checkpoint_every) == 0L || iter == n_total) {
-                chib_atomic_save_rds(
-                    list(
-                        complete = FALSE,
-                        config = expected_config,
-                        iter = as.integer(iter),
-                        state = state,
-                        draws = draws,
-                        retained_pos = as.integer(retained_pos),
-                        elapsed_seconds = as.numeric(elapsed),
-                        stage_totals = stage_totals,
-                        accepted = accepted,
-                        proposed = proposed,
-                        rng_state = get(".Random.seed", envir = .GlobalEnv)
-                    ),
-                    result_path,
-                    compress = FALSE
-                )
-            }
+#            if (iter %% as.integer(checkpoint_every) == 0L || iter == n_total) {  # Update 2026-11-15: Disable H, mu, lambda and A reduced-chain checkpoint output; retain in-memory draws.
+#                chib_atomic_save_rds(
+#                    list(
+#                        complete = FALSE,
+#                        config = expected_config,
+#                        iter = as.integer(iter),
+#                        state = state,
+#                        draws = draws,
+#                        retained_pos = as.integer(retained_pos),
+#                        elapsed_seconds = as.numeric(elapsed),
+#                        stage_totals = stage_totals,
+#                        accepted = accepted,
+#                        proposed = proposed,
+#                        rng_state = get(".Random.seed", envir = .GlobalEnv)
+#                    ),
+#                    result_path,
+#                    compress = FALSE
+#                )
+#            }
         }
     }
 
@@ -733,7 +733,7 @@ run_tuned_downstream_reduced_chain <- function(
             stage_seconds = stage_totals
         )
     )
-    chib_atomic_save_rds(result, result_path, compress = "gzip")
+#    chib_atomic_save_rds(result, result_path, compress = "gzip")  # Update 2026-11-15: Disable completed H, mu, lambda and A reduced-chain output; retain returned results and ordinate outputs.
     split_q_log(
         block,
         "downstream reduced chain complete; elapsed=",

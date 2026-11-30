@@ -451,13 +451,13 @@ RunCollapsedMacroQChain <- function(
         )
     }
 
-    if (start_iter == 1L && !is.null(checkpoint_path) &&
-        !file.exists(checkpoint_path)) {
-        save_collapsed_macro_q_checkpoint(
-            checkpoint_path,
-            checkpoint_object(0L, elapsed_before_resume)
-        )
-    }
+#    if (start_iter == 1L && !is.null(checkpoint_path) &&  # Update 2026-11-15: Disable initial MCMC checkpoint output; keep sampling and final results unchanged.
+#        !file.exists(checkpoint_path)) {
+#        save_collapsed_macro_q_checkpoint(
+#            checkpoint_path,
+#            checkpoint_object(0L, elapsed_before_resume)
+#        )
+#    }
 
     if (start_iter <= n_total) {
         for (iter in seq.int(start_iter, n_total)) {
@@ -528,13 +528,13 @@ RunCollapsedMacroQChain <- function(
                 if (!is.null(log_connection)) flush(log_connection)
             }
 
-            if (!is.null(checkpoint_path) &&
-                (iter %% checkpoint_every == 0L || iter == n_total)) {
-                save_collapsed_macro_q_checkpoint(
-                    checkpoint_path,
-                    checkpoint_object(iter, elapsed)
-                )
-            }
+#            if (!is.null(checkpoint_path) &&  # Update 2026-11-15: Disable periodic and final MCMC checkpoint output; keep sampling and final results unchanged.
+#                (iter %% checkpoint_every == 0L || iter == n_total)) {
+#                save_collapsed_macro_q_checkpoint(
+#                    checkpoint_path,
+#                    checkpoint_object(iter, elapsed)
+#                )
+#            }
         }
     }
 
